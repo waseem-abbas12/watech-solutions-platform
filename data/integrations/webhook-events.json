@@ -1,0 +1,15 @@
+[
+  {
+    "id": "evt-test-1794233568895",
+    "providerId": "whatsapp_cloud_api",
+    "eventType": "whatsapp.unknown_event",
+    "receivedAt": "2026-11-09T14:12:48.896Z",
+    "signatureVerified": true,
+    "payload": {
+      "id": "evt-test-1794233568895",
+      "object": "whatsapp_business_account"
+    },
+    "processingStatus": "processed",
+    "retryCount": 0
+  }
+]

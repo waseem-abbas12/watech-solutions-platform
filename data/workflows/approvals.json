@@ -1,0 +1,70 @@
+[
+  {
+    "id": "gate-1794233944369-c962",
+    "executionId": "exec-1794233944369-c58620",
+    "workflowId": "wf-quotation-approval-gate",
+    "actionTitle": "Executive Approval Gate: Commercial Terms Verification",
+    "description": "Review setup fees, monthly retainers, and deliverable inclusions before external dispatch.",
+    "payloadSummary": {
+      "client": "Disapproved Deal",
+      "contractValue": 100000,
+      "details": {}
+    },
+    "status": "rejected",
+    "requestedAt": "2026-11-09T14:19:04.369Z",
+    "reviewedBy": "Waseem Abbas",
+    "reviewedAt": "2026-11-09T14:19:04.372Z",
+    "comments": "Unprofitable proposal terms. Rejected."
+  },
+  {
+    "id": "gate-1794233944362-4163",
+    "executionId": "exec-1794233944362-89c246",
+    "workflowId": "wf-quotation-approval-gate",
+    "actionTitle": "Executive Approval Gate: Commercial Terms Verification",
+    "description": "Review setup fees, monthly retainers, and deliverable inclusions before external dispatch.",
+    "payloadSummary": {
+      "client": "Zubair Khan",
+      "contractValue": 580000,
+      "details": {}
+    },
+    "status": "approved",
+    "requestedAt": "2026-11-09T14:19:04.362Z",
+    "reviewedBy": "Waseem Abbas (Agency Principal)",
+    "reviewedAt": "2026-11-09T14:19:04.365Z",
+    "comments": "Commercial prices and SLA verified."
+  },
+  {
+    "id": "gate-1794233808693-5f7c",
+    "executionId": "exec-1794233808692-f541b6",
+    "workflowId": "wf-quotation-approval-gate",
+    "actionTitle": "Executive Approval Gate: Commercial Terms Verification",
+    "description": "Review setup fees, monthly retainers, and deliverable inclusions before external dispatch.",
+    "payloadSummary": {
+      "client": "Disapproved Deal",
+      "contractValue": 100000,
+      "details": {}
+    },
+    "status": "rejected",
+    "requestedAt": "2026-11-09T14:16:48.693Z",
+    "reviewedBy": "Waseem Abbas",
+    "reviewedAt": "2026-11-09T14:16:48.695Z",
+    "comments": "Unprofitable proposal terms. Rejected."
+  },
+  {
+    "id": "gate-1794233808687-db51",
+    "executionId": "exec-1794233808686-96ad47",
+    "workflowId": "wf-quotation-approval-gate",
+    "actionTitle": "Executive Approval Gate: Commercial Terms Verification",
+    "description": "Review setup fees, monthly retainers, and deliverable inclusions before external dispatch.",
+    "payloadSummary": {
+      "client": "Zubair Khan",
+      "contractValue": 580000,
+      "details": {}
+    },
+    "status": "approved",
+    "requestedAt": "2026-11-09T14:16:48.687Z",
+    "reviewedBy": "Waseem Abbas (Agency Principal)",
+    "reviewedAt": "2026-11-09T14:16:48.690Z",
+    "comments": "Commercial prices and SLA verified."
+  }
+]

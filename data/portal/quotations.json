@@ -1,0 +1,47 @@
+[
+  {
+    "id": "QUO-2026-089",
+    "customerId": "cust-almiraj-01",
+    "companyName": "Al-Miraj Luxury Builders",
+    "title": "DHA Phase 6 Modern Luxury Villa Growth Engine",
+    "serviceCategoryLabel": "Real Estate Growth Marketing",
+    "version": 1,
+    "setupFeePKR": 300000,
+    "monthlyRetainerPKR": 85000,
+    "passThroughMediaPKR": 150000,
+    "totalAgreedValuePKR": 450000,
+    "deliverables": [
+      "Full-Stack Next.js 16 Luxury Villa Platform",
+      "Meta Ads Conversions API (CAPI) Integration",
+      "Automated WhatsApp Sales Lead Desk (<30s SLA)",
+      "DHA Phase 6 3D Virtual Tour Walkthrough Embed"
+    ],
+    "explicitExclusions": [
+      "Manual physical site photography during weekends",
+      "Third-party Meta and Google ad credits (Client Pass-Through)"
+    ],
+    "paymentMilestones": [
+      {
+        "percentage": 40,
+        "amountPKR": 180000,
+        "description": "Milestone 1: Deposit & Asset Handshake"
+      },
+      {
+        "percentage": 30,
+        "amountPKR": 135000,
+        "description": "Milestone 2: Staging Platform & CAPI Tracking"
+      },
+      {
+        "percentage": 30,
+        "amountPKR": 135000,
+        "description": "Milestone 3: QA Review & Production Launch"
+      }
+    ],
+    "status": "revision_requested",
+    "createdAt": "2026-11-07T15:11:05.731Z",
+    "validUntil": "2026-11-23T15:11:05.731Z",
+    "acceptedAt": "2026-11-09T15:34:20.032Z",
+    "acceptedBy": "Tariq Miraj (Managing Director)",
+    "revisionNotes": "Please adjust milestone 2 timeline from 14 days to 21 days."
+  }
+]

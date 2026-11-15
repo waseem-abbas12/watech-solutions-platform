@@ -21,6 +21,7 @@ import {
   Award,
 } from "lucide-react";
 import { SmartSalesFunnel } from "@/components/common/smart-sales-funnel";
+import { ProblemDiscoveryGateway } from "@/components/funnel/ProblemDiscoveryGateway";
 import { RealEstateRoiCalculator } from "@/components/common/real-estate-roi-calculator";
 import { HomeFaqs } from "@/components/common/home-faqs";
 import { SocialIcons } from "@/components/common/social-icons";
@@ -72,7 +73,7 @@ export default function HomePage() {
   };
 
   // Localized sector content
-  const sectorsContent = {
+  const sectorsData = {
     en: {
       gatewayTag: "Zero-Confusion Navigation · 3 Dedicated Portals",
       gatewayTitle: "Which Sector Would You Like to Explore Today?",
@@ -274,7 +275,8 @@ export default function HomePage() {
       founderDirectBtn: "Founder Se Direct WhatsApp Rabta",
       founderStoryBtn: "Mukammal Vision Aur Story Parhein",
     },
-  }[language] || sectorsContent.en;
+  };
+  const sectorsContent = (sectorsData as Record<string, typeof sectorsData.en>)[language] || sectorsData.en;
 
   return (
     <div className="w-full bg-white selection:bg-slate-900 selection:text-white" dir={isRTL ? "rtl" : "ltr"}>
@@ -298,126 +300,117 @@ export default function HomePage() {
 
         {/* Hero Content */}
         <div className="max-w-5xl mx-auto text-center flex flex-col items-center justify-center">
-          {/* Subheading Typewriter */}
-          <div className="mb-5 flex items-center justify-center min-h-[1.75rem]">
-            <span className="text-xs sm:text-sm font-semibold tracking-[0.15em] uppercase text-blue-600 font-mono">
-              {displayedText}
-              <motion.span
-                animate={{ opacity: [1, 0, 1] }}
-                transition={{ duration: 0.8, repeat: Infinity }}
-                className="inline-block w-1.5 h-3.5 bg-blue-500 ml-1 translate-y-0.5"
+          {/* Founder Identity Pill */}
+          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-900/5 border border-slate-200 shadow-xs mb-6 backdrop-blur-xs">
+            <div className="relative w-7 h-7 rounded-full overflow-hidden border border-blue-500 shrink-0">
+              <Image
+                src="/images/founder-waseem-abbas.jpg"
+                alt="Waseem Abbas - Founder & Growth Architect"
+                width={28}
+                height={28}
+                className="w-full h-full object-cover object-top"
+                priority
               />
+            </div>
+            <span className="text-xs font-bold text-slate-800 tracking-tight">Waseem Abbas</span>
+            <span className="text-[10px] px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 font-semibold border border-blue-200">
+              Founder & Growth Architect
             </span>
           </div>
 
-          {/* Heading */}
+          {/* Subheading Typewriter */}
+          <div className="mb-4 flex items-center justify-center min-h-[1.75rem]">
+            <span className="text-xs sm:text-sm font-semibold tracking-[0.12em] uppercase text-blue-600 font-mono">
+              Systems Architecture · Predictable Lead Pipelines · AI & WhatsApp Automations
+            </span>
+          </div>
+
+          {/* Core Value Proposition Heading */}
           <motion.h1
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.16, 1, 0.3, 1] }}
-            className="text-4xl sm:text-6xl md:text-7xl lg:text-[4.6rem] font-black text-slate-900 tracking-tight leading-[1.12] max-w-4xl"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-[4.2rem] font-black text-slate-900 tracking-tight leading-[1.12] max-w-4xl"
           >
-            {t.hero.titlePart1}
-            <br />
-            <span className="text-blue-600">{t.hero.titlePart2}</span>
-            <br />
-            {t.hero.titlePart3}
+            I Build Predictable Client Acquisition &{" "}
+            <span className="text-blue-600">Automated Growth Systems</span> for Ambitious Businesses.
           </motion.h1>
 
-          <p className="text-base sm:text-lg text-slate-600 mt-5 max-w-2xl leading-relaxed">
-            {t.hero.description}
+          <p className="text-base sm:text-lg text-slate-600 mt-6 max-w-2xl leading-relaxed">
+            Bridging the gap between high-ticket consulting strategy, custom software engineering, and automated customer acquisition pipelines. Founder-led, transparent, and built on real-world execution.
           </p>
 
-          {/* Hero CTAs */}
+          {/* Primary High-Conversion CTAs */}
           <div className="flex flex-wrap items-center justify-center gap-4 mt-8">
-            <a
-              href="#agency-calculator"
-              className="px-8 py-4 rounded-full bg-[#2563EB] hover:bg-blue-700 text-white font-bold text-sm shadow-lg shadow-blue-500/25 hover:shadow-xl hover:scale-105 transition-all flex items-center gap-2 cursor-pointer"
-            >
-              <Rocket className="w-4 h-4" />
-              <span>{language === "ur" ? "مفت مارکیٹنگ و لیڈز آڈٹ" : language === "roman" ? "Free Real Estate Marketing Audit" : "Claim Free Real Estate Audit"}</span>
-            </a>
             <Link
-              href="/real-estate"
-              className="px-8 py-4 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm shadow-md hover:scale-105 transition-all flex items-center gap-2"
+              href="/offer-builder"
+              className="px-8 py-4 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-lg shadow-blue-500/25 hover:shadow-xl hover:scale-105 transition-all flex items-center gap-2.5"
             >
-              <Building2 className="w-4 h-4 text-emerald-400" />
-              <span>{language === "ur" ? "رئیل اسٹیٹ مکمل پورٹل" : language === "roman" ? "Real Estate Flagship Portal" : "Real Estate Flagship Portal"}</span>
+              <Sparkles className="w-4 h-4 text-white" />
+              <span>Launch Interactive Offer Builder</span>
+            </Link>
+
+            <a
+              href="https://wa.me/923270831470?text=Hi%20Waseem%2C%20I%20would%20like%20to%20discuss%20a%20strategic%20growth%20system%20for%20my%20business."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-7 py-4 rounded-full bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm shadow-md hover:scale-105 transition-all flex items-center gap-2.5"
+            >
+              <MessageCircle className="w-4 h-4 text-emerald-400" />
+              <span>Direct WhatsApp Consultation</span>
+            </a>
+
+            <Link
+              href="/packages"
+              className="px-6 py-4 rounded-full bg-white hover:bg-slate-50 text-slate-800 font-bold text-sm border border-slate-200 shadow-xs hover:scale-105 transition-all flex items-center gap-2"
+            >
+              <Package className="w-4 h-4 text-blue-600" />
+              <span>Explore 5 Growth Packages</span>
             </Link>
           </div>
 
-          {/* Quick Ecosystem Pills */}
-          <div className="flex items-center justify-center gap-3 mt-4 text-xs font-semibold text-slate-500">
-            <span>{language === "ur" ? "خصوصی پورٹلز:" : language === "roman" ? "Connected Portals:" : "Connected Portals:"}</span>
-            <Link href="/furniture" className="text-amber-700 hover:text-amber-900 transition-colors">
-              🪵 Chinioti Furniture
+          {/* 3 Core Strategic Pillars Ribbon */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mt-12 w-full max-w-4xl pt-8 border-t border-slate-200/80 text-left">
+            <div className="p-4 rounded-2xl bg-slate-50/80 border border-slate-200/70">
+              <div className="w-8 h-8 rounded-xl bg-blue-100 flex items-center justify-center text-blue-600 mb-2">
+                <Sparkles className="w-4 h-4" />
+              </div>
+              <h4 className="text-sm font-bold text-slate-900">Offer & Funnel Architecture</h4>
+              <p className="text-xs text-slate-500 mt-1">High-ticket positioning, diagnostic sales funnels, and frictionless conversion flows.</p>
+            </div>
+
+            <div className="p-4 rounded-2xl bg-slate-50/80 border border-slate-200/70">
+              <div className="w-8 h-8 rounded-xl bg-emerald-100 flex items-center justify-center text-emerald-600 mb-2">
+                <Zap className="w-4 h-4" />
+              </div>
+              <h4 className="text-sm font-bold text-slate-900">AI Workflows & WhatsApp CRM</h4>
+              <p className="text-xs text-slate-500 mt-1">Zero lead response latency, automated qualification, and CRM pipeline tracking.</p>
+            </div>
+
+            <div className="p-4 rounded-2xl bg-slate-50/80 border border-slate-200/70">
+              <div className="w-8 h-8 rounded-xl bg-purple-100 flex items-center justify-center text-purple-600 mb-2">
+                <TrendingUp className="w-4 h-4" />
+              </div>
+              <h4 className="text-sm font-bold text-slate-900">Authority Web & Growth Ops</h4>
+              <p className="text-xs text-slate-500 mt-1">Lightning-fast Next.js engineering, verifiable tracking, and commercial systems.</p>
+            </div>
+          </div>
+
+          {/* Venture Proof Strip */}
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-3 text-xs font-semibold text-slate-500">
+            <span>Living Proof of Execution:</span>
+            <Link href="/real-estate" className="text-emerald-700 hover:text-emerald-900 transition-colors font-bold">
+              🏡 WATECH PropTech & Land Pipeline
             </Link>
             <span>•</span>
-            <Link href="/events" className="text-purple-700 hover:text-purple-900 transition-colors">
-              🎪 Events & Banquets
+            <Link href="/furniture" className="text-amber-800 hover:text-amber-950 transition-colors font-bold">
+              🪵 Chiniot Master Woodcraft
+            </Link>
+            <span>•</span>
+            <Link href="/portfolio" className="text-blue-700 hover:text-blue-900 transition-colors font-bold">
+              📈 Live Client Systems
             </Link>
           </div>
-
-          {/* Authority Metrics Numbers Strip */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 mt-8 w-full max-w-3xl pt-6 border-t border-slate-200/80">
-            {[
-              { num: t.stats.realEstateExp, label: t.stats.realEstateExpLabel },
-              { num: "3.8x+", label: language === "ur" ? "مصدقہ ایڈز منافع (ROAS)" : "Verified Meta Ads ROAS" },
-              { num: t.stats.propertiesCount, label: t.stats.propertiesCountLabel },
-              { num: "< 30s", label: language === "ur" ? "خودکار واٹس ایپ رسپانس" : "WhatsApp AI Response" },
-            ].map((m, idx) => (
-              <div key={idx} className="flex flex-col items-center text-center p-3 rounded-2xl bg-white/70 border border-slate-100 shadow-xs">
-                <span className="text-2xl sm:text-3xl font-black text-[#2563EB] tracking-tight font-mono">
-                  {m.num}
-                </span>
-                <span className="text-xs font-semibold text-slate-700 mt-1 leading-snug">
-                  {m.label}
-                </span>
-              </div>
-            ))}
-          </div>
-
-          {/* Tech & Ad Network Trust Ribbon */}
-          <div className="mt-8 pt-4 border-t border-slate-200/60 w-full max-w-3xl">
-            <span className="text-[10px] font-mono uppercase tracking-widest text-slate-400 block mb-2">
-              POWERED BY ENTERPRISE AD NETWORKS & TECH INFRASTRUCTURE
-            </span>
-            <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-xs font-bold text-slate-500">
-              <span className="flex items-center gap-1.5"><ShieldCheck className="w-3.5 h-3.5 text-blue-600" /> Meta Business Partner</span>
-              <span className="flex items-center gap-1.5"><ShieldCheck className="w-3.5 h-3.5 text-blue-600" /> Google Ads Certified</span>
-              <span className="flex items-center gap-1.5"><ShieldCheck className="w-3.5 h-3.5 text-blue-600" /> TikTok Ads Partner</span>
-              <span className="flex items-center gap-1.5"><Zap className="w-3.5 h-3.5 text-emerald-600" /> Next.js 16 Turbo</span>
-              <span className="flex items-center gap-1.5"><Sparkles className="w-3.5 h-3.5 text-purple-600" /> n8n Autonomous AI</span>
-            </div>
-          </div>
-
-          {/* Founder Authority Pill */}
-          <Link
-            href="/about"
-            className="inline-flex items-center gap-3.5 mt-8 px-5 py-2.5 rounded-full bg-slate-900 text-white hover:bg-slate-800 transition-all border border-slate-700/80 shadow-md group hover:scale-[1.02]"
-          >
-            <div className="relative w-8 h-8 rounded-full overflow-hidden border border-blue-400 shrink-0">
-              <Image
-                src="/images/founder-waseem-abbas.jpg"
-                alt="Waseem Abbas - Founder & CEO"
-                width={32}
-                height={32}
-                className="w-full h-full object-cover object-top"
-              />
-            </div>
-            <div className="text-left">
-              <div className="flex items-center gap-1.5">
-                <span className="text-xs font-bold text-white tracking-tight">{t.founder.name}</span>
-                <span className="text-[10px] px-1.5 py-0.5 rounded bg-blue-500/20 text-blue-400 font-mono font-semibold">
-                  {t.founder.title}
-                </span>
-              </div>
-              <p className="text-[11px] text-slate-400 truncate max-w-[280px] sm:max-w-md">
-                {t.founder.quote}
-              </p>
-            </div>
-            <ArrowRight className={`w-3.5 h-3.5 text-slate-400 group-hover:text-white transition-all ${isRTL ? "rotate-180" : "group-hover:translate-x-1"}`} />
-          </Link>
         </div>
 
         {/* Blinking Scroll Indicator */}
@@ -435,20 +428,20 @@ export default function HomePage() {
       </section>
 
       {/* =========================================
-          3 DEDICATED PORTALS NAVIGATOR
+          VENTURE PORTFOLIO & ECOSYSTEM PROOF
           ========================================= */}
       <section className="w-full py-16 px-4 sm:px-6 lg:px-8 bg-slate-900 border-b border-slate-800 relative z-20">
         <div className="max-w-7xl mx-auto">
           <div className="text-center max-w-3xl mx-auto mb-12">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 text-blue-400 text-xs font-bold uppercase tracking-wider mb-3">
               <Sparkles className="w-3.5 h-3.5 text-blue-400" />
-              <span>{sectorsContent.gatewayTag}</span>
+              <span>Living Proof of Execution · Real Ventures</span>
             </div>
             <h2 className="text-2xl sm:text-4xl font-black text-white tracking-tight">
-              {sectorsContent.gatewayTitle}
+              We Don&apos;t Just Teach Growth Systems. We Run Them.
             </h2>
             <p className="text-xs sm:text-sm text-slate-400 mt-2">
-              {sectorsContent.gatewayDesc}
+              Our frameworks are battle-tested across physical supply chains, high-ticket real estate transactions, and handcrafted manufacturing:
             </p>
           </div>
 
@@ -462,24 +455,30 @@ export default function HomePage() {
                     <Building2 className="w-6 h-6" />
                   </div>
                   <span className="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-400 text-[10px] font-bold uppercase tracking-wider">
-                    {t.pillars.realEstateTag}
+                    Venture 01 · PropTech
                   </span>
                 </div>
 
                 <h3 className="text-xl font-bold text-white mb-2 group-hover:text-emerald-400 transition-colors">
-                  {sectorsContent.realEstatePortal}
+                  WATECH Real Estate Engine
                 </h3>
                 <p className="text-xs text-slate-400 mb-5 leading-relaxed">
-                  {sectorsContent.realEstateDesc}
+                  100% legally verified residential and commercial property deals with automated on-ground sales force tracking and developer commission engines.
                 </p>
 
                 <div className="space-y-2 mb-6">
-                  {sectorsContent.realEstatePoints.map((pt, i) => (
-                    <div key={i} className="flex items-center gap-2 text-xs text-slate-300">
-                      <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-                      <span>{pt}</span>
-                    </div>
-                  ))}
+                  <div className="flex items-center gap-2 text-xs text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                    <span>Registry & Land Title Verification</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-xs text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                    <span>Real-time ROI & Installment Calculators</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-xs text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                    <span>High-Ticket WhatsApp Direct Closers</span>
+                  </div>
                 </div>
               </div>
 
@@ -487,8 +486,8 @@ export default function HomePage() {
                 href="/real-estate"
                 className="w-full py-3.5 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-lg shadow-emerald-600/30 transition-all flex items-center justify-center gap-2 group/btn"
               >
-                <span>{sectorsContent.realEstateBtn}</span>
-                <ArrowRight className={`w-4 h-4 transition-transform ${isRTL ? "rotate-180" : "group-hover/btn:translate-x-1"}`} />
+                <span>Explore Property Engine</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
               </Link>
             </div>
 
@@ -500,24 +499,30 @@ export default function HomePage() {
                     <Sofa className="w-6 h-6" />
                   </div>
                   <span className="px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-400 text-[10px] font-bold uppercase tracking-wider">
-                    {t.pillars.furnitureTag}
+                    Venture 02 · Heritage
                   </span>
                 </div>
 
                 <h3 className="text-xl font-bold text-white mb-2 group-hover:text-amber-400 transition-colors">
-                  {sectorsContent.furniturePortal}
+                  Chiniot Royal Woodworks
                 </h3>
                 <p className="text-xs text-slate-400 mb-5 leading-relaxed">
-                  {sectorsContent.furnitureDesc}
+                  Authentic Chinioti solid Sheesham woodcraft direct from master artisans. Factory-direct digital ordering with custom wood & polish specifications.
                 </p>
 
                 <div className="space-y-2 mb-6">
-                  {sectorsContent.furniturePoints.map((pt, i) => (
-                    <div key={i} className="flex items-center gap-2 text-xs text-slate-300">
-                      <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
-                      <span>{pt}</span>
-                    </div>
-                  ))}
+                  <div className="flex items-center gap-2 text-xs text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>100% Seasoned Solid Sheesham</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-xs text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>Interactive Woodwork Estimator</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-xs text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>Zero Middlemen Factory Delivery</span>
+                  </div>
                 </div>
               </div>
 
@@ -525,46 +530,52 @@ export default function HomePage() {
                 href="/furniture"
                 className="w-full py-3.5 px-4 rounded-xl bg-amber-600 hover:bg-amber-500 text-slate-950 font-bold text-xs shadow-lg shadow-amber-600/30 transition-all flex items-center justify-center gap-2 group/btn"
               >
-                <span>{sectorsContent.furnitureBtn}</span>
-                <ArrowRight className={`w-4 h-4 transition-transform ${isRTL ? "rotate-180" : "group-hover/btn:translate-x-1"}`} />
+                <span>Explore Woodcraft Showroom</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
               </Link>
             </div>
 
-            {/* 3. Agency Portal */}
+            {/* 3. Agency & Systems Portal */}
             <div className="bg-slate-950 rounded-3xl p-6 sm:p-7 border border-blue-500/30 hover:border-blue-500 transition-all hover:shadow-2xl hover:shadow-blue-950/50 flex flex-col justify-between group">
               <div>
                 <div className="flex items-center justify-between mb-4">
                   <div className="w-12 h-12 rounded-2xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 group-hover:scale-110 transition-transform">
-                    <Rocket className="w-6 h-6" />
+                    <Sparkles className="w-6 h-6" />
                   </div>
                   <span className="px-2.5 py-1 rounded-full bg-blue-500/20 text-blue-400 text-[10px] font-bold uppercase tracking-wider">
-                    {t.agency.tag}
+                    Core Engine · WATECH
                   </span>
                 </div>
 
                 <h3 className="text-xl font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">
-                  {sectorsContent.agencyPortal}
+                  WATECH Acquisition Systems
                 </h3>
                 <p className="text-xs text-slate-400 mb-5 leading-relaxed">
-                  {sectorsContent.agencyDesc}
+                  High-converting Next.js web applications, Meta performance funnels, and 24/7 automated WhatsApp AI conversation systems.
                 </p>
 
                 <div className="space-y-2 mb-6">
-                  {sectorsContent.agencyPoints.map((pt, i) => (
-                    <div key={i} className="flex items-center gap-2 text-xs text-slate-300">
-                      <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0" />
-                      <span>{pt}</span>
-                    </div>
-                  ))}
+                  <div className="flex items-center gap-2 text-xs text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0" />
+                    <span>Dynamic Offer Builder Integration</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-xs text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0" />
+                    <span>0-Second Lead Response Workflows</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-xs text-slate-300">
+                    <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0" />
+                    <span>Custom CRM & Pipeline Management</span>
+                  </div>
                 </div>
               </div>
 
               <Link
-                href="/agency"
+                href="/offer-builder"
                 className="w-full py-3.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs shadow-lg shadow-blue-600/30 transition-all flex items-center justify-center gap-2 group/btn"
               >
-                <span>{sectorsContent.agencyBtn}</span>
-                <ArrowRight className={`w-4 h-4 transition-transform ${isRTL ? "rotate-180" : "group-hover/btn:translate-x-1"}`} />
+                <span>Launch Interactive Builder</span>
+                <ArrowRight className="w-4 h-4 transition-transform group-hover/btn:translate-x-1" />
               </Link>
             </div>
           </div>
@@ -580,6 +591,11 @@ export default function HomePage() {
           SMART INTERACTIVE SALES FUNNEL
           ========================================= */}
       <SmartSalesFunnel />
+
+      {/* =========================================
+          INTERACTIVE PROBLEM DISCOVERY GATEWAY (STAGE 2 & 3)
+          ========================================= */}
+      <ProblemDiscoveryGateway />
 
       {/* =========================================
           DIGITAL AGENCY SERVICES SECTION
@@ -600,13 +616,26 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="flex items-center gap-3 shrink-0">
+            <div className="flex flex-wrap items-center gap-3 shrink-0">
+              <Link
+                href="/offer-builder"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-emerald-600/25 transition-all group"
+              >
+                <Sparkles className="w-3.5 h-3.5" />
+                <span>Custom Offer Builder</span>
+              </Link>
+              <Link
+                href="/programs"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-bold text-xs uppercase tracking-wider transition-all"
+              >
+                <span>Growth Packages</span>
+              </Link>
               <Link
                 href="/services"
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-full bg-[#2563EB] hover:bg-blue-600 text-white font-bold text-sm shadow-lg shadow-blue-500/25 transition-all group"
+                className="inline-flex items-center gap-2 px-5 py-3 rounded-full bg-[#2563EB] hover:bg-blue-600 text-white font-bold text-xs uppercase tracking-wider shadow-lg shadow-blue-500/25 transition-all group"
               >
                 <span>{t.common.exploreMore}</span>
-                <ArrowRight className={`w-4 h-4 transition-transform ${isRTL ? "rotate-180" : "group-hover:translate-x-1"}`} />
+                <ArrowRight className={`w-3.5 h-3.5 transition-transform ${isRTL ? "rotate-180" : "group-hover:translate-x-1"}`} />
               </Link>
             </div>
           </div>
@@ -666,6 +695,127 @@ export default function HomePage() {
               <MessageCircle className="w-4 h-4" />
               <span>{sectorsContent.auditBtn}</span>
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* =========================================
+          360° BUSINESS GROWTH SYSTEM & 5 PACKAGES
+          ========================================= */}
+      <section className="w-full py-20 px-6 bg-slate-900 border-b border-slate-800 text-white">
+        <div className="max-w-7xl mx-auto space-y-16">
+          {/* Header */}
+          <div className="text-center max-w-3xl mx-auto space-y-4">
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-xs font-mono font-bold uppercase tracking-wider">
+              <Sparkles className="w-3.5 h-3.5" /> 360° Engineered Growth Partner
+            </div>
+            <h2 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
+              Solving the 4 Core Growth Bottlenecks
+            </h2>
+            <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+              Most businesses fail to scale not because they lack a good product, but because their digital presence, ad spend, and sales follow-ups operate in complete silos. WATECH synchronizes all three into one predictable revenue system.
+            </p>
+          </div>
+
+          {/* 4 Problems & WATECH Fix Grid */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div className="p-6 rounded-3xl bg-slate-950/80 border border-slate-800 space-y-3">
+              <span className="text-[10px] font-mono uppercase text-rose-400 font-bold">Problem 01</span>
+              <h3 className="font-bold text-white text-base">Unpredictable Lead Flow</h3>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Relying on word-of-mouth or boosting social posts without verified retargeting or intent tracking.
+              </p>
+              <div className="pt-2 text-[11px] text-blue-400 font-semibold flex items-center gap-1">
+                <span>WATECH Fix:</span> <span className="text-slate-300">Server-Side CAPI Funnels</span>
+              </div>
+            </div>
+
+            <div className="p-6 rounded-3xl bg-slate-950/80 border border-slate-800 space-y-3">
+              <span className="text-[10px] font-mono uppercase text-rose-400 font-bold">Problem 02</span>
+              <h3 className="font-bold text-white text-base">Low-Converting Websites</h3>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Slow, cluttered WordPress themes where 70%+ of mobile visitors bounce before seeing your offer.
+              </p>
+              <div className="pt-2 text-[11px] text-emerald-400 font-semibold flex items-center gap-1">
+                <span>WATECH Fix:</span> <span className="text-slate-300">Next.js 16 Turbo Speed</span>
+              </div>
+            </div>
+
+            <div className="p-6 rounded-3xl bg-slate-950/80 border border-slate-800 space-y-3">
+              <span className="text-[10px] font-mono uppercase text-rose-400 font-bold">Problem 03</span>
+              <h3 className="font-bold text-white text-base">Slow Inquiry Follow-Ups</h3>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Leads go cold when sales reps take 3+ hours to respond to WhatsApp or Facebook inquiries.
+              </p>
+              <div className="pt-2 text-[11px] text-purple-400 font-semibold flex items-center gap-1">
+                <span>WATECH Fix:</span> <span className="text-slate-300">&lt; 30s Automated Qualification</span>
+              </div>
+            </div>
+
+            <div className="p-6 rounded-3xl bg-slate-950/80 border border-slate-800 space-y-3">
+              <span className="text-[10px] font-mono uppercase text-rose-400 font-bold">Problem 04</span>
+              <h3 className="font-bold text-white text-base">Agency Vanity Reporting</h3>
+              <p className="text-xs text-slate-400 leading-relaxed">
+                Agencies celebrating &quot;impressions&quot; and &quot;clicks&quot; while your bank account sees zero qualified revenue.
+              </p>
+              <div className="pt-2 text-[11px] text-amber-400 font-semibold flex items-center gap-1">
+                <span>WATECH Fix:</span> <span className="text-slate-300">Net Sales Accounting & CAPI</span>
+              </div>
+            </div>
+          </div>
+
+          {/* 5 Packages Preview Cards */}
+          <div className="space-y-6 pt-6">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <h3 className="text-2xl font-black text-white">5 Battle-Tested Growth Packages</h3>
+                <p className="text-xs text-slate-400 mt-1">
+                  Engineered for each business stage with explicit deliverables, zero hidden fees, and transparent pass-through ad spend.
+                </p>
+              </div>
+              <Link
+                href="/packages"
+                className="px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs shadow-md transition-all flex items-center gap-1.5 self-start sm:self-auto"
+              >
+                View Full Package Matrix <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-4">
+              {[
+                { name: "Launchpad Foundation™", stage: "Stage 1 · Launch", desc: "Essential digital credibility, GBP map verification & Next.js landing presence.", slug: "launchpad-foundation" },
+                { name: "Digital Authority Build™", stage: "Stage 2 · Authority", desc: "High-trust branding kit, multi-channel profiles & local organic SEO domination.", slug: "digital-authority-build" },
+                { name: "Predictable Inbound Growth™", stage: "Stage 3 · Acquisition", desc: "High-ROAS Meta/Google ads with Server-Side CAPI and conversion funnels.", slug: "predictable-inbound-growth", popular: true },
+                { name: "OmniSync Scale™", stage: "Stage 4 · Multi-Channel", desc: "Omnichannel performance ads, automated WhatsApp CRM & sales pipeline sync.", slug: "omnisync-scale" },
+                { name: "Market Monopoly Enterprise™", stage: "Stage 5 · Enterprise", desc: "Custom web software, bespoke ERP/portal integration & VIP engineering SLA.", slug: "market-monopoly-enterprise" }
+              ].map((p, idx) => (
+                <div
+                  key={idx}
+                  className={`p-5 rounded-2xl border flex flex-col justify-between transition-all ${
+                    p.popular
+                      ? "bg-slate-950 border-blue-500 shadow-lg shadow-blue-500/10 ring-1 ring-blue-500/40"
+                      : "bg-slate-950/60 border-slate-800 hover:border-slate-700 hover:bg-slate-950"
+                  }`}
+                >
+                  <div className="space-y-2">
+                    <span className="text-[10px] font-mono uppercase text-blue-400 font-bold block">
+                      {p.stage}
+                    </span>
+                    <h4 className="font-bold text-white text-sm leading-snug">{p.name}</h4>
+                    <p className="text-[11px] text-slate-400 leading-relaxed">{p.desc}</p>
+                  </div>
+                  <div className="pt-4 mt-4 border-t border-slate-800/80">
+                    <Link
+                      href={`/offer-builder?package=${p.slug}`}
+                      className="text-xs font-bold text-blue-400 hover:text-white flex items-center justify-between transition-colors"
+                    >
+                      <span>Customize</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </Link>
+                  </div>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>

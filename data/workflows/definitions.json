@@ -1,0 +1,222 @@
+[
+  {
+    "id": "wf-new-lead-pipeline",
+    "name": "A. New Lead Capture & Automated Routing",
+    "description": "Captures new leads, normalizes phone, assigns designated growth specialist, and triggers instant WhatsApp response.",
+    "triggerEvent": "lead.received",
+    "conditions": [],
+    "actions": [
+      {
+        "id": "act-1",
+        "type": "update_lead_status",
+        "title": "Deduplicate & Normalize Contact",
+        "params": {
+          "defaultStatus": "new_lead"
+        }
+      },
+      {
+        "id": "act-2",
+        "type": "create_crm_deal",
+        "title": "Create CRM Pipeline Deal",
+        "params": {
+          "initialStage": "new_lead",
+          "probability": 20
+        }
+      },
+      {
+        "id": "act-3",
+        "type": "send_whatsapp",
+        "title": "Dispatch Welcome Greeting via WhatsApp Cloud API",
+        "params": {
+          "template": "watech_welcome_greeting",
+          "toPhone": "{{phone}}"
+        }
+      }
+    ],
+    "isEnabled": true,
+    "maxRetries": 3,
+    "timeoutMs": 15000,
+    "totalExecutions": 15,
+    "successfulExecutions": 15,
+    "failedExecutions": 0,
+    "lastExecutedAt": "2026-11-09T14:19:04.349Z"
+  },
+  {
+    "id": "wf-new-offer-submission",
+    "name": "B. Offer Builder Submission & Admin Triage",
+    "description": "Validates server-side pricing on custom submissions, records offer, and assigns architectural review task to Lead Strategist.",
+    "triggerEvent": "offer.submitted",
+    "conditions": [],
+    "actions": [
+      {
+        "id": "act-1",
+        "type": "create_task",
+        "title": "Create Strategic Scope Review Task",
+        "params": {
+          "priority": "high",
+          "dueDays": 1,
+          "role": "Principal Strategist"
+        }
+      },
+      {
+        "id": "act-2",
+        "type": "send_whatsapp",
+        "title": "Send Client Offer Confirmation Receipt",
+        "params": {
+          "template": "offer_received_acknowledgment"
+        }
+      }
+    ],
+    "isEnabled": true,
+    "maxRetries": 3,
+    "timeoutMs": 15000,
+    "totalExecutions": 10,
+    "successfulExecutions": 10,
+    "failedExecutions": 0,
+    "lastExecutedAt": "2026-11-09T14:19:04.360Z"
+  },
+  {
+    "id": "wf-quotation-approval-gate",
+    "name": "C. Quotation Review & Client Dispatch Gate",
+    "description": "Enforces mandatory human executive approval before binding commercial quotation is dispatched to client.",
+    "triggerEvent": "quotation.created",
+    "conditions": [],
+    "actions": [
+      {
+        "id": "act-1",
+        "type": "require_human_approval",
+        "title": "Executive Approval Gate: Commercial Terms Verification",
+        "params": {},
+        "requiresHumanApproval": true,
+        "approvalDescription": "Review setup fees, monthly retainers, and deliverable inclusions before external dispatch."
+      },
+      {
+        "id": "act-2",
+        "type": "send_email",
+        "title": "Dispatch Approved Quotation PDF via Resend",
+        "params": {
+          "subject": "Your WATECH Solutions Official Proposal"
+        }
+      },
+      {
+        "id": "act-3",
+        "type": "send_whatsapp",
+        "title": "Send Instant WhatsApp Proposal Link",
+        "params": {
+          "template": "proposal_ready_notice"
+        }
+      }
+    ],
+    "isEnabled": true,
+    "maxRetries": 2,
+    "timeoutMs": 30000,
+    "totalExecutions": 10,
+    "successfulExecutions": 7,
+    "failedExecutions": 0,
+    "lastExecutedAt": "2026-11-09T14:19:04.369Z"
+  },
+  {
+    "id": "wf-client-onboarding-orchestration",
+    "name": "D. Won Deal to Project Delivery Onboarding",
+    "description": "Automatically provisions PRJ-YYYY-XXXX workspace upon quotation approval, generates milestones, and creates asset requests.",
+    "triggerEvent": "quotation.approved",
+    "conditions": [],
+    "actions": [
+      {
+        "id": "act-1",
+        "type": "create_project",
+        "title": "Provision Project Workspace & Milestones",
+        "params": {
+          "targetLaunchDays": 21
+        }
+      },
+      {
+        "id": "act-2",
+        "type": "send_whatsapp",
+        "title": "Send Client Delivery Portal Link (Zero-Password Delegation)",
+        "params": {
+          "template": "onboarding_welcome_portal"
+        }
+      }
+    ],
+    "isEnabled": true,
+    "maxRetries": 3,
+    "timeoutMs": 20000,
+    "totalExecutions": 6,
+    "successfulExecutions": 6,
+    "failedExecutions": 0,
+    "lastExecutedAt": "2026-11-09T14:19:04.374Z"
+  },
+  {
+    "id": "wf-overdue-followup-escalation",
+    "name": "E. Overdue Delivery Task Escalation",
+    "description": "Detects overdue milestone tasks and escalates directly to assigned team member and Operations Lead.",
+    "triggerEvent": "task.overdue",
+    "conditions": [],
+    "actions": [
+      {
+        "id": "act-1",
+        "type": "send_whatsapp",
+        "title": "Send Priority Team Reminder Alert",
+        "params": {
+          "template": "internal_task_overdue_alert"
+        }
+      },
+      {
+        "id": "act-2",
+        "type": "update_lead_status",
+        "title": "Log Audit Flag in Project Delivery Board",
+        "params": {
+          "flag": "overdue_escalated"
+        }
+      }
+    ],
+    "isEnabled": true,
+    "maxRetries": 2,
+    "timeoutMs": 15000,
+    "totalExecutions": 5,
+    "successfulExecutions": 5,
+    "failedExecutions": 0,
+    "lastExecutedAt": "2026-11-09T14:19:04.379Z"
+  },
+  {
+    "id": "wf-project-completion-signoff",
+    "name": "F. Final QA Sign-Off & Project Handover",
+    "description": "Verifies deliverables, enforces mandatory Admin sign-off, dispatches handover report, and archives project.",
+    "triggerEvent": "project.completed",
+    "conditions": [],
+    "actions": [
+      {
+        "id": "act-1",
+        "type": "require_human_approval",
+        "title": "Mandatory Agency Principal Sign-Off Gate",
+        "params": {},
+        "requiresHumanApproval": true,
+        "approvalDescription": "Confirm all milestones are paid and deliverables meet WATECH quality standards."
+      },
+      {
+        "id": "act-2",
+        "type": "send_email",
+        "title": "Send Official Handover Dossier & Warranty Certificate",
+        "params": {
+          "template": "project_completion_dossier"
+        }
+      },
+      {
+        "id": "act-3",
+        "type": "send_whatsapp",
+        "title": "Notify Client via WhatsApp with Client Feedback Survey",
+        "params": {
+          "template": "project_success_feedback"
+        }
+      }
+    ],
+    "isEnabled": true,
+    "maxRetries": 2,
+    "timeoutMs": 30000,
+    "totalExecutions": 2,
+    "successfulExecutions": 2,
+    "failedExecutions": 0,
+    "lastExecutedAt": "2026-11-09T14:16:48.647Z"
+  }
+]

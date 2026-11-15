@@ -1,0 +1,80 @@
+[
+  {
+    "id": "doc-1794238460033-997",
+    "customerId": "cust-almiraj-01",
+    "title": "Updated Vector SVG Logo 2026",
+    "category": "brand_assets",
+    "fileName": "almiraj-logo-vector.svg",
+    "fileSizeBytes": 180000,
+    "fileType": "image/svg+xml",
+    "fileUrl": "https://storage.googleapis.com/watech-vault/almiraj-logo-vector.svg",
+    "uploadedBy": "customer",
+    "uploadedAt": "2026-11-09T15:34:20.033Z",
+    "isVerified": true
+  },
+  {
+    "id": "doc-1794238417013-382",
+    "customerId": "cust-almiraj-01",
+    "title": "Updated Vector SVG Logo 2026",
+    "category": "brand_assets",
+    "fileName": "almiraj-logo-vector.svg",
+    "fileSizeBytes": 180000,
+    "fileType": "image/svg+xml",
+    "fileUrl": "https://storage.googleapis.com/watech-vault/almiraj-logo-vector.svg",
+    "uploadedBy": "customer",
+    "uploadedAt": "2026-11-09T15:33:37.013Z",
+    "isVerified": true
+  },
+  {
+    "id": "doc-1794238256335-495",
+    "customerId": "cust-almiraj-01",
+    "title": "Updated Vector SVG Logo 2026",
+    "category": "brand_assets",
+    "fileName": "almiraj-logo-vector.svg",
+    "fileSizeBytes": 180000,
+    "fileType": "image/svg+xml",
+    "fileUrl": "https://storage.googleapis.com/watech-vault/almiraj-logo-vector.svg",
+    "uploadedBy": "customer",
+    "uploadedAt": "2026-11-09T15:30:56.335Z",
+    "isVerified": true
+  },
+  {
+    "id": "doc-1794237065847-819",
+    "customerId": "cust-almiraj-01",
+    "title": "Updated Vector SVG Logo 2026",
+    "category": "brand_assets",
+    "fileName": "almiraj-logo-vector.svg",
+    "fileSizeBytes": 180000,
+    "fileType": "image/svg+xml",
+    "fileUrl": "https://storage.googleapis.com/watech-vault/almiraj-logo-vector.svg",
+    "uploadedBy": "customer",
+    "uploadedAt": "2026-11-09T15:11:05.847Z",
+    "isVerified": true
+  },
+  {
+    "id": "doc-1",
+    "customerId": "cust-almiraj-01",
+    "title": "Al-Miraj Master Brand Vectors Suite",
+    "category": "brand_assets",
+    "fileName": "al-miraj-brand-assets.zip",
+    "fileSizeBytes": 4200000,
+    "fileType": "application/zip",
+    "fileUrl": "https://storage.googleapis.com/watech-vault/al-miraj-brand-assets.zip",
+    "uploadedBy": "customer",
+    "uploadedAt": "2026-11-04T15:11:05.731Z",
+    "isVerified": true
+  },
+  {
+    "id": "doc-2",
+    "customerId": "cust-almiraj-01",
+    "title": "Commercial Master Service Agreement (MSA)",
+    "category": "contracts",
+    "fileName": "WATECH-MSA-AlMiraj-2026.pdf",
+    "fileSizeBytes": 840000,
+    "fileType": "application/pdf",
+    "fileUrl": "https://storage.googleapis.com/watech-vault/WATECH-MSA-AlMiraj-2026.pdf",
+    "uploadedBy": "watech_admin",
+    "uploadedAt": "2026-11-05T15:11:05.731Z",
+    "isVerified": true
+  }
+]

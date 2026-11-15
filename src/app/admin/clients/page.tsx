@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState, useMemo } from "react";
+import Link from "next/link";
 import {
   Users,
   Search,
@@ -19,6 +20,7 @@ import {
   Send,
   Bell,
   Trash2,
+  Sparkles,
 } from "lucide-react";
 import { INITIAL_CLIENTS, ClientItem } from "@/lib/firebase/admin-service";
 import { formatDate } from "@/lib/utils/formatters";
@@ -191,6 +193,13 @@ export default function AdminClientsPage() {
             <Printer className="w-3.5 h-3.5" />
             <span>Print Report</span>
           </button>
+          <Link
+            href="/admin/crm"
+            className="flex items-center gap-2 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition-all shadow-md shadow-blue-600/30"
+          >
+            <Sparkles className="w-3.5 h-3.5" />
+            <span>Open Pipeline Board</span>
+          </Link>
           <button
             onClick={() => setIsAddModalOpen(true)}
             className="flex items-center gap-2 px-4 py-2 rounded-xl bg-purple-600 hover:bg-purple-500 text-white text-xs font-bold shadow-lg shadow-purple-600/20 transition-all cursor-pointer"

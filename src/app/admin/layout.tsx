@@ -30,6 +30,10 @@ import {
   AlertTriangle,
   Clock,
   User,
+  FolderKanban,
+  Plug,
+  Workflow,
+  Sparkles,
 } from "lucide-react";
 import { INITIAL_NOTIFICATIONS, NotificationItem } from "@/lib/firebase/admin-service";
 import { BrandMark } from "@/components/common/brand-logo";
@@ -154,6 +158,8 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
 
   const navItems = [
     { href: "/admin", label: "Dashboard", icon: LayoutDashboard },
+    { href: "/admin/crm", label: "Unified CRM", icon: Users, badge: "Pipeline" },
+    { href: "/admin/projects", label: "Project Delivery", icon: FolderKanban, badge: "Delivery" },
     { href: "/admin/properties", label: "Properties", icon: Building2 },
     { href: "/admin/furniture", label: "Furniture", icon: Armchair },
     { href: "/admin/events", label: "Events", icon: Cake },
@@ -163,6 +169,9 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     { href: "/admin/inquiries", label: "Inquiries", icon: MessageSquare, badge: "3" },
     { href: "/admin/notifications", label: "Alerts", icon: Bell, badge: unreadCount > 0 ? String(unreadCount) : undefined },
     { href: "/admin/reports", label: "Reports", icon: BarChart3 },
+    { href: "/admin/integrations", label: "Integrations Hub", icon: Plug, badge: "Hub" },
+    { href: "/admin/workflows", label: "Workflows", icon: Workflow, badge: "Auto" },
+    { href: "/admin/ai-assistant", label: "AI Operations", icon: Sparkles, badge: "AI" },
     { href: "/admin/settings", label: "Settings", icon: Settings },
   ];
 

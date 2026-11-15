@@ -44,6 +44,7 @@ export interface EventItem {
   capacity: number;
   menuType: "Desi" | "Chinese" | "BBQ" | "Continental";
   packagePrice: number;
+  pricingPerHead?: number;
   eventDate: string;
   image: string;
   gallery: string[];

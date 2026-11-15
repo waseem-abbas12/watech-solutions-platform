@@ -1,0 +1,82 @@
+[
+  {
+    "recipientId": "cust-tariq-miraj",
+    "title": "Invoice Settled",
+    "message": "Your payment for invoice INV-2026-0001 has been confirmed.",
+    "type": "invoice_issued",
+    "linkUrl": "/portal/invoices",
+    "id": "notif-1794238262061-q3a2",
+    "isRead": true,
+    "createdAt": "2026-11-09T15:31:02.061Z"
+  },
+  {
+    "recipientId": "cust-tariq-miraj",
+    "title": "Reply on Ticket TICK-2026-0003",
+    "message": "Bilal Tariq replied to your inquiry: \"Custom Catalog Lead Form Integration Inquiry\"",
+    "type": "ticket_reply",
+    "linkUrl": "/portal/support",
+    "id": "notif-1794238262045-knwb",
+    "isRead": false,
+    "createdAt": "2026-11-09T15:31:02.045Z"
+  },
+  {
+    "recipientId": "admin",
+    "title": "New Ticket: TICK-2026-0003",
+    "message": "Al-Miraj Wood Crafts Chiniot: Custom Catalog Lead Form Integration Inquiry",
+    "type": "ticket_reply",
+    "linkUrl": "/admin/support",
+    "id": "notif-1794238262040-lion",
+    "isRead": false,
+    "createdAt": "2026-11-09T15:31:02.040Z"
+  },
+  {
+    "recipientId": "cust-tariq-miraj",
+    "title": "Invoice Settled",
+    "message": "Your payment for invoice INV-2026-0001 has been confirmed.",
+    "type": "invoice_issued",
+    "linkUrl": "/portal/invoices",
+    "id": "notif-1794238069773-5dqo",
+    "isRead": true,
+    "createdAt": "2026-11-09T15:27:49.773Z"
+  },
+  {
+    "recipientId": "cust-tariq-miraj",
+    "title": "Reply on Ticket TICK-2026-0002",
+    "message": "Bilal Tariq replied to your inquiry: \"Custom Catalog Lead Form Integration Inquiry\"",
+    "type": "ticket_reply",
+    "linkUrl": "/portal/support",
+    "id": "notif-1794238069753-nt8y",
+    "isRead": false,
+    "createdAt": "2026-11-09T15:27:49.753Z"
+  },
+  {
+    "recipientId": "admin",
+    "title": "New Ticket: TICK-2026-0002",
+    "message": "Al-Miraj Wood Crafts Chiniot: Custom Catalog Lead Form Integration Inquiry",
+    "type": "ticket_reply",
+    "linkUrl": "/admin/support",
+    "id": "notif-1794238069745-osc4",
+    "isRead": false,
+    "createdAt": "2026-11-09T15:27:49.745Z"
+  },
+  {
+    "id": "notif-01",
+    "recipientId": "cust-tariq-miraj",
+    "title": "Milestone 1 Completed",
+    "message": "Sprint 1 UI showcase for Chinioti furniture catalog is live on staging.",
+    "type": "milestone_completed",
+    "linkUrl": "/portal/projects",
+    "isRead": false,
+    "createdAt": "2026-11-07T12:00:00Z"
+  },
+  {
+    "id": "notif-02",
+    "recipientId": "cust-tariq-miraj",
+    "title": "Support Ticket Update",
+    "message": "Hamza Farooq replied to ticket TICK-2026-0001 (Facebook Pixel Setup).",
+    "type": "ticket_reply",
+    "linkUrl": "/portal/support",
+    "isRead": false,
+    "createdAt": "2026-11-06T10:45:00Z"
+  }
+]

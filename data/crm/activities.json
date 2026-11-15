@@ -1,0 +1,210 @@
+[
+  {
+    "id": "act-1794233944355-253",
+    "dealId": "deal-1794233944354",
+    "contactId": "CONT-1794233944353-194",
+    "type": "system",
+    "title": "Lead Created in CRM",
+    "description": "Originated via website_offer_builder (Deal: DEAL-2026-F3E4) with score 57/100.",
+    "performerName": "System Automation",
+    "timestamp": "2026-11-09T14:19:04.355Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794233808711-759",
+    "dealId": "deal-1794233808709",
+    "contactId": "CONT-1794233808666-406",
+    "type": "system",
+    "title": "Lead Created in CRM",
+    "description": "Originated via website_offer_builder (Deal: DEAL-2026-C6AE) with score 32/100.",
+    "performerName": "System Automation",
+    "timestamp": "2026-11-09T14:16:48.711Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794233808677-481",
+    "dealId": "deal-1794233808675",
+    "contactId": "CONT-1794233808666-406",
+    "type": "system",
+    "title": "Lead Created in CRM",
+    "description": "Originated via website_offer_builder (Deal: DEAL-2026-3FA6) with score 32/100.",
+    "performerName": "System Automation",
+    "timestamp": "2026-11-09T14:16:48.677Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229926308-778",
+    "dealId": "deal-1794229926293",
+    "contactId": "cont-test",
+    "type": "task",
+    "title": "Send Revised Contract SLA",
+    "description": "Prepare formal agency agreement.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:12:06.308Z",
+    "dueDate": "2026-11-08T13:12:06.308Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229926307-896",
+    "dealId": "deal-1794229926293",
+    "contactId": "cont-test",
+    "type": "call",
+    "title": "15-Min Strategy Discovery Phone Call",
+    "description": "Discussed buyer qualification criteria and Meta CAPI timeline.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:12:06.307Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229926306-723",
+    "dealId": "deal-1794229926304",
+    "contactId": "CONT-1794229926302-148",
+    "type": "system",
+    "title": "Lead Created in CRM",
+    "description": "Originated via manual_admin (Deal: DEAL-2026-F2EA) with score 55/100.",
+    "performerName": "System Automation",
+    "timestamp": "2026-11-09T13:12:06.306Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229926301-813",
+    "dealId": "deal-1794229926293",
+    "contactId": "CONT-1794229789159-170",
+    "type": "stage_change",
+    "title": "Stage Changed to Closed Won",
+    "description": "Moved from Proposal Sent to Closed Won.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:12:06.301Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229926298-407",
+    "dealId": "deal-1794229926293",
+    "contactId": "CONT-1794229789159-170",
+    "type": "stage_change",
+    "title": "Stage Changed to Proposal Sent",
+    "description": "Moved from Qualified to Proposal Sent.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:12:06.298Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229926297-615",
+    "dealId": "deal-1794229926293",
+    "contactId": "CONT-1794229789159-170",
+    "type": "stage_change",
+    "title": "Stage Changed to Qualified",
+    "description": "Moved from New Lead to Qualified.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:12:06.297Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229926295-614",
+    "dealId": "deal-1794229926293",
+    "contactId": "CONT-1794229789159-170",
+    "type": "system",
+    "title": "Lead Created in CRM",
+    "description": "Originated via offer_builder (Deal: DEAL-2026-19B6) with score 84/100.",
+    "performerName": "System Automation",
+    "timestamp": "2026-11-09T13:12:06.295Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229789183-935",
+    "dealId": "deal-1794229789173",
+    "contactId": "cont-test",
+    "type": "task",
+    "title": "Send Revised Contract SLA",
+    "description": "Prepare formal agency agreement.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:09:49.183Z",
+    "dueDate": "2026-11-08T13:09:49.183Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229789182-435",
+    "dealId": "deal-1794229789173",
+    "contactId": "cont-test",
+    "type": "call",
+    "title": "15-Min Strategy Discovery Phone Call",
+    "description": "Discussed buyer qualification criteria and Meta CAPI timeline.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:09:49.182Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229789181-975",
+    "dealId": "deal-1794229789173",
+    "contactId": "CONT-1794229789159-170",
+    "type": "stage_change",
+    "title": "Stage Changed to Closed Won",
+    "description": "Moved from Proposal Sent to Closed Won.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:09:49.181Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229789179-428",
+    "dealId": "deal-1794229789173",
+    "contactId": "CONT-1794229789159-170",
+    "type": "stage_change",
+    "title": "Stage Changed to Proposal Sent",
+    "description": "Moved from Qualified to Proposal Sent.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:09:49.179Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229789177-554",
+    "dealId": "deal-1794229789173",
+    "contactId": "CONT-1794229789159-170",
+    "type": "stage_change",
+    "title": "Stage Changed to Qualified",
+    "description": "Moved from New Lead to Qualified.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-09T13:09:49.177Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-1794229789175-115",
+    "dealId": "deal-1794229789173",
+    "contactId": "CONT-1794229789159-170",
+    "type": "system",
+    "title": "Lead Created in CRM",
+    "description": "Originated via offer_builder (Deal: DEAL-2026-AA15) with score 84/100.",
+    "performerName": "System Automation",
+    "timestamp": "2026-11-09T13:09:49.175Z",
+    "isCompleted": true
+  },
+  {
+    "id": "act-01",
+    "dealId": "deal-001",
+    "contactId": "cont-usman",
+    "type": "call",
+    "title": "Introductory Strategy Call with Muhammad Usman",
+    "description": "Discussed ad budget comfort of PKR 250k/mo. Explained CAPI server tracking benefits.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-08T16:00:00Z"
+  },
+  {
+    "id": "act-02",
+    "dealId": "deal-001",
+    "contactId": "cont-usman",
+    "type": "proposal",
+    "title": "Custom Offer Blueprint Dispatched via WhatsApp",
+    "description": "Sent interactive blueprint and pricing summary (PKR 95k Setup + PKR 85k/mo).",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-08T18:30:00Z"
+  },
+  {
+    "id": "act-03",
+    "dealId": "deal-002",
+    "contactId": "cont-tariq",
+    "type": "meeting",
+    "title": "Chiniot Factory & Showroom Video Conference",
+    "description": "Reviewed catalog categories (Bridal sets, Sheesham dining). Agreed on 3-week delivery milestone.",
+    "performerName": "Waseem Abbas",
+    "timestamp": "2026-11-08T11:00:00Z"
+  }
+]

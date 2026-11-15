@@ -1,0 +1,420 @@
+[
+  {
+    "id": "inv-1794238258799-h7de",
+    "invoiceNumber": "INV-2026-0006",
+    "customerId": "cust-test-urban",
+    "customerName": "Kamran Shah",
+    "customerCompany": "Urban Living Real Estate",
+    "customerEmail": "billing@client.com",
+    "issueDate": "2026-11-09",
+    "dueDate": "2026-11-16",
+    "status": "issued",
+    "lineItems": [
+      {
+        "id": "li-ret-1794238258798",
+        "description": "Real Estate Growth Retainer (MONTHLY Retainer)",
+        "type": "retainer",
+        "quantity": 1,
+        "unitPricePKR": 90000,
+        "amountPKR": 90000,
+        "isPassThrough": false,
+        "serviceId": "srv-marketing"
+      },
+      {
+        "id": "li-pt-1794238258798",
+        "description": "Direct Advertising & Meta Media Pass-Through Budget",
+        "type": "pass_through",
+        "quantity": 1,
+        "unitPricePKR": 50000,
+        "amountPKR": 50000,
+        "isPassThrough": true,
+        "serviceId": "srv-ad-passthrough"
+      }
+    ],
+    "subtotalPKR": 140000,
+    "setupFeeTotalPKR": 0,
+    "retainerTotalPKR": 90000,
+    "passThroughTotalPKR": 50000,
+    "taxPKR": 0,
+    "discountPKR": 0,
+    "totalAmountPKR": 140000,
+    "amountPaidPKR": 0,
+    "balanceDuePKR": 140000,
+    "paymentTerms": "Monthly Retainer",
+    "bankDetails": {
+      "bankName": "Habib Bank Limited (HBL) Corporate",
+      "accountTitle": "WATECH SOLUTIONS SMC PVT LTD",
+      "iban": "PK36HABB0001234567890123",
+      "raastId": "raast@watech.pk",
+      "branchCode": "0421",
+      "swiftCode": "HABBPKKA"
+    },
+    "payments": [],
+    "internalNotes": "Auto-generated retainer subscription from sub-1794238258796-lw1y",
+    "createdAt": "2026-11-09T15:30:58.800Z",
+    "updatedAt": "2026-11-09T15:30:58.800Z"
+  },
+  {
+    "id": "inv-1794238258782-2cxg",
+    "invoiceNumber": "INV-2026-0005",
+    "customerId": "cust-test-urban",
+    "customerName": "Kamran Shah",
+    "customerCompany": "Urban Living Real Estate",
+    "customerEmail": "kamran@urbanliving.pk",
+    "issueDate": "2026-11-09",
+    "dueDate": "2026-11-16",
+    "status": "paid",
+    "lineItems": [
+      {
+        "id": "li-t1",
+        "description": "High-Converting Real Estate Lead Generation Portal",
+        "type": "setup",
+        "quantity": 1,
+        "unitPricePKR": 250000,
+        "amountPKR": 250000,
+        "isPassThrough": false
+      },
+      {
+        "id": "li-t2",
+        "description": "Monthly CRM & Lead Nurturing Retainer",
+        "type": "retainer",
+        "quantity": 1,
+        "unitPricePKR": 75000,
+        "amountPKR": 75000,
+        "isPassThrough": false
+      },
+      {
+        "id": "li-t3",
+        "description": "Meta Ads Real Estate Buyer Acquisition Pass-Through",
+        "type": "pass_through",
+        "quantity": 1,
+        "unitPricePKR": 100000,
+        "amountPKR": 100000,
+        "isPassThrough": true
+      }
+    ],
+    "subtotalPKR": 425000,
+    "setupFeeTotalPKR": 250000,
+    "retainerTotalPKR": 75000,
+    "passThroughTotalPKR": 100000,
+    "taxPKR": 0,
+    "discountPKR": 0,
+    "totalAmountPKR": 425000,
+    "amountPaidPKR": 425000,
+    "balanceDuePKR": 0,
+    "paymentTerms": "Milestone 50/50",
+    "bankDetails": {
+      "bankName": "Habib Bank Limited (HBL) Corporate",
+      "accountTitle": "WATECH SOLUTIONS SMC PVT LTD",
+      "iban": "PK36HABB0001234567890123",
+      "raastId": "raast@watech.pk",
+      "branchCode": "0421",
+      "swiftCode": "HABBPKKA"
+    },
+    "payments": [
+      {
+        "paymentId": "pay-1794238258787-hevo",
+        "invoiceId": "inv-1794238258782-2cxg",
+        "amountPKR": 200000,
+        "method": "hbl_bank_transfer",
+        "transactionReference": "HBL-FT-TEST-1794238258784",
+        "payerName": "Urban Living Pvt Ltd",
+        "paymentDate": "2026-11-09T15:30:58.787Z",
+        "verifiedBy": "Waseem Abbas (Finance Director)",
+        "verifiedAt": "2026-11-09T15:30:58.787Z",
+        "notes": "Initial 50% milestone advance"
+      },
+      {
+        "paymentId": "pay-1794238258794-3rv8",
+        "invoiceId": "inv-1794238258782-2cxg",
+        "amountPKR": 225000,
+        "method": "raast_instant",
+        "transactionReference": "RAAST-TEST-1794238258791",
+        "payerName": "Urban Living Pvt Ltd",
+        "paymentDate": "2026-11-09T15:30:58.794Z",
+        "verifiedBy": "Waseem Abbas",
+        "verifiedAt": "2026-11-09T15:30:58.794Z"
+      }
+    ],
+    "createdAt": "2026-11-09T15:30:58.782Z",
+    "updatedAt": "2026-11-09T15:30:58.794Z"
+  },
+  {
+    "id": "inv-1794237764063-ahgf",
+    "invoiceNumber": "INV-2026-0004",
+    "customerId": "cust-test-urban",
+    "customerName": "Kamran Shah",
+    "customerCompany": "Urban Living Real Estate",
+    "customerEmail": "billing@client.com",
+    "issueDate": "2026-11-09",
+    "dueDate": "2026-11-16",
+    "status": "issued",
+    "lineItems": [
+      {
+        "id": "li-ret-1794237764062",
+        "description": "Real Estate Growth Retainer (MONTHLY Retainer)",
+        "type": "retainer",
+        "quantity": 1,
+        "unitPricePKR": 90000,
+        "amountPKR": 90000,
+        "isPassThrough": false,
+        "serviceId": "srv-marketing"
+      },
+      {
+        "id": "li-pt-1794237764062",
+        "description": "Direct Advertising & Meta Media Pass-Through Budget",
+        "type": "pass_through",
+        "quantity": 1,
+        "unitPricePKR": 50000,
+        "amountPKR": 50000,
+        "isPassThrough": true,
+        "serviceId": "srv-ad-passthrough"
+      }
+    ],
+    "subtotalPKR": 140000,
+    "setupFeeTotalPKR": 0,
+    "retainerTotalPKR": 90000,
+    "passThroughTotalPKR": 50000,
+    "taxPKR": 0,
+    "discountPKR": 0,
+    "totalAmountPKR": 140000,
+    "amountPaidPKR": 0,
+    "balanceDuePKR": 140000,
+    "paymentTerms": "Monthly Retainer",
+    "bankDetails": {
+      "bankName": "Habib Bank Limited (HBL) Corporate",
+      "accountTitle": "WATECH SOLUTIONS SMC PVT LTD",
+      "iban": "PK36HABB0001234567890123",
+      "raastId": "raast@watech.pk",
+      "branchCode": "0421",
+      "swiftCode": "HABBPKKA"
+    },
+    "payments": [],
+    "internalNotes": "Auto-generated retainer subscription from sub-1794237764060-u2vl",
+    "createdAt": "2026-11-09T15:22:44.065Z",
+    "updatedAt": "2026-11-09T15:22:44.065Z"
+  },
+  {
+    "id": "inv-1794237764044-hzm5",
+    "invoiceNumber": "INV-2026-0003",
+    "customerId": "cust-test-urban",
+    "customerName": "Kamran Shah",
+    "customerCompany": "Urban Living Real Estate",
+    "customerEmail": "kamran@urbanliving.pk",
+    "issueDate": "2026-11-09",
+    "dueDate": "2026-11-16",
+    "status": "paid",
+    "lineItems": [
+      {
+        "id": "li-t1",
+        "description": "High-Converting Real Estate Lead Generation Portal",
+        "type": "setup",
+        "quantity": 1,
+        "unitPricePKR": 250000,
+        "amountPKR": 250000,
+        "isPassThrough": false
+      },
+      {
+        "id": "li-t2",
+        "description": "Monthly CRM & Lead Nurturing Retainer",
+        "type": "retainer",
+        "quantity": 1,
+        "unitPricePKR": 75000,
+        "amountPKR": 75000,
+        "isPassThrough": false
+      },
+      {
+        "id": "li-t3",
+        "description": "Meta Ads Real Estate Buyer Acquisition Pass-Through",
+        "type": "pass_through",
+        "quantity": 1,
+        "unitPricePKR": 100000,
+        "amountPKR": 100000,
+        "isPassThrough": true
+      }
+    ],
+    "subtotalPKR": 425000,
+    "setupFeeTotalPKR": 250000,
+    "retainerTotalPKR": 75000,
+    "passThroughTotalPKR": 100000,
+    "taxPKR": 0,
+    "discountPKR": 0,
+    "totalAmountPKR": 425000,
+    "amountPaidPKR": 425000,
+    "balanceDuePKR": 0,
+    "paymentTerms": "Milestone 50/50",
+    "bankDetails": {
+      "bankName": "Habib Bank Limited (HBL) Corporate",
+      "accountTitle": "WATECH SOLUTIONS SMC PVT LTD",
+      "iban": "PK36HABB0001234567890123",
+      "raastId": "raast@watech.pk",
+      "branchCode": "0421",
+      "swiftCode": "HABBPKKA"
+    },
+    "payments": [
+      {
+        "paymentId": "pay-1794237764050-uwqm",
+        "invoiceId": "inv-1794237764044-hzm5",
+        "amountPKR": 200000,
+        "method": "hbl_bank_transfer",
+        "transactionReference": "HBL-FT-TEST-1794237764047",
+        "payerName": "Urban Living Pvt Ltd",
+        "paymentDate": "2026-11-09T15:22:44.050Z",
+        "verifiedBy": "Waseem Abbas (Finance Director)",
+        "verifiedAt": "2026-11-09T15:22:44.050Z",
+        "notes": "Initial 50% milestone advance"
+      },
+      {
+        "paymentId": "pay-1794237764057-cziw",
+        "invoiceId": "inv-1794237764044-hzm5",
+        "amountPKR": 225000,
+        "method": "raast_instant",
+        "transactionReference": "RAAST-TEST-1794237764055",
+        "payerName": "Urban Living Pvt Ltd",
+        "paymentDate": "2026-11-09T15:22:44.057Z",
+        "verifiedBy": "Waseem Abbas",
+        "verifiedAt": "2026-11-09T15:22:44.057Z"
+      }
+    ],
+    "createdAt": "2026-11-09T15:22:44.045Z",
+    "updatedAt": "2026-11-09T15:22:44.057Z"
+  },
+  {
+    "id": "inv-seed-01",
+    "invoiceNumber": "INV-2026-0001",
+    "customerId": "cust-tariq-miraj",
+    "customerName": "Tariq Miraj",
+    "customerCompany": "Al-Miraj Wood Crafts Chiniot",
+    "customerEmail": "tariq@almiraj.pk",
+    "quotationId": "quote-seed-01",
+    "projectId": "PRJ-2026-0041",
+    "issueDate": "2026-11-01",
+    "dueDate": "2026-11-08",
+    "status": "paid",
+    "lineItems": [
+      {
+        "id": "li-01",
+        "description": "Custom Next.js 16 E-Commerce Catalog & Chinioti Wood Showcase (50% Milestone)",
+        "type": "setup",
+        "quantity": 1,
+        "unitPricePKR": 175000,
+        "amountPKR": 175000,
+        "isPassThrough": false,
+        "serviceId": "srv-web-dev"
+      },
+      {
+        "id": "li-02",
+        "description": "High-Speed Cloudflare Enterprise Hosting & Domain Setup",
+        "type": "setup",
+        "quantity": 1,
+        "unitPricePKR": 25000,
+        "amountPKR": 25000,
+        "isPassThrough": false,
+        "serviceId": "srv-hosting"
+      }
+    ],
+    "subtotalPKR": 200000,
+    "setupFeeTotalPKR": 200000,
+    "retainerTotalPKR": 0,
+    "passThroughTotalPKR": 0,
+    "taxPKR": 0,
+    "discountPKR": 0,
+    "totalAmountPKR": 200000,
+    "amountPaidPKR": 200000,
+    "balanceDuePKR": 0,
+    "paymentTerms": "Milestone 50/50",
+    "bankDetails": {
+      "bankName": "Habib Bank Limited (HBL) Corporate",
+      "accountTitle": "WATECH SOLUTIONS SMC PVT LTD",
+      "iban": "PK36HABB0001234567890123",
+      "raastId": "raast@watech.pk",
+      "branchCode": "0421",
+      "swiftCode": "HABBPKKA"
+    },
+    "payments": [
+      {
+        "paymentId": "pay-seed-01",
+        "invoiceId": "inv-seed-01",
+        "amountPKR": 200000,
+        "method": "hbl_bank_transfer",
+        "transactionReference": "HBL-FT-994821045",
+        "payerName": "Al-Miraj Wood Crafts Ltd",
+        "paymentDate": "2026-11-02T14:30:00Z",
+        "verifiedBy": "Waseem Abbas (Finance Director)",
+        "verifiedAt": "2026-11-02T15:00:00Z",
+        "notes": "Verified via HBL Corporate Internet Banking Statement"
+      }
+    ],
+    "createdAt": "2026-11-01T10:00:00Z",
+    "updatedAt": "2026-11-02T15:00:00Z"
+  },
+  {
+    "id": "inv-seed-02",
+    "invoiceNumber": "INV-2026-0002",
+    "customerId": "cust-tariq-miraj",
+    "customerName": "Tariq Miraj",
+    "customerCompany": "Al-Miraj Wood Crafts Chiniot",
+    "customerEmail": "tariq@almiraj.pk",
+    "quotationId": "quote-seed-01",
+    "projectId": "PRJ-2026-0041",
+    "issueDate": "2026-11-05",
+    "dueDate": "2026-11-15",
+    "status": "partially_paid",
+    "lineItems": [
+      {
+        "id": "li-03",
+        "description": "Monthly Omnichannel Performance Marketing Retainer (Nov 2026)",
+        "type": "retainer",
+        "quantity": 1,
+        "unitPricePKR": 85000,
+        "amountPKR": 85000,
+        "isPassThrough": false,
+        "serviceId": "srv-marketing"
+      },
+      {
+        "id": "li-04",
+        "description": "Direct Meta (Facebook/Instagram) Ad Spend Pass-Through Budget",
+        "type": "pass_through",
+        "quantity": 1,
+        "unitPricePKR": 60000,
+        "amountPKR": 60000,
+        "isPassThrough": true,
+        "serviceId": "srv-ad-passthrough"
+      }
+    ],
+    "subtotalPKR": 145000,
+    "setupFeeTotalPKR": 0,
+    "retainerTotalPKR": 85000,
+    "passThroughTotalPKR": 60000,
+    "taxPKR": 0,
+    "discountPKR": 0,
+    "totalAmountPKR": 145000,
+    "amountPaidPKR": 85000,
+    "balanceDuePKR": 60000,
+    "paymentTerms": "Monthly Retainer",
+    "bankDetails": {
+      "bankName": "Habib Bank Limited (HBL) Corporate",
+      "accountTitle": "WATECH SOLUTIONS SMC PVT LTD",
+      "iban": "PK36HABB0001234567890123",
+      "raastId": "raast@watech.pk",
+      "branchCode": "0421",
+      "swiftCode": "HABBPKKA"
+    },
+    "payments": [
+      {
+        "paymentId": "pay-seed-02",
+        "invoiceId": "inv-seed-02",
+        "amountPKR": 85000,
+        "method": "raast_instant",
+        "transactionReference": "RAAST-PK-20261106-9921",
+        "payerName": "Tariq Miraj",
+        "paymentDate": "2026-11-06T11:20:00Z",
+        "verifiedBy": "Waseem Abbas (Finance Director)",
+        "verifiedAt": "2026-11-06T11:45:00Z",
+        "notes": "Agency retainer portion settled. Awaiting Ad Spend deposit."
+      }
+    ],
+    "createdAt": "2026-11-05T09:00:00Z",
+    "updatedAt": "2026-11-06T11:45:00Z"
+  }
+]

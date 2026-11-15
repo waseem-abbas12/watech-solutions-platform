@@ -1,0 +1,51 @@
+[
+  {
+    "id": "sub-seed-01",
+    "customerId": "cust-tariq-miraj",
+    "customerName": "Tariq Miraj",
+    "customerCompany": "Al-Miraj Wood Crafts Chiniot",
+    "serviceId": "srv-marketing",
+    "serviceName": "Omnichannel Performance Marketing Retainer",
+    "monthlyFeePKR": 85000,
+    "passThroughBudgetPKR": 60000,
+    "billingFrequency": "monthly",
+    "status": "active",
+    "startDate": "2026-11-01",
+    "nextBillingDate": "2026-12-01",
+    "lastInvoiceId": "inv-seed-02",
+    "autoGenerateInvoice": true,
+    "notes": "Monthly billing for Chinioti furniture global client acquisition"
+  },
+  {
+    "customerId": "cust-test-urban",
+    "customerName": "Kamran Shah",
+    "customerCompany": "Urban Living Real Estate",
+    "serviceId": "srv-marketing",
+    "serviceName": "Real Estate Growth Retainer",
+    "monthlyFeePKR": 90000,
+    "passThroughBudgetPKR": 50000,
+    "billingFrequency": "monthly",
+    "status": "active",
+    "startDate": "2026-10-01",
+    "nextBillingDate": "2026-12-01",
+    "autoGenerateInvoice": true,
+    "id": "sub-1794237764060-u2vl",
+    "lastInvoiceId": "inv-1794237764063-ahgf"
+  },
+  {
+    "customerId": "cust-test-urban",
+    "customerName": "Kamran Shah",
+    "customerCompany": "Urban Living Real Estate",
+    "serviceId": "srv-marketing",
+    "serviceName": "Real Estate Growth Retainer",
+    "monthlyFeePKR": 90000,
+    "passThroughBudgetPKR": 50000,
+    "billingFrequency": "monthly",
+    "status": "active",
+    "startDate": "2026-10-01",
+    "nextBillingDate": "2026-12-01",
+    "autoGenerateInvoice": true,
+    "id": "sub-1794238258796-lw1y",
+    "lastInvoiceId": "inv-1794238258799-h7de"
+  }
+]

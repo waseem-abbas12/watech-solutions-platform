@@ -1,0 +1,43 @@
+[
+  {
+    "id": "mem-watech-01",
+    "organizationId": "org-watech-primary",
+    "userId": "admin-waseem",
+    "userEmail": "waseem@watech.pk",
+    "userName": "Waseem Abbas",
+    "role": "owner",
+    "status": "active",
+    "joinedAt": "2026-01-01T00:00:00Z"
+  },
+  {
+    "id": "mem-watech-02",
+    "organizationId": "org-watech-primary",
+    "userId": "staff-hamza",
+    "userEmail": "hamza@watech.pk",
+    "userName": "Hamza Farooq",
+    "role": "manager",
+    "status": "active",
+    "joinedAt": "2026-02-01T00:00:00Z",
+    "invitedBy": "admin-waseem"
+  },
+  {
+    "id": "mem-almiraj-01",
+    "organizationId": "org-almiraj-wood",
+    "userId": "cust-tariq-miraj",
+    "userEmail": "tariq@almiraj.pk",
+    "userName": "Tariq Miraj",
+    "role": "owner",
+    "status": "active",
+    "joinedAt": "2026-10-15T00:00:00Z"
+  },
+  {
+    "id": "mem-urban-01",
+    "organizationId": "org-urban-living",
+    "userId": "cust-kamran-urban",
+    "userEmail": "kamran@urbanliving.pk",
+    "userName": "Kamran Shah",
+    "role": "owner",
+    "status": "active",
+    "joinedAt": "2026-11-01T00:00:00Z"
+  }
+]

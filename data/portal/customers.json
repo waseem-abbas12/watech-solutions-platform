@@ -1,0 +1,81 @@
+[
+  {
+    "id": "cust-1794238459995",
+    "name": "Chaudhry Kamran",
+    "email": "kamran.1794238459988@chiniotwood.pk",
+    "phone": "+92 321 9988776",
+    "companyName": "Kamran Royal Furniture",
+    "hashedPassword": "63b5a34037be31f2b9676d88ecea9dcd8c70ee44d92588409a4c9922ba37a81ba9f9dfd786703b4bfd6ad31f8a8126d7b53218a6e6d5bb76e049b823da09ecbe",
+    "salt": "e5c063ee6f31481fd35d5ec1a8a721b5",
+    "isEmailVerified": true,
+    "status": "active",
+    "createdAt": "2026-11-09T15:34:20.003Z",
+    "lastLoginAt": "2026-11-09T15:34:20.013Z"
+  },
+  {
+    "id": "cust-1794238416976",
+    "name": "Chaudhry Kamran",
+    "email": "kamran.1794238416970@chiniotwood.pk",
+    "phone": "+92 321 9988776",
+    "companyName": "Kamran Royal Furniture",
+    "hashedPassword": "468d48c7957ccb67cbbd71e503a0b52fb816fe29421d4587499f0a2be64b623d00154d6f5ccd8f684a2c91f26acd468fb4f54715160f80baa7f75c88f42a7052",
+    "salt": "7008372727881076121e5efd80ecbe44",
+    "isEmailVerified": true,
+    "status": "active",
+    "createdAt": "2026-11-09T15:33:36.985Z",
+    "lastLoginAt": "2026-11-09T15:33:36.993Z"
+  },
+  {
+    "id": "cust-1794238256297",
+    "name": "Chaudhry Kamran",
+    "email": "kamran.1794238256293@chiniotwood.pk",
+    "phone": "+92 321 9988776",
+    "companyName": "Kamran Royal Furniture",
+    "hashedPassword": "477a65d3655121474584616a15b0aa2a681ed21aef4ec8c11ef98dc7ffa50dd119c5b6df37f6bf4ccdb0f0be5c3dafedc88b03fe5b683a4aac3c5d62fbe41351",
+    "salt": "9e88031fbbe9ad392a0450237578b599",
+    "isEmailVerified": true,
+    "status": "active",
+    "createdAt": "2026-11-09T15:30:56.306Z",
+    "lastLoginAt": "2026-11-09T15:30:56.314Z"
+  },
+  {
+    "id": "cust-1794237065734",
+    "name": "Chaudhry Kamran",
+    "email": "kamran.1794237065700@chiniotwood.pk",
+    "phone": "+92 321 9988776",
+    "companyName": "Kamran Royal Furniture",
+    "hashedPassword": "aca9909447a6eaf7b10312b141eaa67ce83d9706babb5cfde95753bc80526a315d7a9ba55220b2f64d2d345639bf7b6024aabdabb5fae0a523e75ee7290afc77",
+    "salt": "6cc74632db51924babe70bd8e49b3667",
+    "isEmailVerified": true,
+    "status": "active",
+    "createdAt": "2026-11-09T15:11:05.750Z",
+    "lastLoginAt": "2026-11-09T15:11:05.771Z"
+  },
+  {
+    "id": "cust-almiraj-01",
+    "contactId": "CONT-2026-0089",
+    "name": "Tariq Miraj",
+    "email": "tariq@almiraj.pk",
+    "phone": "+92 300 1234567",
+    "companyName": "Al-Miraj Luxury Builders",
+    "hashedPassword": "396689a70cb52383d16cdd7bd6107cd7028f5a412a056707f5bb7ed07b452d3d954d4177664113094cbcba48406d827a9b8b015fc2e654cc5f8d6baa76b4e093",
+    "salt": "122ed3e5ca77dd6644f62457413fc7e4",
+    "isEmailVerified": true,
+    "status": "active",
+    "createdAt": "2026-10-10T15:11:05.715Z",
+    "lastLoginAt": "2026-11-09T15:34:20.030Z"
+  },
+  {
+    "id": "cust-royalpalm-02",
+    "contactId": "CONT-2026-0092",
+    "name": "Babar Azam",
+    "email": "babar@royalpalm.pk",
+    "phone": "+92 321 5556677",
+    "companyName": "Royal Palm Event Marquee",
+    "hashedPassword": "cd7638e8b77529c5ed52cd6b8ce401a9a1b6f754147b312147378fdf60394184596e88a36add525f0e56a340da80d454f489d3b8fd1bd0bebc51111cf44ef45e",
+    "salt": "dc80853a331fd0c155cf4acfc4483535",
+    "isEmailVerified": true,
+    "status": "active",
+    "createdAt": "2026-10-25T15:11:05.730Z"
+  }
+]

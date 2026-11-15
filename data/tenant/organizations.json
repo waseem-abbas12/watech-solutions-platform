@@ -1,0 +1,75 @@
+[
+  {
+    "id": "org-watech-primary",
+    "name": "WATECH Solutions SMC-Pvt Ltd",
+    "slug": "watech-hq",
+    "ownerUserId": "admin-waseem",
+    "status": "active",
+    "planId": "plan-enterprise",
+    "industry": "digital_agency",
+    "settings": {
+      "defaultCurrency": "PKR",
+      "timezone": "Asia/Karachi",
+      "dateFormat": "DD/MM/YYYY",
+      "supportEmail": "support@watech.pk",
+      "billingEmail": "billing@watech.pk",
+      "featuresEnabled": [
+        "crm",
+        "projects",
+        "billing",
+        "offer_builder",
+        "support",
+        "integrations"
+      ]
+    },
+    "createdAt": "2026-01-01T00:00:00Z",
+    "updatedAt": "2026-11-09T18:12:41.700Z"
+  },
+  {
+    "id": "org-almiraj-wood",
+    "name": "Al-Miraj Wood Crafts Chiniot",
+    "slug": "almiraj-furniture",
+    "ownerUserId": "cust-tariq-miraj",
+    "status": "active",
+    "planId": "plan-growth",
+    "industry": "furniture",
+    "settings": {
+      "defaultCurrency": "PKR",
+      "timezone": "Asia/Karachi",
+      "dateFormat": "DD/MM/YYYY",
+      "supportEmail": "info@almiraj.pk",
+      "billingEmail": "accounts@almiraj.pk",
+      "featuresEnabled": [
+        "crm",
+        "projects",
+        "billing",
+        "support"
+      ]
+    },
+    "createdAt": "2026-10-15T00:00:00Z",
+    "updatedAt": "2026-11-09T18:12:41.700Z"
+  },
+  {
+    "id": "org-urban-living",
+    "name": "Urban Living Real Estate",
+    "slug": "urban-living-pk",
+    "ownerUserId": "cust-kamran-urban",
+    "status": "active",
+    "planId": "plan-growth",
+    "industry": "real_estate",
+    "settings": {
+      "defaultCurrency": "PKR",
+      "timezone": "Asia/Karachi",
+      "dateFormat": "DD/MM/YYYY",
+      "supportEmail": "contact@urbanliving.pk",
+      "billingEmail": "finance@urbanliving.pk",
+      "featuresEnabled": [
+        "crm",
+        "projects",
+        "billing"
+      ]
+    },
+    "createdAt": "2026-11-01T00:00:00Z",
+    "updatedAt": "2026-11-09T18:12:41.700Z"
+  }
+]

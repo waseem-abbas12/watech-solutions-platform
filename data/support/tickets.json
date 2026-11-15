@@ -1,0 +1,157 @@
+[
+  {
+    "id": "tick-1794238262035-2g9f",
+    "ticketNumber": "TICK-2026-0003",
+    "customerId": "cust-tariq-miraj",
+    "customerName": "Tariq Miraj",
+    "customerCompany": "Al-Miraj Wood Crafts Chiniot",
+    "customerEmail": "tariq@almiraj.pk",
+    "projectId": "PRJ-2026-0041",
+    "subject": "Custom Catalog Lead Form Integration Inquiry",
+    "category": "technical",
+    "priority": "high",
+    "status": "resolved",
+    "slaTargetHours": 8,
+    "messages": [
+      {
+        "id": "msg-1794238262036-1",
+        "ticketId": "tick-1794238262035-2g9f",
+        "authorId": "cust-tariq-miraj",
+        "authorName": "Tariq Miraj",
+        "authorRole": "customer",
+        "content": "Can we connect the WhatsApp inquiry button directly with our sales rep in Chiniot?",
+        "isInternalNote": false,
+        "createdAt": "2026-11-09T15:31:02.036Z"
+      },
+      {
+        "id": "msg-1794238262044-8jh0",
+        "ticketId": "tick-1794238262035-2g9f",
+        "authorId": "agent-bilal",
+        "authorName": "Bilal Tariq",
+        "authorRole": "support_agent",
+        "content": "Yes Tariq Bhai, we have pre-configured the WhatsApp deep-link with dynamic product SKUs.",
+        "isInternalNote": false,
+        "createdAt": "2026-11-09T15:31:02.044Z"
+      },
+      {
+        "id": "msg-1794238262048-ybuf",
+        "ticketId": "tick-1794238262035-2g9f",
+        "authorId": "admin-waseem",
+        "authorName": "Waseem Abbas",
+        "authorRole": "admin",
+        "content": "INTERNAL CONFIDENTIAL: Tariq Bhai requires special attention due to high-value export orders. Keep response latency under 30 minutes.",
+        "isInternalNote": true,
+        "createdAt": "2026-11-09T15:31:02.048Z"
+      }
+    ],
+    "createdAt": "2026-11-09T15:31:02.036Z",
+    "updatedAt": "2026-11-09T15:31:02.056Z",
+    "assignedTo": "Bilal Tariq (Full-Stack Engineer)",
+    "assignedAt": "2026-11-09T15:31:02.042Z",
+    "firstResponseAt": "2026-11-09T15:31:02.044Z",
+    "resolvedAt": "2026-11-09T15:31:02.056Z"
+  },
+  {
+    "id": "tick-1794238069742-21pi",
+    "ticketNumber": "TICK-2026-0002",
+    "customerId": "cust-tariq-miraj",
+    "customerName": "Tariq Miraj",
+    "customerCompany": "Al-Miraj Wood Crafts Chiniot",
+    "customerEmail": "tariq@almiraj.pk",
+    "projectId": "PRJ-2026-0041",
+    "subject": "Custom Catalog Lead Form Integration Inquiry",
+    "category": "technical",
+    "priority": "high",
+    "status": "resolved",
+    "slaTargetHours": 8,
+    "messages": [
+      {
+        "id": "msg-1794238069742-1",
+        "ticketId": "tick-1794238069742-21pi",
+        "authorId": "cust-tariq-miraj",
+        "authorName": "Tariq Miraj",
+        "authorRole": "customer",
+        "content": "Can we connect the WhatsApp inquiry button directly with our sales rep in Chiniot?",
+        "isInternalNote": false,
+        "createdAt": "2026-11-09T15:27:49.742Z"
+      },
+      {
+        "id": "msg-1794238069752-iqsi",
+        "ticketId": "tick-1794238069742-21pi",
+        "authorId": "agent-bilal",
+        "authorName": "Bilal Tariq",
+        "authorRole": "support_agent",
+        "content": "Yes Tariq Bhai, we have pre-configured the WhatsApp deep-link with dynamic product SKUs.",
+        "isInternalNote": false,
+        "createdAt": "2026-11-09T15:27:49.751Z"
+      },
+      {
+        "id": "msg-1794238069757-jo90",
+        "ticketId": "tick-1794238069742-21pi",
+        "authorId": "admin-waseem",
+        "authorName": "Waseem Abbas",
+        "authorRole": "admin",
+        "content": "INTERNAL CONFIDENTIAL: Tariq Bhai requires special attention due to high-value export orders. Keep response latency under 30 minutes.",
+        "isInternalNote": true,
+        "createdAt": "2026-11-09T15:27:49.757Z"
+      }
+    ],
+    "createdAt": "2026-11-09T15:27:49.742Z",
+    "updatedAt": "2026-11-09T15:27:49.765Z",
+    "assignedTo": "Bilal Tariq (Full-Stack Engineer)",
+    "assignedAt": "2026-11-09T15:27:49.748Z",
+    "firstResponseAt": "2026-11-09T15:27:49.751Z",
+    "resolvedAt": "2026-11-09T15:27:49.765Z"
+  },
+  {
+    "id": "tick-seed-01",
+    "ticketNumber": "TICK-2026-0001",
+    "customerId": "cust-tariq-miraj",
+    "customerName": "Tariq Miraj",
+    "customerCompany": "Al-Miraj Wood Crafts Chiniot",
+    "customerEmail": "tariq@almiraj.pk",
+    "projectId": "PRJ-2026-0041",
+    "subject": "Facebook Pixel Conversion Event Setup for Chinioti Dining Sets",
+    "category": "marketing_campaign",
+    "priority": "high",
+    "status": "in_progress",
+    "assignedTo": "Hamza Farooq (Senior Ad Ops Engineer)",
+    "assignedAt": "2026-11-06T10:00:00Z",
+    "slaTargetHours": 8,
+    "firstResponseAt": "2026-11-06T10:45:00Z",
+    "messages": [
+      {
+        "id": "msg-01",
+        "ticketId": "tick-seed-01",
+        "authorId": "cust-tariq-miraj",
+        "authorName": "Tariq Miraj",
+        "authorRole": "customer",
+        "content": "Assalam o Alaikum, we need custom conversion events configured on our new catalog so we can track inquiries specifically for high-ticket carved walnut dining tables.",
+        "isInternalNote": false,
+        "createdAt": "2026-11-06T09:30:00Z"
+      },
+      {
+        "id": "msg-02",
+        "ticketId": "tick-seed-01",
+        "authorId": "agent-hamza",
+        "authorName": "Hamza Farooq",
+        "authorRole": "support_agent",
+        "content": "Walaykum Assalam Tariq Bhai! We have received your request. We will inject the Meta Standard Event `Lead` with item parameter `dining_luxury` directly through Next.js GTM container.",
+        "isInternalNote": false,
+        "createdAt": "2026-11-06T10:45:00Z"
+      },
+      {
+        "id": "msg-03-internal",
+        "ticketId": "tick-seed-01",
+        "authorId": "admin-waseem",
+        "authorName": "Waseem Abbas",
+        "authorRole": "admin",
+        "content": "INTERNAL NOTE: Ensure client does not send raw Facebook credentials. Hamza, request partner asset delegation via Meta Business ID 923270831470.",
+        "isInternalNote": true,
+        "createdAt": "2026-11-06T11:00:00Z"
+      }
+    ],
+    "createdAt": "2026-11-06T09:30:00Z",
+    "updatedAt": "2026-11-06T11:00:00Z"
+  }
+]

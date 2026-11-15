@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kb-01",
+    "slug": "meta-asset-delegation-guide",
+    "title": "Zero-Password Meta Business Manager Partner Delegation",
+    "category": "meta_ads_delegation",
+    "summary": "How to safely grant WATECH advertising access to your Facebook Page and Instagram without sharing account passwords.",
+    "content": "### Why Zero-Password Delegation?\nAt WATECH, security and client protection are non-negotiable. We never ask for your personal Facebook or Instagram login passwords.\n\n### Step-by-Step Instructions:\n1. Open your **Meta Business Suite** (business.facebook.com).\n2. Go to **Settings** > **Users** > **Partners**.\n3. Click **Add Partner** > **Give a partner access to your assets**.\n4. Enter WATECH Partner Business ID: `923270831470`.\n5. Assign your Facebook Page and Instagram Account with **Content** and **Ads** permissions.\n6. Click **Save Changes**.\n\nYour assets will instantly connect to our certified marketing desk safely!",
+    "tags": [
+      "meta",
+      "facebook",
+      "security",
+      "zero-password",
+      "instagram"
+    ],
+    "viewsCount": 142,
+    "helpfulCount": 28,
+    "updatedAt": "2026-11-01T00:00:00Z"
+  },
+  {
+    "id": "kb-02",
+    "slug": "domain-dns-setup-instructions",
+    "title": "Connecting Your Custom Domain via DNS (CNAME & A Records)",
+    "category": "domain_dns_setup",
+    "summary": "Instructions for pointing your .pk or .com domain to WATECH Next.js high-performance cloud hosting.",
+    "content": "### DNS Configuration Guide\nPoint your domain registrar (GoDaddy, PKNIC, Namecheap, Cloudflare) using these verified records:\n\n- **Type:** `CNAME`\n  - **Host / Name:** `www`\n  - **Value:** `cname.watech.pk`\n  - **TTL:** Automatic or 3600\n\n- **Type:** `A`\n  - **Host / Name:** `@` (root)\n  - **Value:** `76.76.21.21`\n  - **TTL:** Automatic or 3600\n\nSSL certificates are provisioned automatically with HTTP/3 support within 15 minutes.",
+    "tags": [
+      "dns",
+      "domain",
+      "cloudflare",
+      "hosting",
+      "ssl"
+    ],
+    "viewsCount": 98,
+    "helpfulCount": 19,
+    "updatedAt": "2026-11-02T00:00:00Z"
+  },
+  {
+    "id": "kb-03",
+    "slug": "bank-transfer-and-invoice-reconciliation",
+    "title": "How Bank Transfer Settlements and Retainers Work",
+    "category": "billing_invoicing",
+    "summary": "Details on HBL IBFT, Raast instant settlements, and why transaction reference IDs are required.",
+    "content": "### Payment Verification Protocol\nAll payments made to WATECH must be recorded with a valid bank transaction reference ID (UTR / Raast Reference).\n\n- **HBL Corporate Account:** IBAN `PK36HABB0001234567890123`\n- **Raast ID:** `raast@watech.pk`\n\nOnce transferred, submit your transaction ID via the Client Portal Invoices tab. Our accounts team validates the entry against live HBL statement feeds within 2 to 4 business hours.",
+    "tags": [
+      "billing",
+      "hbl",
+      "raast",
+      "invoices",
+      "receipts"
+    ],
+    "viewsCount": 76,
+    "helpfulCount": 14,
+    "updatedAt": "2026-11-03T00:00:00Z"
+  }
+]

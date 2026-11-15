@@ -1,0 +1,63 @@
+{
+  "offerId": "WTC-TEST-1794228395029",
+  "idempotencyKey": "test-idemp-key-99",
+  "customer": {
+    "fullName": "Private Customer Name",
+    "whatsappNumber": "+923270831470",
+    "email": "secret.customer@example.com",
+    "city": "Secret City"
+  },
+  "businessProfile": {
+    "businessName": "Classified Real Estate Ltd",
+    "industrySector": "real_estate",
+    "operationalMaturity": "scale",
+    "monthlyMarketingBudgetComfort": "150k_400k"
+  },
+  "items": [
+    {
+      "serviceSlug": "meta-ads",
+      "serviceName": "Meta Ads Performance Engine",
+      "optionId": "opt-std",
+      "optionName": "Standard",
+      "quantity": 1,
+      "unitOneTime": null,
+      "unitMonthly": 60000,
+      "totalOneTime": null,
+      "totalMonthly": 60000,
+      "addOnsTotalOneTime": 0,
+      "addOnsTotalMonthly": 0,
+      "selectedAddOns": [],
+      "isCustomQuote": false
+    }
+  ],
+  "answers": {},
+  "pricingSnapshot": {
+    "oneTimeSetupTotal": 0,
+    "monthlyRetainerTotal": 60000,
+    "baseOneTimeSubtotal": 0,
+    "baseMonthlySubtotal": 60000,
+    "currency": "PKR",
+    "exchangeRateApplied": 1,
+    "billingCycle": "monthly",
+    "appliedDiscounts": [],
+    "thirdPartyExpenses": {
+      "estimatedMediaAdSpend": 150000,
+      "estimatedCloudApiFees": "None",
+      "estimatedDomainFees": 0,
+      "currency": "PKR"
+    },
+    "lineItems": [],
+    "requiresDiscoveryQuote": false,
+    "priceValidityDays": 14,
+    "snapshotHash": "abcdef1234567890",
+    "calculatedAt": "2026-11-09T12:46:35.029Z",
+    "expiresAt": "2026-11-23T12:46:35.029Z"
+  },
+  "status": "submitted",
+  "submissionSource": "web_builder",
+  "clientIp": "192.168.1.1",
+  "userAgent": "Mozilla/5.0",
+  "createdAt": "2026-11-09T12:46:35.029Z",
+  "updatedAt": "2026-11-09T12:46:35.029Z",
+  "expiresAt": "2026-11-23T12:46:35.029Z"
+}

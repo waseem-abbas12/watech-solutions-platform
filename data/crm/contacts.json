@@ -1,0 +1,236 @@
+[
+  {
+    "id": "CONT-1794233944353-194",
+    "companyName": "DHA Medical Complex",
+    "fullName": "Dr. Ayesha Siddiqui",
+    "roleOrTitle": "Director / Founder",
+    "phone": "+923009876543",
+    "whatsappNumber": "+923009876543",
+    "email": "ayesha@dhamedical.pk",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi (PKT UTC+5)",
+    "source": "website_offer_builder",
+    "sourceLabel": "Manual Admin Entry",
+    "tags": [
+      "New Lead"
+    ],
+    "consent": {
+      "whatsappAgreed": true,
+      "phoneCallAgreed": true,
+      "emailAgreed": false,
+      "consentTimestamp": "2026-11-09T14:19:04.353Z"
+    },
+    "ownerAgentName": "Waseem Abbas",
+    "internalNotes": [],
+    "createdAt": "2026-11-09T14:19:04.353Z",
+    "updatedAt": "2026-11-09T14:19:04.353Z"
+  },
+  {
+    "id": "CONT-1794233808666-406",
+    "companyName": "DHA Medical Complex",
+    "fullName": "Dr. Ayesha Siddiqui",
+    "roleOrTitle": "Director / Founder",
+    "phone": "",
+    "whatsappNumber": "",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi (PKT UTC+5)",
+    "source": "website_offer_builder",
+    "sourceLabel": "Manual Admin Entry",
+    "tags": [
+      "New Lead"
+    ],
+    "consent": {
+      "whatsappAgreed": true,
+      "phoneCallAgreed": true,
+      "emailAgreed": false,
+      "consentTimestamp": "2026-11-09T14:16:48.666Z"
+    },
+    "ownerAgentName": "Waseem Abbas",
+    "internalNotes": [],
+    "createdAt": "2026-11-09T14:16:48.666Z",
+    "updatedAt": "2026-11-09T14:16:48.708Z"
+  },
+  {
+    "id": "CONT-1794229926302-148",
+    "companyName": "Azam Sports Complex",
+    "fullName": "Babar Azam",
+    "roleOrTitle": "Director / Founder",
+    "phone": "+923112233445",
+    "whatsappNumber": "+923112233445",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi (PKT UTC+5)",
+    "source": "manual_admin",
+    "sourceLabel": "Manual Admin Entry",
+    "tags": [
+      "New Lead"
+    ],
+    "consent": {
+      "whatsappAgreed": true,
+      "phoneCallAgreed": true,
+      "emailAgreed": false,
+      "consentTimestamp": "2026-11-09T13:12:06.302Z"
+    },
+    "ownerAgentName": "Waseem Abbas",
+    "internalNotes": [],
+    "createdAt": "2026-11-09T13:12:06.302Z",
+    "updatedAt": "2026-11-09T13:12:06.302Z"
+  },
+  {
+    "id": "CONT-1794229789159-170",
+    "companyName": "Gulberg Heights Plaza",
+    "fullName": "Sheikh Tariq Mehmood",
+    "roleOrTitle": "Director / Founder",
+    "phone": "+923219876543",
+    "whatsappNumber": "+923219876543",
+    "email": "tariq@gulbergheights.pk",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi (PKT UTC+5)",
+    "source": "offer_builder",
+    "sourceLabel": "Manual Admin Entry",
+    "sourceReferenceId": "WTC-OFFER-20261109-TEST",
+    "tags": [
+      "High Value",
+      "Commercial Plaza"
+    ],
+    "consent": {
+      "whatsappAgreed": true,
+      "phoneCallAgreed": true,
+      "emailAgreed": false,
+      "consentTimestamp": "2026-11-09T13:09:49.159Z"
+    },
+    "ownerAgentName": "Waseem Abbas",
+    "internalNotes": [],
+    "createdAt": "2026-11-09T13:09:49.159Z",
+    "updatedAt": "2026-11-09T13:12:06.292Z"
+  },
+  {
+    "id": "CONT-1794229789156-581",
+    "companyName": "Lahore Premier Real Estate",
+    "fullName": "Kamran Khan",
+    "roleOrTitle": "Director / Founder",
+    "phone": "+923008877665",
+    "whatsappNumber": "+923008877665",
+    "email": "kamran@lahoreestate.pk",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi (PKT UTC+5)",
+    "source": "manual_admin",
+    "sourceLabel": "Manual Admin Entry",
+    "tags": [
+      "Investor",
+      "Commercial"
+    ],
+    "consent": {
+      "whatsappAgreed": true,
+      "phoneCallAgreed": true,
+      "emailAgreed": false,
+      "consentTimestamp": "2026-11-09T13:09:49.156Z"
+    },
+    "ownerAgentName": "Waseem Abbas",
+    "internalNotes": [],
+    "createdAt": "2026-11-09T13:09:49.156Z",
+    "updatedAt": "2026-11-09T13:12:06.289Z"
+  },
+  {
+    "id": "cont-usman",
+    "companyId": "comp-alrehman",
+    "companyName": "Al-Rehman Developers & Estate",
+    "fullName": "Muhammad Usman",
+    "roleOrTitle": "Chief Marketing Director",
+    "phone": "+923001234567",
+    "whatsappNumber": "+923001234567",
+    "email": "usman@alrehmandevelopers.pk",
+    "city": "Lahore",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi (PKT UTC+5)",
+    "source": "offer_builder",
+    "sourceLabel": "Offer Builder Custom Scope",
+    "sourceReferenceId": "WTC-OFFER-20261108-9812",
+    "tags": [
+      "High Net Worth",
+      "Housing Society Project",
+      "Fast Followup"
+    ],
+    "consent": {
+      "whatsappAgreed": true,
+      "phoneCallAgreed": true,
+      "emailAgreed": true,
+      "consentTimestamp": "2026-11-08T14:30:00Z"
+    },
+    "ownerAgentName": "Waseem Abbas",
+    "internalNotes": [
+      "Client is launching 5 Marla and 10 Marla residential inventory. Desires Meta Ads + Landing Page + WhatsApp CRM.",
+      "Requires high lead response speed under 30 seconds for diaspora buyers in UAE/UK."
+    ],
+    "createdAt": "2026-11-08T14:30:00Z",
+    "updatedAt": "2026-11-09T08:00:00Z"
+  },
+  {
+    "id": "cont-tariq",
+    "companyId": "comp-chiniotroyal",
+    "companyName": "Chiniot Royal Woodcraft",
+    "fullName": "Mian Tariq Shehzad",
+    "roleOrTitle": "Managing Director",
+    "phone": "+923214567890",
+    "whatsappNumber": "+923214567890",
+    "email": "tariq@chiniotroyalwood.com",
+    "city": "Chiniot",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi (PKT UTC+5)",
+    "source": "website_inquiry",
+    "sourceLabel": "Corporate Consultation Request",
+    "sourceReferenceId": "INQ-2026-4412",
+    "tags": [
+      "Sheesham Furniture",
+      "Showroom Expansion",
+      "Ready To Close"
+    ],
+    "consent": {
+      "whatsappAgreed": true,
+      "phoneCallAgreed": true,
+      "emailAgreed": false,
+      "consentTimestamp": "2026-11-07T12:00:00Z"
+    },
+    "ownerAgentName": "Waseem Abbas",
+    "internalNotes": [
+      "Wants a Next.js 16 showroom catalog website with custom order calculator."
+    ],
+    "createdAt": "2026-11-07T12:00:00Z",
+    "updatedAt": "2026-11-08T10:00:00Z"
+  },
+  {
+    "id": "cont-ayesha",
+    "companyId": "comp-shahi-events",
+    "companyName": "Shahi Pakwan & Grand Banquets",
+    "fullName": "Dr. Ayesha Siddiqui",
+    "roleOrTitle": "Executive Event Coordinator",
+    "phone": "+923337891234",
+    "whatsappNumber": "+923337891234",
+    "email": "events@shahipakwan.com",
+    "city": "Islamabad",
+    "country": "Pakistan",
+    "timezone": "Asia/Karachi (PKT UTC+5)",
+    "source": "referral",
+    "sourceLabel": "Founder Network Referral",
+    "tags": [
+      "Catering & Hall",
+      "Corporate Luncheons",
+      "Proposal Sent"
+    ],
+    "consent": {
+      "whatsappAgreed": true,
+      "phoneCallAgreed": true,
+      "emailAgreed": true,
+      "consentTimestamp": "2026-11-05T16:00:00Z"
+    },
+    "ownerAgentName": "Waseem Abbas",
+    "internalNotes": [
+      "Needs online booking calendar and WhatsApp lead automation for wedding seasons."
+    ],
+    "createdAt": "2026-11-05T16:00:00Z",
+    "updatedAt": "2026-11-08T17:00:00Z"
+  }
+]

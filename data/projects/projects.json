@@ -1,0 +1,1159 @@
+[
+  {
+    "id": "prj-1794233944376",
+    "projectNumber": "PRJ-2026-58F3",
+    "clientName": "Babar Azam",
+    "companyName": "Royal Palm Event Marquee",
+    "clientPhone": "+92 321 5556677",
+    "clientEmail": "",
+    "serviceCategory": "performance_marketing",
+    "serviceCategoryLabel": "Growth Ecosystem",
+    "title": "Growth Platform Delivery Sprint",
+    "scopeSummary": "Grand Crystal Ballroom Meta Ads and CAPI CRM Pipeline",
+    "deliverables": [
+      "Platform Delivery",
+      "WhatsApp Lead Automation",
+      "CAPI Tracking"
+    ],
+    "explicitExclusions": [
+      "Unbudgeted third-party software licenses",
+      "Manual physical telecalling"
+    ],
+    "status": "planning",
+    "priority": "high",
+    "startDate": "2026-11-09T14:19:04.375Z",
+    "targetLaunchDate": "2026-11-30T14:19:04.375Z",
+    "progressPercentage": 0,
+    "totalAgreedValuePKR": 620000,
+    "totalPaidPKR": 0,
+    "monthlyRetainerPKR": 0,
+    "assignedLead": "Waseem Abbas",
+    "teamMembers": [
+      {
+        "name": "Waseem Abbas",
+        "role": "Principal Growth Strategist"
+      },
+      {
+        "name": "Senior Next.js Developer",
+        "role": "Lead Frontend Engineer"
+      },
+      {
+        "name": "Meta Ads Operations Lead",
+        "role": "Paid Acquisition Specialist"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "ms-1794233944376-1",
+        "projectId": "prj-1794233944376",
+        "title": "Phase 1: Architecture Blueprint & Asset Handshake",
+        "description": "Client brand assets collection, domain verification, and kickoff consultation.",
+        "deliverablesSummary": [
+          "Strategic Roadmap",
+          "Brand Style Guide Alignment",
+          "Account Onboarding"
+        ],
+        "amountPKR": 248000,
+        "percentage": 40,
+        "dueDate": "2026-11-14T14:19:04.375Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      },
+      {
+        "id": "ms-1794233944376-2",
+        "projectId": "prj-1794233944376",
+        "title": "Phase 2: Core Engineering & Campaign Deployment",
+        "description": "Development sprint, Next.js page coding, CAPI server tracking, and creative asset batch.",
+        "deliverablesSummary": [
+          "Live Staging Platform",
+          "Meta & Google Ad Sets Configured",
+          "WhatsApp Automation Sync"
+        ],
+        "amountPKR": 186000,
+        "percentage": 30,
+        "dueDate": "2026-11-23T14:19:04.375Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      },
+      {
+        "id": "ms-1794233944376-3",
+        "projectId": "prj-1794233944376",
+        "title": "Phase 3: QA Review, Pacing Verification & Final Launch",
+        "description": "Speed testing, lead latency validation (<30s), live traffic cutover, and client sign-off.",
+        "deliverablesSummary": [
+          "Production Cutover",
+          "Admin Training SOP Walkthrough",
+          "Final Handover"
+        ],
+        "amountPKR": 186000,
+        "percentage": 30,
+        "dueDate": "2026-11-30T14:19:04.375Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1794233944376-1",
+        "projectId": "prj-1794233944376",
+        "milestoneId": "ms-1794233944376-1",
+        "title": "Collect Client Brand Assets & Access Permissions",
+        "description": "Follow up for high-res logo vectors, domain registrar, and Meta Business Partner ID invitation.",
+        "status": "in_progress",
+        "priority": "urgent",
+        "assignedTo": "Waseem Abbas",
+        "assignedRole": "Operations Lead",
+        "dueDate": "2026-11-12T14:19:04.375Z",
+        "isClientVisible": true,
+        "internalComments": [
+          {
+            "id": "cmt-1",
+            "author": "Waseem Abbas",
+            "comment": "Client confirmed logo vectors will be shared via Google Drive link.",
+            "createdAt": "2026-11-09T14:19:04.375Z"
+          }
+        ]
+      },
+      {
+        "id": "tsk-1794233944376-2",
+        "projectId": "prj-1794233944376",
+        "milestoneId": "ms-1794233944376-1",
+        "title": "Technical Discovery Call & Schema Alignment",
+        "description": "Verify property / product inventory taxonomy and WhatsApp qualification workflow.",
+        "status": "todo",
+        "priority": "high",
+        "assignedTo": "Waseem Abbas",
+        "assignedRole": "Growth Architect",
+        "dueDate": "2026-11-14T14:19:04.375Z",
+        "isClientVisible": true,
+        "internalComments": []
+      }
+    ],
+    "assetRequests": [
+      {
+        "id": "ast-1794233944376-1",
+        "projectId": "prj-1794233944376",
+        "category": "logo_branding",
+        "title": "Vector Logo Suite & Brand Color Codes",
+        "instructions": "Please share high-resolution SVG, PNG or AI files of your official business logo.",
+        "securityNotice": "Standard secure upload via cloud drive link.",
+        "status": "pending_client"
+      },
+      {
+        "id": "ast-1794233944376-2",
+        "projectId": "prj-1794233944376",
+        "category": "ad_account_access",
+        "title": "Meta Business Manager Partner Invitation",
+        "instructions": "Invite WATECH Solutions Partner ID: 923270831470 as 'Agency Partner' inside your Meta Business Portfolio.",
+        "securityNotice": "NEVER submit personal Facebook/Instagram passwords. Access must be granted through official Meta Business Partner delegation.",
+        "status": "pending_client"
+      },
+      {
+        "id": "ast-1794233944376-3",
+        "projectId": "prj-1794233944376",
+        "category": "domain_dns",
+        "title": "Domain DNS Delegation (Cloudflare / Registrar)",
+        "instructions": "Delegate DNS management or add the provided TXT/CNAME records for Next.js 16 high-speed hosting.",
+        "securityNotice": "Do not send domain account credentials. We provide DNS TXT records to apply safely.",
+        "status": "pending_client"
+      }
+    ],
+    "changeRequests": [],
+    "clientUpdatesLog": [
+      {
+        "id": "upd-1794233944376",
+        "headline": "Project Officially Onboarded & Kickoff Initiated",
+        "message": "Welcome to WATECH Solutions. Your project space is active and our operations team has begun Phase 1 architecture.",
+        "publishedAt": "2026-11-09T14:19:04.375Z",
+        "author": "Waseem Abbas"
+      }
+    ],
+    "createdAt": "2026-11-09T14:19:04.375Z",
+    "updatedAt": "2026-11-09T14:19:04.375Z"
+  },
+  {
+    "id": "prj-1794233808697",
+    "projectNumber": "PRJ-2026-048C",
+    "clientName": "Babar Azam",
+    "companyName": "Royal Palm Event Marquee",
+    "clientPhone": "+92 321 5556677",
+    "clientEmail": "",
+    "serviceCategory": "performance_marketing",
+    "serviceCategoryLabel": "Growth Ecosystem",
+    "title": "Growth Platform Delivery Sprint",
+    "scopeSummary": "Grand Crystal Ballroom Meta Ads and CAPI CRM Pipeline",
+    "deliverables": [
+      "Platform Delivery",
+      "WhatsApp Lead Automation",
+      "CAPI Tracking"
+    ],
+    "explicitExclusions": [
+      "Unbudgeted third-party software licenses",
+      "Manual physical telecalling"
+    ],
+    "status": "planning",
+    "priority": "high",
+    "startDate": "2026-11-09T14:16:48.697Z",
+    "targetLaunchDate": "2026-11-30T14:16:48.697Z",
+    "progressPercentage": 0,
+    "totalAgreedValuePKR": 620000,
+    "totalPaidPKR": 0,
+    "monthlyRetainerPKR": 0,
+    "assignedLead": "Waseem Abbas",
+    "teamMembers": [
+      {
+        "name": "Waseem Abbas",
+        "role": "Principal Growth Strategist"
+      },
+      {
+        "name": "Senior Next.js Developer",
+        "role": "Lead Frontend Engineer"
+      },
+      {
+        "name": "Meta Ads Operations Lead",
+        "role": "Paid Acquisition Specialist"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "ms-1794233808697-1",
+        "projectId": "prj-1794233808697",
+        "title": "Phase 1: Architecture Blueprint & Asset Handshake",
+        "description": "Client brand assets collection, domain verification, and kickoff consultation.",
+        "deliverablesSummary": [
+          "Strategic Roadmap",
+          "Brand Style Guide Alignment",
+          "Account Onboarding"
+        ],
+        "amountPKR": 248000,
+        "percentage": 40,
+        "dueDate": "2026-11-14T14:16:48.697Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      },
+      {
+        "id": "ms-1794233808697-2",
+        "projectId": "prj-1794233808697",
+        "title": "Phase 2: Core Engineering & Campaign Deployment",
+        "description": "Development sprint, Next.js page coding, CAPI server tracking, and creative asset batch.",
+        "deliverablesSummary": [
+          "Live Staging Platform",
+          "Meta & Google Ad Sets Configured",
+          "WhatsApp Automation Sync"
+        ],
+        "amountPKR": 186000,
+        "percentage": 30,
+        "dueDate": "2026-11-23T14:16:48.697Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      },
+      {
+        "id": "ms-1794233808697-3",
+        "projectId": "prj-1794233808697",
+        "title": "Phase 3: QA Review, Pacing Verification & Final Launch",
+        "description": "Speed testing, lead latency validation (<30s), live traffic cutover, and client sign-off.",
+        "deliverablesSummary": [
+          "Production Cutover",
+          "Admin Training SOP Walkthrough",
+          "Final Handover"
+        ],
+        "amountPKR": 186000,
+        "percentage": 30,
+        "dueDate": "2026-11-30T14:16:48.697Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1794233808697-1",
+        "projectId": "prj-1794233808697",
+        "milestoneId": "ms-1794233808697-1",
+        "title": "Collect Client Brand Assets & Access Permissions",
+        "description": "Follow up for high-res logo vectors, domain registrar, and Meta Business Partner ID invitation.",
+        "status": "in_progress",
+        "priority": "urgent",
+        "assignedTo": "Waseem Abbas",
+        "assignedRole": "Operations Lead",
+        "dueDate": "2026-11-12T14:16:48.697Z",
+        "isClientVisible": true,
+        "internalComments": [
+          {
+            "id": "cmt-1",
+            "author": "Waseem Abbas",
+            "comment": "Client confirmed logo vectors will be shared via Google Drive link.",
+            "createdAt": "2026-11-09T14:16:48.697Z"
+          }
+        ]
+      },
+      {
+        "id": "tsk-1794233808697-2",
+        "projectId": "prj-1794233808697",
+        "milestoneId": "ms-1794233808697-1",
+        "title": "Technical Discovery Call & Schema Alignment",
+        "description": "Verify property / product inventory taxonomy and WhatsApp qualification workflow.",
+        "status": "todo",
+        "priority": "high",
+        "assignedTo": "Waseem Abbas",
+        "assignedRole": "Growth Architect",
+        "dueDate": "2026-11-14T14:16:48.697Z",
+        "isClientVisible": true,
+        "internalComments": []
+      }
+    ],
+    "assetRequests": [
+      {
+        "id": "ast-1794233808697-1",
+        "projectId": "prj-1794233808697",
+        "category": "logo_branding",
+        "title": "Vector Logo Suite & Brand Color Codes",
+        "instructions": "Please share high-resolution SVG, PNG or AI files of your official business logo.",
+        "securityNotice": "Standard secure upload via cloud drive link.",
+        "status": "pending_client"
+      },
+      {
+        "id": "ast-1794233808697-2",
+        "projectId": "prj-1794233808697",
+        "category": "ad_account_access",
+        "title": "Meta Business Manager Partner Invitation",
+        "instructions": "Invite WATECH Solutions Partner ID: 923270831470 as 'Agency Partner' inside your Meta Business Portfolio.",
+        "securityNotice": "NEVER submit personal Facebook/Instagram passwords. Access must be granted through official Meta Business Partner delegation.",
+        "status": "pending_client"
+      },
+      {
+        "id": "ast-1794233808697-3",
+        "projectId": "prj-1794233808697",
+        "category": "domain_dns",
+        "title": "Domain DNS Delegation (Cloudflare / Registrar)",
+        "instructions": "Delegate DNS management or add the provided TXT/CNAME records for Next.js 16 high-speed hosting.",
+        "securityNotice": "Do not send domain account credentials. We provide DNS TXT records to apply safely.",
+        "status": "pending_client"
+      }
+    ],
+    "changeRequests": [],
+    "clientUpdatesLog": [
+      {
+        "id": "upd-1794233808697",
+        "headline": "Project Officially Onboarded & Kickoff Initiated",
+        "message": "Welcome to WATECH Solutions. Your project space is active and our operations team has begun Phase 1 architecture.",
+        "publishedAt": "2026-11-09T14:16:48.697Z",
+        "author": "Waseem Abbas"
+      }
+    ],
+    "createdAt": "2026-11-09T14:16:48.697Z",
+    "updatedAt": "2026-11-09T14:16:48.697Z"
+  },
+  {
+    "id": "prj-1794231937708",
+    "projectNumber": "PRJ-2026-9C3E",
+    "dealId": "DEAL-TEST-9999",
+    "clientName": "Tariq Miraj",
+    "companyName": "Al-Miraj Luxury Builders",
+    "clientPhone": "+92 300 1234567",
+    "clientEmail": "tariq@almiraj.pk",
+    "serviceCategory": "performance_marketing",
+    "serviceCategoryLabel": "Real Estate Growth Marketing",
+    "title": "Al-Miraj Luxury Villa Launch Pipeline",
+    "scopeSummary": "End-to-end performance marketing, Next.js showcase landing page, and CAPI WhatsApp automation",
+    "deliverables": [
+      "Real Estate CRM Suite",
+      "Meta Ads High-Intent Lead Gen",
+      "Custom Next.js Web Portal",
+      "[Approved CR: CR-2026-001] Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch"
+    ],
+    "explicitExclusions": [
+      "Unbudgeted third-party software licenses",
+      "Manual physical telecalling"
+    ],
+    "status": "review",
+    "priority": "high",
+    "startDate": "2026-11-09T13:45:37.707Z",
+    "targetLaunchDate": "2026-12-04T13:45:37.707Z",
+    "progressPercentage": 33,
+    "totalAgreedValuePKR": 495000,
+    "totalPaidPKR": 0,
+    "monthlyRetainerPKR": 85000,
+    "assignedLead": "Hamza Tariq",
+    "teamMembers": [
+      {
+        "name": "Hamza Tariq",
+        "role": "Principal Growth Strategist"
+      },
+      {
+        "name": "Senior Next.js Developer",
+        "role": "Lead Frontend Engineer"
+      },
+      {
+        "name": "Meta Ads Operations Lead",
+        "role": "Paid Acquisition Specialist"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "ms-1794231937709-1",
+        "projectId": "prj-1794231937708",
+        "title": "Phase 1: Architecture Blueprint & Asset Handshake",
+        "description": "Client brand assets collection, domain verification, and kickoff consultation.",
+        "deliverablesSummary": [
+          "Strategic Roadmap",
+          "Brand Style Guide Alignment",
+          "Account Onboarding"
+        ],
+        "amountPKR": 180000,
+        "percentage": 40,
+        "dueDate": "2026-11-14T13:45:37.707Z",
+        "isCompleted": true,
+        "paymentStatus": "paid",
+        "paymentReference": "HBL-FT-20261109-98214",
+        "paymentReceivedAt": "2026-11-09T13:45:37.714Z",
+        "completedAt": "2026-11-09T13:45:37.714Z"
+      },
+      {
+        "id": "ms-1794231937709-2",
+        "projectId": "prj-1794231937708",
+        "title": "Phase 2: Core Engineering & Campaign Deployment",
+        "description": "Development sprint, Next.js page coding, CAPI server tracking, and creative asset batch.",
+        "deliverablesSummary": [
+          "Live Staging Platform",
+          "Meta & Google Ad Sets Configured",
+          "WhatsApp Automation Sync"
+        ],
+        "amountPKR": 135000,
+        "percentage": 30,
+        "dueDate": "2026-11-23T13:45:37.707Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      },
+      {
+        "id": "ms-1794231937709-3",
+        "projectId": "prj-1794231937708",
+        "title": "Phase 3: QA Review, Pacing Verification & Final Launch",
+        "description": "Speed testing, lead latency validation (<30s), live traffic cutover, and client sign-off.",
+        "deliverablesSummary": [
+          "Production Cutover",
+          "Admin Training SOP Walkthrough",
+          "Final Handover"
+        ],
+        "amountPKR": 135000,
+        "percentage": 30,
+        "dueDate": "2026-11-30T13:45:37.707Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      },
+      {
+        "id": "ms-1794231937719-cr",
+        "projectId": "prj-1794231937708",
+        "title": "Milestone Addendum: CR-2026-001",
+        "description": "Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch",
+        "deliverablesSummary": [
+          "Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch"
+        ],
+        "amountPKR": 45000,
+        "dueDate": "2026-12-04T13:45:37.707Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1794231937709-1",
+        "projectId": "prj-1794231937708",
+        "milestoneId": "ms-1794231937709-1",
+        "title": "Collect Client Brand Assets & Access Permissions",
+        "description": "Follow up for high-res logo vectors, domain registrar, and Meta Business Partner ID invitation.",
+        "status": "completed",
+        "priority": "urgent",
+        "assignedTo": "Hamza Tariq",
+        "assignedRole": "Operations Lead",
+        "dueDate": "2026-11-12T13:45:37.707Z",
+        "isClientVisible": true,
+        "internalComments": [
+          {
+            "id": "cmt-1",
+            "author": "Waseem Abbas",
+            "comment": "Client confirmed logo vectors will be shared via Google Drive link.",
+            "createdAt": "2026-11-09T13:45:37.707Z"
+          }
+        ],
+        "completedAt": "2026-11-09T13:45:37.711Z"
+      },
+      {
+        "id": "tsk-1794231937709-2",
+        "projectId": "prj-1794231937708",
+        "milestoneId": "ms-1794231937709-1",
+        "title": "Technical Discovery Call & Schema Alignment",
+        "description": "Verify property / product inventory taxonomy and WhatsApp qualification workflow.",
+        "status": "todo",
+        "priority": "high",
+        "assignedTo": "Hamza Tariq",
+        "assignedRole": "Growth Architect",
+        "dueDate": "2026-11-14T13:45:37.707Z",
+        "isClientVisible": true,
+        "internalComments": []
+      },
+      {
+        "id": "tsk-1794231937713-462",
+        "projectId": "prj-1794231937708",
+        "title": "Interactive Property Virtual Tour Setup",
+        "description": "Integrate 3D Matterport walkthrough into DHA Lahore luxury listing page",
+        "status": "todo",
+        "priority": "high",
+        "assignedTo": "Ali Raza",
+        "assignedRole": "Specialist",
+        "dueDate": "2026-11-25",
+        "isClientVisible": true,
+        "internalComments": []
+      }
+    ],
+    "assetRequests": [
+      {
+        "id": "ast-1794231937709-1",
+        "projectId": "prj-1794231937708",
+        "category": "logo_branding",
+        "title": "Vector Logo Suite & Brand Color Codes",
+        "instructions": "Please share high-resolution SVG, PNG or AI files of your official business logo.",
+        "securityNotice": "Standard secure upload via cloud drive link.",
+        "status": "submitted",
+        "submittedAssetUrl": "https://storage.googleapis.com/watech-client-assets/almiraj-brandpack.zip",
+        "submittedNotes": "Vector SVG logo, secondary mark, brand guidelines PDF, and color codes included",
+        "submittedAt": "2026-11-09T13:45:37.721Z"
+      },
+      {
+        "id": "ast-1794231937709-2",
+        "projectId": "prj-1794231937708",
+        "category": "ad_account_access",
+        "title": "Meta Business Manager Partner Invitation",
+        "instructions": "Invite WATECH Solutions Partner ID: 923270831470 as 'Agency Partner' inside your Meta Business Portfolio.",
+        "securityNotice": "NEVER submit personal Facebook/Instagram passwords. Access must be granted through official Meta Business Partner delegation.",
+        "status": "pending_client"
+      },
+      {
+        "id": "ast-1794231937709-3",
+        "projectId": "prj-1794231937708",
+        "category": "domain_dns",
+        "title": "Domain DNS Delegation (Cloudflare / Registrar)",
+        "instructions": "Delegate DNS management or add the provided TXT/CNAME records for Next.js 16 high-speed hosting.",
+        "securityNotice": "Do not send domain account credentials. We provide DNS TXT records to apply safely.",
+        "status": "pending_client"
+      }
+    ],
+    "changeRequests": [
+      {
+        "id": "cr-1794231937716",
+        "projectId": "prj-1794231937708",
+        "changeNumber": "CR-2026-001",
+        "originalScopeDescription": "Standard 3-page landing funnel",
+        "requestedChangeDescription": "Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch",
+        "justification": "Client requested instant WhatsApp alerts to 3 sales managers when a luxury villa inquiry is received",
+        "costImpactPKR": 45000,
+        "timelineImpactDays": 4,
+        "status": "approved",
+        "requestedBy": "Tariq Miraj (Client)",
+        "createdAt": "2026-11-09T13:45:37.716Z",
+        "reviewedBy": "Waseem Abbas (Agency Principal)",
+        "reviewedAt": "2026-11-09T13:45:37.719Z"
+      }
+    ],
+    "clientUpdatesLog": [
+      {
+        "id": "upd-1794231937709",
+        "headline": "Project Officially Onboarded & Kickoff Initiated",
+        "message": "Welcome to WATECH Solutions. Your project space is active and our operations team has begun Phase 1 architecture.",
+        "publishedAt": "2026-11-09T13:45:37.707Z",
+        "author": "Hamza Tariq"
+      }
+    ],
+    "createdAt": "2026-11-09T13:45:37.707Z",
+    "updatedAt": "2026-11-09T13:45:37.724Z"
+  },
+  {
+    "id": "prj-1794231839161",
+    "projectNumber": "PRJ-2026-0B5D",
+    "dealId": "DEAL-TEST-9999",
+    "clientName": "Tariq Miraj",
+    "companyName": "Al-Miraj Luxury Builders",
+    "clientPhone": "+92 300 1234567",
+    "clientEmail": "tariq@almiraj.pk",
+    "serviceCategory": "performance_marketing",
+    "serviceCategoryLabel": "Real Estate Growth Marketing",
+    "title": "Al-Miraj Luxury Villa Launch Pipeline",
+    "scopeSummary": "End-to-end performance marketing, Next.js showcase landing page, and CAPI WhatsApp automation",
+    "deliverables": [
+      "Real Estate CRM Suite",
+      "Meta Ads High-Intent Lead Gen",
+      "Custom Next.js Web Portal",
+      "[Approved CR: CR-2026-001] Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch"
+    ],
+    "explicitExclusions": [
+      "Unbudgeted third-party software licenses",
+      "Manual physical telecalling"
+    ],
+    "status": "review",
+    "priority": "high",
+    "startDate": "2026-11-09T13:43:59.158Z",
+    "targetLaunchDate": "2026-12-04T13:43:59.158Z",
+    "progressPercentage": 33,
+    "totalAgreedValuePKR": 495000,
+    "totalPaidPKR": 0,
+    "monthlyRetainerPKR": 85000,
+    "assignedLead": "Hamza Tariq",
+    "teamMembers": [
+      {
+        "name": "Hamza Tariq",
+        "role": "Principal Growth Strategist"
+      },
+      {
+        "name": "Senior Next.js Developer",
+        "role": "Lead Frontend Engineer"
+      },
+      {
+        "name": "Meta Ads Operations Lead",
+        "role": "Paid Acquisition Specialist"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "ms-1794231839161-1",
+        "projectId": "prj-1794231839161",
+        "title": "Phase 1: Architecture Blueprint & Asset Handshake",
+        "description": "Client brand assets collection, domain verification, and kickoff consultation.",
+        "deliverablesSummary": [
+          "Strategic Roadmap",
+          "Brand Style Guide Alignment",
+          "Account Onboarding"
+        ],
+        "amountPKR": 180000,
+        "percentage": 40,
+        "dueDate": "2026-11-14T13:43:59.158Z",
+        "isCompleted": true,
+        "paymentStatus": "paid",
+        "paymentReference": "HBL-FT-20261109-98214",
+        "paymentReceivedAt": "2026-11-09T13:43:59.167Z",
+        "completedAt": "2026-11-09T13:43:59.167Z"
+      },
+      {
+        "id": "ms-1794231839161-2",
+        "projectId": "prj-1794231839161",
+        "title": "Phase 2: Core Engineering & Campaign Deployment",
+        "description": "Development sprint, Next.js page coding, CAPI server tracking, and creative asset batch.",
+        "deliverablesSummary": [
+          "Live Staging Platform",
+          "Meta & Google Ad Sets Configured",
+          "WhatsApp Automation Sync"
+        ],
+        "amountPKR": 135000,
+        "percentage": 30,
+        "dueDate": "2026-11-23T13:43:59.158Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      },
+      {
+        "id": "ms-1794231839161-3",
+        "projectId": "prj-1794231839161",
+        "title": "Phase 3: QA Review, Pacing Verification & Final Launch",
+        "description": "Speed testing, lead latency validation (<30s), live traffic cutover, and client sign-off.",
+        "deliverablesSummary": [
+          "Production Cutover",
+          "Admin Training SOP Walkthrough",
+          "Final Handover"
+        ],
+        "amountPKR": 135000,
+        "percentage": 30,
+        "dueDate": "2026-11-30T13:43:59.158Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      },
+      {
+        "id": "ms-1794231839169-cr",
+        "projectId": "prj-1794231839161",
+        "title": "Milestone Addendum: CR-2026-001",
+        "description": "Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch",
+        "deliverablesSummary": [
+          "Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch"
+        ],
+        "amountPKR": 45000,
+        "dueDate": "2026-12-04T13:43:59.158Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1794231839161-1",
+        "projectId": "prj-1794231839161",
+        "milestoneId": "ms-1794231839161-1",
+        "title": "Collect Client Brand Assets & Access Permissions",
+        "description": "Follow up for high-res logo vectors, domain registrar, and Meta Business Partner ID invitation.",
+        "status": "completed",
+        "priority": "urgent",
+        "assignedTo": "Hamza Tariq",
+        "assignedRole": "Operations Lead",
+        "dueDate": "2026-11-12T13:43:59.158Z",
+        "isClientVisible": true,
+        "internalComments": [
+          {
+            "id": "cmt-1",
+            "author": "Waseem Abbas",
+            "comment": "Client confirmed logo vectors will be shared via Google Drive link.",
+            "createdAt": "2026-11-09T13:43:59.158Z"
+          }
+        ],
+        "completedAt": "2026-11-09T13:43:59.164Z"
+      },
+      {
+        "id": "tsk-1794231839161-2",
+        "projectId": "prj-1794231839161",
+        "milestoneId": "ms-1794231839161-1",
+        "title": "Technical Discovery Call & Schema Alignment",
+        "description": "Verify property / product inventory taxonomy and WhatsApp qualification workflow.",
+        "status": "todo",
+        "priority": "high",
+        "assignedTo": "Hamza Tariq",
+        "assignedRole": "Growth Architect",
+        "dueDate": "2026-11-14T13:43:59.158Z",
+        "isClientVisible": true,
+        "internalComments": []
+      },
+      {
+        "id": "tsk-1794231839165-354",
+        "projectId": "prj-1794231839161",
+        "title": "Interactive Property Virtual Tour Setup",
+        "description": "Integrate 3D Matterport walkthrough into DHA Lahore luxury listing page",
+        "status": "todo",
+        "priority": "high",
+        "assignedTo": "Ali Raza",
+        "assignedRole": "Specialist",
+        "dueDate": "2026-11-25",
+        "isClientVisible": true,
+        "internalComments": []
+      }
+    ],
+    "assetRequests": [
+      {
+        "id": "ast-1794231839161-1",
+        "projectId": "prj-1794231839161",
+        "category": "logo_branding",
+        "title": "Vector Logo Suite & Brand Color Codes",
+        "instructions": "Please share high-resolution SVG, PNG or AI files of your official business logo.",
+        "securityNotice": "Standard secure upload via cloud drive link.",
+        "status": "submitted",
+        "submittedAssetUrl": "https://storage.googleapis.com/watech-client-assets/almiraj-brandpack.zip",
+        "submittedNotes": "Vector SVG logo, secondary mark, brand guidelines PDF, and color codes included",
+        "submittedAt": "2026-11-09T13:43:59.171Z"
+      },
+      {
+        "id": "ast-1794231839161-2",
+        "projectId": "prj-1794231839161",
+        "category": "ad_account_access",
+        "title": "Meta Business Manager Partner Invitation",
+        "instructions": "Invite WATECH Solutions Partner ID: 923270831470 as 'Agency Partner' inside your Meta Business Portfolio.",
+        "securityNotice": "NEVER submit personal Facebook/Instagram passwords. Access must be granted through official Meta Business Partner delegation.",
+        "status": "pending_client"
+      },
+      {
+        "id": "ast-1794231839161-3",
+        "projectId": "prj-1794231839161",
+        "category": "domain_dns",
+        "title": "Domain DNS Delegation (Cloudflare / Registrar)",
+        "instructions": "Delegate DNS management or add the provided TXT/CNAME records for Next.js 16 high-speed hosting.",
+        "securityNotice": "Do not send domain account credentials. We provide DNS TXT records to apply safely.",
+        "status": "pending_client"
+      }
+    ],
+    "changeRequests": [
+      {
+        "id": "cr-1794231839168",
+        "projectId": "prj-1794231839161",
+        "changeNumber": "CR-2026-001",
+        "originalScopeDescription": "Standard 3-page landing funnel",
+        "requestedChangeDescription": "Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch",
+        "justification": "Client requested instant WhatsApp alerts to 3 sales managers when a luxury villa inquiry is received",
+        "costImpactPKR": 45000,
+        "timelineImpactDays": 4,
+        "status": "approved",
+        "requestedBy": "Tariq Miraj (Client)",
+        "createdAt": "2026-11-09T13:43:59.168Z",
+        "reviewedBy": "Waseem Abbas (Agency Principal)",
+        "reviewedAt": "2026-11-09T13:43:59.169Z"
+      }
+    ],
+    "clientUpdatesLog": [
+      {
+        "id": "upd-1794231839161",
+        "headline": "Project Officially Onboarded & Kickoff Initiated",
+        "message": "Welcome to WATECH Solutions. Your project space is active and our operations team has begun Phase 1 architecture.",
+        "publishedAt": "2026-11-09T13:43:59.158Z",
+        "author": "Hamza Tariq"
+      }
+    ],
+    "createdAt": "2026-11-09T13:43:59.158Z",
+    "updatedAt": "2026-11-09T13:43:59.173Z"
+  },
+  {
+    "id": "prj-1794231068480",
+    "projectNumber": "PRJ-2026-6FE0",
+    "dealId": "DEAL-TEST-9999",
+    "clientName": "Tariq Miraj",
+    "companyName": "Al-Miraj Luxury Builders",
+    "clientPhone": "+92 300 1234567",
+    "clientEmail": "tariq@almiraj.pk",
+    "serviceCategory": "performance_marketing",
+    "serviceCategoryLabel": "Real Estate Growth Marketing",
+    "title": "Al-Miraj Luxury Villa Launch Pipeline",
+    "scopeSummary": "End-to-end performance marketing, Next.js showcase landing page, and CAPI WhatsApp automation",
+    "deliverables": [
+      "Real Estate CRM Suite",
+      "Meta Ads High-Intent Lead Gen",
+      "Custom Next.js Web Portal",
+      "[Approved CR: CR-2026-001] Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch"
+    ],
+    "explicitExclusions": [
+      "Unbudgeted third-party software licenses",
+      "Manual physical telecalling"
+    ],
+    "status": "review",
+    "priority": "high",
+    "startDate": "2026-11-09T13:31:08.478Z",
+    "targetLaunchDate": "2026-12-04T13:31:08.478Z",
+    "progressPercentage": 33,
+    "totalAgreedValuePKR": 495000,
+    "totalPaidPKR": 0,
+    "monthlyRetainerPKR": 85000,
+    "assignedLead": "Hamza Tariq",
+    "teamMembers": [
+      {
+        "name": "Hamza Tariq",
+        "role": "Principal Growth Strategist"
+      },
+      {
+        "name": "Senior Next.js Developer",
+        "role": "Lead Frontend Engineer"
+      },
+      {
+        "name": "Meta Ads Operations Lead",
+        "role": "Paid Acquisition Specialist"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "ms-1794231068480-1",
+        "projectId": "prj-1794231068480",
+        "title": "Phase 1: Architecture Blueprint & Asset Handshake",
+        "description": "Client brand assets collection, domain verification, and kickoff consultation.",
+        "deliverablesSummary": [
+          "Strategic Roadmap",
+          "Brand Style Guide Alignment",
+          "Account Onboarding"
+        ],
+        "amountPKR": 180000,
+        "percentage": 40,
+        "dueDate": "2026-11-14T13:31:08.478Z",
+        "isCompleted": true,
+        "paymentStatus": "paid",
+        "paymentReference": "HBL-FT-20261109-98214",
+        "paymentReceivedAt": "2026-11-09T13:31:08.485Z",
+        "completedAt": "2026-11-09T13:31:08.485Z"
+      },
+      {
+        "id": "ms-1794231068480-2",
+        "projectId": "prj-1794231068480",
+        "title": "Phase 2: Core Engineering & Campaign Deployment",
+        "description": "Development sprint, Next.js page coding, CAPI server tracking, and creative asset batch.",
+        "deliverablesSummary": [
+          "Live Staging Platform",
+          "Meta & Google Ad Sets Configured",
+          "WhatsApp Automation Sync"
+        ],
+        "amountPKR": 135000,
+        "percentage": 30,
+        "dueDate": "2026-11-23T13:31:08.478Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      },
+      {
+        "id": "ms-1794231068480-3",
+        "projectId": "prj-1794231068480",
+        "title": "Phase 3: QA Review, Pacing Verification & Final Launch",
+        "description": "Speed testing, lead latency validation (<30s), live traffic cutover, and client sign-off.",
+        "deliverablesSummary": [
+          "Production Cutover",
+          "Admin Training SOP Walkthrough",
+          "Final Handover"
+        ],
+        "amountPKR": 135000,
+        "percentage": 30,
+        "dueDate": "2026-11-30T13:31:08.478Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-1794231068480-1",
+        "projectId": "prj-1794231068480",
+        "milestoneId": "ms-1794231068480-1",
+        "title": "Collect Client Brand Assets & Access Permissions",
+        "description": "Follow up for high-res logo vectors, domain registrar, and Meta Business Partner ID invitation.",
+        "status": "completed",
+        "priority": "urgent",
+        "assignedTo": "Hamza Tariq",
+        "assignedRole": "Operations Lead",
+        "dueDate": "2026-11-12T13:31:08.478Z",
+        "isClientVisible": true,
+        "internalComments": [
+          {
+            "id": "cmt-1",
+            "author": "Waseem Abbas",
+            "comment": "Client confirmed logo vectors will be shared via Google Drive link.",
+            "createdAt": "2026-11-09T13:31:08.478Z"
+          }
+        ],
+        "completedAt": "2026-11-09T13:31:08.481Z"
+      },
+      {
+        "id": "tsk-1794231068480-2",
+        "projectId": "prj-1794231068480",
+        "milestoneId": "ms-1794231068480-1",
+        "title": "Technical Discovery Call & Schema Alignment",
+        "description": "Verify property / product inventory taxonomy and WhatsApp qualification workflow.",
+        "status": "todo",
+        "priority": "high",
+        "assignedTo": "Hamza Tariq",
+        "assignedRole": "Growth Architect",
+        "dueDate": "2026-11-14T13:31:08.478Z",
+        "isClientVisible": true,
+        "internalComments": []
+      },
+      {
+        "id": "tsk-1794231068483-953",
+        "projectId": "prj-1794231068480",
+        "title": "Interactive Property Virtual Tour Setup",
+        "description": "Integrate 3D Matterport walkthrough into DHA Lahore luxury listing page",
+        "status": "todo",
+        "priority": "high",
+        "assignedTo": "Ali Raza",
+        "assignedRole": "Specialist",
+        "dueDate": "2026-11-25",
+        "isClientVisible": true,
+        "internalComments": []
+      }
+    ],
+    "assetRequests": [
+      {
+        "id": "ast-1794231068480-1",
+        "projectId": "prj-1794231068480",
+        "category": "logo_branding",
+        "title": "Vector Logo Suite & Brand Color Codes",
+        "instructions": "Please share high-resolution SVG, PNG or AI files of your official business logo.",
+        "securityNotice": "Standard secure upload via cloud drive link.",
+        "status": "submitted",
+        "submittedAssetUrl": "https://storage.googleapis.com/watech-client-assets/almiraj-brandpack.zip",
+        "submittedNotes": "Vector SVG logo, secondary mark, brand guidelines PDF, and color codes included",
+        "submittedAt": "2026-11-09T13:31:08.490Z"
+      },
+      {
+        "id": "ast-1794231068480-2",
+        "projectId": "prj-1794231068480",
+        "category": "ad_account_access",
+        "title": "Meta Business Manager Partner Invitation",
+        "instructions": "Invite WATECH Solutions Partner ID: 923270831470 as 'Agency Partner' inside your Meta Business Portfolio.",
+        "securityNotice": "NEVER submit personal Facebook/Instagram passwords. Access must be granted through official Meta Business Partner delegation.",
+        "status": "pending_client"
+      },
+      {
+        "id": "ast-1794231068480-3",
+        "projectId": "prj-1794231068480",
+        "category": "domain_dns",
+        "title": "Domain DNS Delegation (Cloudflare / Registrar)",
+        "instructions": "Delegate DNS management or add the provided TXT/CNAME records for Next.js 16 high-speed hosting.",
+        "securityNotice": "Do not send domain account credentials. We provide DNS TXT records to apply safely.",
+        "status": "pending_client"
+      }
+    ],
+    "changeRequests": [
+      {
+        "id": "cr-1794231068486",
+        "projectId": "prj-1794231068480",
+        "changeNumber": "CR-2026-001",
+        "originalScopeDescription": "Standard 3-page landing funnel",
+        "requestedChangeDescription": "Add Automated WhatsApp Lead Notification Bot with multi-agent alert dispatch",
+        "justification": "Client requested instant WhatsApp alerts to 3 sales managers when a luxury villa inquiry is received",
+        "costImpactPKR": 45000,
+        "timelineImpactDays": 4,
+        "status": "approved",
+        "requestedBy": "Tariq Miraj (Client)",
+        "createdAt": "2026-11-09T13:31:08.486Z",
+        "reviewedBy": "Waseem Abbas (Agency Principal)",
+        "reviewedAt": "2026-11-09T13:31:08.488Z"
+      }
+    ],
+    "clientUpdatesLog": [
+      {
+        "id": "upd-1794231068480",
+        "headline": "Project Officially Onboarded & Kickoff Initiated",
+        "message": "Welcome to WATECH Solutions. Your project space is active and our operations team has begun Phase 1 architecture.",
+        "publishedAt": "2026-11-09T13:31:08.478Z",
+        "author": "Hamza Tariq"
+      }
+    ],
+    "createdAt": "2026-11-09T13:31:08.478Z",
+    "updatedAt": "2026-11-09T13:31:08.492Z"
+  },
+  {
+    "id": "prj-seed-01",
+    "projectNumber": "PRJ-2026-0089",
+    "clientName": "Muhammad Usman",
+    "companyName": "Al-Rehman Developers & Estate",
+    "clientPhone": "+923001234567",
+    "clientEmail": "usman@alrehmandevelopers.pk",
+    "serviceCategory": "performance_marketing",
+    "serviceCategoryLabel": "Performance Marketing & Landing Page",
+    "title": "Al-Rehman DHA Phase 9 Commercial Project Launch",
+    "scopeSummary": "Full commercial launch including Next.js conversion landing page, Meta Ads engine, CAPI tracking, and WhatsApp CRM bot.",
+    "deliverables": [
+      "Custom Next.js 16 High-Converting Landing Page",
+      "Meta Ads Performance Campaigns (4 ad sets)",
+      "Server-Side CAPI Gateway Setup",
+      "24/7 WhatsApp AI Qualification Chatbot"
+    ],
+    "explicitExclusions": [
+      "Unbudgeted third-party software licenses",
+      "Manual physical telecalling"
+    ],
+    "status": "in_progress",
+    "priority": "urgent",
+    "startDate": "2026-11-01T10:00:00Z",
+    "targetLaunchDate": "2026-11-21T18:00:00Z",
+    "progressPercentage": 45,
+    "totalAgreedValuePKR": 180000,
+    "monthlyRetainerPKR": 85000,
+    "assignedLead": "Waseem Abbas",
+    "teamMembers": [
+      {
+        "name": "Waseem Abbas",
+        "role": "Principal Growth Strategist"
+      },
+      {
+        "name": "Ahmed Raza",
+        "role": "Lead Fullstack Engineer"
+      },
+      {
+        "name": "Zainab Ali",
+        "role": "Creative & Copy Lead"
+      }
+    ],
+    "milestones": [
+      {
+        "id": "ms-seed-1",
+        "projectId": "prj-seed-01",
+        "title": "Milestone 1: Blueprint & Architecture Handshake",
+        "description": "Brand alignment, DNS cutover, and ad account CAPI configuration.",
+        "deliverablesSummary": [
+          "Landing Page Wireframe",
+          "Pixel Verification"
+        ],
+        "amountPKR": 54000,
+        "dueDate": "2026-11-06T18:00:00Z",
+        "isCompleted": true,
+        "completedAt": "2026-11-06T16:00:00Z",
+        "paymentStatus": "paid",
+        "paymentReference": "TRX-HBL-998822",
+        "paymentReceivedAt": "2026-11-06T16:00:00Z"
+      },
+      {
+        "id": "ms-seed-2",
+        "projectId": "prj-seed-01",
+        "title": "Milestone 2: Staging Platform & Creative Batch",
+        "description": "Landing page interactive build and 8 high-CTR video ad creatives.",
+        "deliverablesSummary": [
+          "Staging Link",
+          "Creative Asset Pack"
+        ],
+        "amountPKR": 72000,
+        "dueDate": "2026-11-14T18:00:00Z",
+        "isCompleted": false,
+        "paymentStatus": "invoiced"
+      },
+      {
+        "id": "ms-seed-3",
+        "projectId": "prj-seed-01",
+        "title": "Milestone 3: Live Traffic Cutover & Lead Pacing",
+        "description": "Live campaign launch, WhatsApp bot monitoring, and daily ROAS tuning.",
+        "deliverablesSummary": [
+          "Live Launch",
+          "Dashboard Handover"
+        ],
+        "amountPKR": 54000,
+        "dueDate": "2026-11-21T18:00:00Z",
+        "isCompleted": false,
+        "paymentStatus": "pending"
+      }
+    ],
+    "tasks": [
+      {
+        "id": "tsk-seed-1",
+        "projectId": "prj-seed-01",
+        "title": "Deploy Next.js Staging Environment on Vercel",
+        "description": "Connect custom domain subdomain and test SSL.",
+        "status": "completed",
+        "priority": "high",
+        "assignedTo": "Ahmed Raza",
+        "assignedRole": "Lead Fullstack Engineer",
+        "dueDate": "2026-11-05T18:00:00Z",
+        "completedAt": "2026-11-05T15:00:00Z",
+        "isClientVisible": true,
+        "internalComments": []
+      },
+      {
+        "id": "tsk-seed-2",
+        "projectId": "prj-seed-01",
+        "title": "Produce 8 High-CTR Ad Creatives for Lahore Real Estate",
+        "description": "Focus on 5 and 10 Marla installment plans.",
+        "status": "in_progress",
+        "priority": "urgent",
+        "assignedTo": "Zainab Ali",
+        "assignedRole": "Creative Lead",
+        "dueDate": "2026-11-12T18:00:00Z",
+        "isClientVisible": true,
+        "internalComments": []
+      }
+    ],
+    "assetRequests": [
+      {
+        "id": "ast-seed-1",
+        "projectId": "prj-seed-01",
+        "category": "logo_branding",
+        "title": "Official Housing Society Master Plan PDF & Vector Logo",
+        "instructions": "Please upload approved town planning layout map and high-res vector logos.",
+        "securityNotice": "Shared via private client Drive link.",
+        "status": "approved",
+        "submittedAssetUrl": "https://drive.google.com/sample-society-plan",
+        "submittedAt": "2026-11-03T10:00:00Z",
+        "approvedAt": "2026-11-03T12:00:00Z"
+      },
+      {
+        "id": "ast-seed-2",
+        "projectId": "prj-seed-01",
+        "category": "ad_account_access",
+        "title": "Meta Business Manager Partner Invitation",
+        "instructions": "Invite WATECH Agency Partner ID: 923270831470.",
+        "securityNotice": "Never send raw passwords. Invite via Meta Business Portfolio partner sharing.",
+        "status": "approved",
+        "submittedAt": "2026-11-04T14:00:00Z",
+        "approvedAt": "2026-11-04T15:00:00Z"
+      }
+    ],
+    "changeRequests": [],
+    "clientUpdatesLog": [
+      {
+        "id": "upd-seed-1",
+        "headline": "Staging URL Active & Creative Batch in Production",
+        "message": "Milestone 1 completed successfully. The development team has launched the staging server and ad creatives are in progress.",
+        "publishedAt": "2026-11-07T10:00:00Z",
+        "author": "Waseem Abbas"
+      }
+    ],
+    "createdAt": "2026-11-01T10:00:00Z",
+    "updatedAt": "2026-11-07T10:00:00Z"
+  }
+]

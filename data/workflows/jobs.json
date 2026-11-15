@@ -1,0 +1,751 @@
+[
+  {
+    "executionId": "exec-1794233944379-968a67",
+    "workflowId": "wf-overdue-followup-escalation",
+    "workflowName": "E. Overdue Delivery Task Escalation",
+    "triggerEvent": "task.overdue",
+    "idempotencyKey": "idem-task.overdue-1794233944379-608",
+    "eventPayload": {
+      "taskId": "tsk-overdue-1",
+      "taskTitle": "Domain DNS TXT Verification",
+      "assignedTo": "Ali Raza"
+    },
+    "status": "completed",
+    "currentStepIndex": 2,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "send_whatsapp",
+        "title": "Send Priority Team Reminder Alert",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 327 0831470",
+          "template": "internal_task_overdue_alert",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:19:04.379Z",
+        "latencyMs": 0
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "update_lead_status",
+        "title": "Log Audit Flag in Project Delivery Board",
+        "status": "success",
+        "output": {
+          "updated": true,
+          "targetStatus": "overdue_escalated"
+        },
+        "executedAt": "2026-11-09T14:19:04.379Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 2,
+    "createdAt": "2026-11-09T14:19:04.379Z",
+    "startedAt": "2026-11-09T14:19:04.379Z",
+    "completedAt": "2026-11-09T14:19:04.379Z"
+  },
+  {
+    "executionId": "exec-1794233944374-d2ad4d",
+    "workflowId": "wf-client-onboarding-orchestration",
+    "workflowName": "D. Won Deal to Project Delivery Onboarding",
+    "triggerEvent": "quotation.approved",
+    "idempotencyKey": "idem-quotation.approved-1794233944374-446",
+    "eventPayload": {
+      "clientName": "Babar Azam",
+      "companyName": "Royal Palm Event Marquee",
+      "clientPhone": "+92 321 5556677",
+      "totalAgreedValuePKR": 620000,
+      "scopeSummary": "Grand Crystal Ballroom Meta Ads and CAPI CRM Pipeline"
+    },
+    "status": "completed",
+    "currentStepIndex": 2,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "create_project",
+        "title": "Provision Project Workspace & Milestones",
+        "status": "success",
+        "output": {
+          "projectId": "prj-1794233944376",
+          "projectNumber": "PRJ-2026-58F3",
+          "milestonesCount": 3
+        },
+        "executedAt": "2026-11-09T14:19:04.377Z",
+        "latencyMs": 3
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "send_whatsapp",
+        "title": "Send Client Delivery Portal Link (Zero-Password Delegation)",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 321 5556677",
+          "template": "onboarding_welcome_portal",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:19:04.377Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 3,
+    "createdAt": "2026-11-09T14:19:04.374Z",
+    "startedAt": "2026-11-09T14:19:04.374Z",
+    "completedAt": "2026-11-09T14:19:04.377Z"
+  },
+  {
+    "executionId": "exec-1794233944369-c58620",
+    "workflowId": "wf-quotation-approval-gate",
+    "workflowName": "C. Quotation Review & Client Dispatch Gate",
+    "triggerEvent": "quotation.created",
+    "idempotencyKey": "idem-quotation.created-1794233944369-367",
+    "eventPayload": {
+      "clientName": "Disapproved Deal",
+      "companyName": "Unverified Client",
+      "quotationNumber": "QUO-BAD-001",
+      "totalAgreedValuePKR": 100000
+    },
+    "status": "rejected",
+    "currentStepIndex": 0,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "require_human_approval",
+        "title": "Executive Approval Gate: Commercial Terms Verification",
+        "status": "awaiting_approval",
+        "executedAt": "2026-11-09T14:19:04.369Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 2,
+    "createdAt": "2026-11-09T14:19:04.369Z",
+    "startedAt": "2026-11-09T14:19:04.369Z",
+    "approvalGate": {
+      "id": "gate-1794233944369-c962",
+      "executionId": "exec-1794233944369-c58620",
+      "workflowId": "wf-quotation-approval-gate",
+      "actionTitle": "Executive Approval Gate: Commercial Terms Verification",
+      "description": "Review setup fees, monthly retainers, and deliverable inclusions before external dispatch.",
+      "payloadSummary": {
+        "client": "Disapproved Deal",
+        "contractValue": 100000,
+        "details": {}
+      },
+      "status": "rejected",
+      "requestedAt": "2026-11-09T14:19:04.369Z",
+      "reviewedBy": "Waseem Abbas",
+      "reviewedAt": "2026-11-09T14:19:04.372Z",
+      "comments": "Unprofitable proposal terms. Rejected."
+    },
+    "error": "Rejected by Waseem Abbas: Unprofitable proposal terms. Rejected.",
+    "completedAt": "2026-11-09T14:19:04.372Z"
+  },
+  {
+    "executionId": "exec-1794233944362-89c246",
+    "workflowId": "wf-quotation-approval-gate",
+    "workflowName": "C. Quotation Review & Client Dispatch Gate",
+    "triggerEvent": "quotation.created",
+    "idempotencyKey": "idem-quotation.created-1794233944362-557",
+    "eventPayload": {
+      "clientName": "Zubair Khan",
+      "companyName": "Grand Chiniot Woodcraft",
+      "quotationNumber": "QUO-2026-089",
+      "totalAgreedValuePKR": 580000
+    },
+    "status": "completed",
+    "currentStepIndex": 3,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "require_human_approval",
+        "title": "Executive Approval Gate: Commercial Terms Verification",
+        "status": "success",
+        "executedAt": "2026-11-09T14:19:04.362Z",
+        "latencyMs": 0,
+        "output": {
+          "approvedBy": "Waseem Abbas (Agency Principal)",
+          "approvedAt": "2026-11-09T14:19:04.365Z",
+          "comments": "Commercial prices and SLA verified."
+        }
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "send_email",
+        "title": "Dispatch Approved Quotation PDF via Resend",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "provider": "Resend",
+          "recipient": "client@watechsolutions.com",
+          "subject": "Your WATECH Solutions Official Proposal",
+          "status": "delivered"
+        },
+        "executedAt": "2026-11-09T14:19:04.365Z",
+        "latencyMs": 0
+      },
+      {
+        "stepId": "act-3",
+        "actionType": "send_whatsapp",
+        "title": "Send Instant WhatsApp Proposal Link",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 327 0831470",
+          "template": "proposal_ready_notice",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:19:04.365Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 2,
+    "createdAt": "2026-11-09T14:19:04.362Z",
+    "startedAt": "2026-11-09T14:19:04.365Z",
+    "approvalGate": {
+      "id": "gate-1794233944362-4163",
+      "executionId": "exec-1794233944362-89c246",
+      "workflowId": "wf-quotation-approval-gate",
+      "actionTitle": "Executive Approval Gate: Commercial Terms Verification",
+      "description": "Review setup fees, monthly retainers, and deliverable inclusions before external dispatch.",
+      "payloadSummary": {
+        "client": "Zubair Khan",
+        "contractValue": 580000,
+        "details": {}
+      },
+      "status": "approved",
+      "requestedAt": "2026-11-09T14:19:04.362Z",
+      "reviewedBy": "Waseem Abbas (Agency Principal)",
+      "reviewedAt": "2026-11-09T14:19:04.365Z",
+      "comments": "Commercial prices and SLA verified."
+    },
+    "completedAt": "2026-11-09T14:19:04.365Z"
+  },
+  {
+    "executionId": "exec-1794233944360-7399a4",
+    "workflowId": "wf-new-offer-submission",
+    "workflowName": "B. Offer Builder Submission & Admin Triage",
+    "triggerEvent": "offer.submitted",
+    "idempotencyKey": "idem-offer.submitted-1794233944359-926",
+    "eventPayload": {
+      "clientName": "Tariq Mehmood",
+      "companyName": "Al-Miraj Builders",
+      "offerId": "OFFER-2026-9901",
+      "totalPKR": 450000
+    },
+    "status": "completed",
+    "currentStepIndex": 2,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "create_task",
+        "title": "Create Strategic Scope Review Task",
+        "status": "success",
+        "output": {
+          "taskCreated": true,
+          "title": "Create Strategic Scope Review Task",
+          "assignedRole": "Principal Strategist",
+          "priority": "high"
+        },
+        "executedAt": "2026-11-09T14:19:04.360Z",
+        "latencyMs": 0
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "send_whatsapp",
+        "title": "Send Client Offer Confirmation Receipt",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 327 0831470",
+          "template": "offer_received_acknowledgment",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:19:04.360Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 3,
+    "createdAt": "2026-11-09T14:19:04.360Z",
+    "startedAt": "2026-11-09T14:19:04.360Z",
+    "completedAt": "2026-11-09T14:19:04.360Z"
+  },
+  {
+    "executionId": "exec-1794233944348-c74661",
+    "workflowId": "wf-new-lead-pipeline",
+    "workflowName": "A. New Lead Capture & Automated Routing",
+    "triggerEvent": "lead.received",
+    "idempotencyKey": "idem-lead.received-1794233944348-421",
+    "eventPayload": {
+      "contactName": "Dr. Ayesha Siddiqui",
+      "companyName": "DHA Medical Complex",
+      "email": "ayesha@dhamedical.pk",
+      "phone": "+92 300 9876543",
+      "category": "performance_marketing",
+      "dealValuePKR": 350000
+    },
+    "status": "completed",
+    "currentStepIndex": 3,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "update_lead_status",
+        "title": "Deduplicate & Normalize Contact",
+        "status": "success",
+        "output": {
+          "updated": true,
+          "targetStatus": "new_lead"
+        },
+        "executedAt": "2026-11-09T14:19:04.349Z",
+        "latencyMs": 0
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "create_crm_deal",
+        "title": "Create CRM Pipeline Deal",
+        "status": "success",
+        "output": {
+          "dealId": "DEAL-2026-F3E4",
+          "dealNumber": "DEAL-2026-F3E4",
+          "stage": "new_lead",
+          "assignedTo": "Hamza Tariq"
+        },
+        "executedAt": "2026-11-09T14:19:04.357Z",
+        "latencyMs": 8
+      },
+      {
+        "stepId": "act-3",
+        "actionType": "send_whatsapp",
+        "title": "Dispatch Welcome Greeting via WhatsApp Cloud API",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 300 9876543",
+          "template": "watech_welcome_greeting",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:19:04.357Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 3,
+    "createdAt": "2026-11-09T14:19:04.349Z",
+    "startedAt": "2026-11-09T14:19:04.349Z",
+    "completedAt": "2026-11-09T14:19:04.357Z"
+  },
+  {
+    "executionId": "exec-1794233808708-d36c0b",
+    "workflowId": "wf-new-lead-pipeline",
+    "workflowName": "A. New Lead Capture & Automated Routing",
+    "triggerEvent": "lead.received",
+    "idempotencyKey": "idem-test-dedup-fixed-key-12345",
+    "eventPayload": {
+      "contactName": "Dr. Ayesha Siddiqui",
+      "companyName": "DHA Medical Complex",
+      "email": "ayesha@dhamedical.pk",
+      "phone": "+92 300 9876543",
+      "category": "performance_marketing",
+      "dealValuePKR": 350000
+    },
+    "status": "completed",
+    "currentStepIndex": 3,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "update_lead_status",
+        "title": "Deduplicate & Normalize Contact",
+        "status": "success",
+        "output": {
+          "updated": true,
+          "targetStatus": "new_lead"
+        },
+        "executedAt": "2026-11-09T14:16:48.708Z",
+        "latencyMs": 0
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "create_crm_deal",
+        "title": "Create CRM Pipeline Deal",
+        "status": "success",
+        "output": {
+          "stage": "new_lead"
+        },
+        "executedAt": "2026-11-09T14:16:48.712Z",
+        "latencyMs": 4
+      },
+      {
+        "stepId": "act-3",
+        "actionType": "send_whatsapp",
+        "title": "Dispatch Welcome Greeting via WhatsApp Cloud API",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 300 9876543",
+          "template": "watech_welcome_greeting",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:16:48.712Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 3,
+    "createdAt": "2026-11-09T14:16:48.708Z",
+    "startedAt": "2026-11-09T14:16:48.708Z",
+    "completedAt": "2026-11-09T14:16:48.712Z"
+  },
+  {
+    "executionId": "exec-1794233808705-9a09fb",
+    "workflowId": "wf-overdue-followup-escalation",
+    "workflowName": "E. Overdue Delivery Task Escalation",
+    "triggerEvent": "task.overdue",
+    "idempotencyKey": "idem-task.overdue-1794233808705-877",
+    "eventPayload": {
+      "taskId": "tsk-overdue-1",
+      "taskTitle": "Domain DNS TXT Verification",
+      "assignedTo": "Ali Raza"
+    },
+    "status": "completed",
+    "currentStepIndex": 2,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "send_whatsapp",
+        "title": "Send Priority Team Reminder Alert",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 327 0831470",
+          "template": "internal_task_overdue_alert",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:16:48.705Z",
+        "latencyMs": 0
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "update_lead_status",
+        "title": "Log Audit Flag in Project Delivery Board",
+        "status": "success",
+        "output": {
+          "updated": true,
+          "targetStatus": "overdue_escalated"
+        },
+        "executedAt": "2026-11-09T14:16:48.705Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 2,
+    "createdAt": "2026-11-09T14:16:48.705Z",
+    "startedAt": "2026-11-09T14:16:48.705Z",
+    "completedAt": "2026-11-09T14:16:48.705Z"
+  },
+  {
+    "executionId": "exec-1794233808696-21f49a",
+    "workflowId": "wf-client-onboarding-orchestration",
+    "workflowName": "D. Won Deal to Project Delivery Onboarding",
+    "triggerEvent": "quotation.approved",
+    "idempotencyKey": "idem-quotation.approved-1794233808696-313",
+    "eventPayload": {
+      "clientName": "Babar Azam",
+      "companyName": "Royal Palm Event Marquee",
+      "clientPhone": "+92 321 5556677",
+      "totalAgreedValuePKR": 620000,
+      "scopeSummary": "Grand Crystal Ballroom Meta Ads and CAPI CRM Pipeline"
+    },
+    "status": "completed",
+    "currentStepIndex": 2,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "create_project",
+        "title": "Provision Project Workspace & Milestones",
+        "status": "success",
+        "output": {
+          "projectId": "prj-1794233808697",
+          "projectNumber": "PRJ-2026-048C",
+          "milestonesCount": 3
+        },
+        "executedAt": "2026-11-09T14:16:48.699Z",
+        "latencyMs": 3
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "send_whatsapp",
+        "title": "Send Client Delivery Portal Link (Zero-Password Delegation)",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 321 5556677",
+          "template": "onboarding_welcome_portal",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:16:48.699Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 3,
+    "createdAt": "2026-11-09T14:16:48.696Z",
+    "startedAt": "2026-11-09T14:16:48.696Z",
+    "completedAt": "2026-11-09T14:16:48.699Z"
+  },
+  {
+    "executionId": "exec-1794233808692-f541b6",
+    "workflowId": "wf-quotation-approval-gate",
+    "workflowName": "C. Quotation Review & Client Dispatch Gate",
+    "triggerEvent": "quotation.created",
+    "idempotencyKey": "idem-quotation.created-1794233808692-806",
+    "eventPayload": {
+      "clientName": "Disapproved Deal",
+      "companyName": "Unverified Client",
+      "quotationNumber": "QUO-BAD-001",
+      "totalAgreedValuePKR": 100000
+    },
+    "status": "rejected",
+    "currentStepIndex": 0,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "require_human_approval",
+        "title": "Executive Approval Gate: Commercial Terms Verification",
+        "status": "awaiting_approval",
+        "executedAt": "2026-11-09T14:16:48.693Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 2,
+    "createdAt": "2026-11-09T14:16:48.693Z",
+    "startedAt": "2026-11-09T14:16:48.693Z",
+    "approvalGate": {
+      "id": "gate-1794233808693-5f7c",
+      "executionId": "exec-1794233808692-f541b6",
+      "workflowId": "wf-quotation-approval-gate",
+      "actionTitle": "Executive Approval Gate: Commercial Terms Verification",
+      "description": "Review setup fees, monthly retainers, and deliverable inclusions before external dispatch.",
+      "payloadSummary": {
+        "client": "Disapproved Deal",
+        "contractValue": 100000,
+        "details": {}
+      },
+      "status": "rejected",
+      "requestedAt": "2026-11-09T14:16:48.693Z",
+      "reviewedBy": "Waseem Abbas",
+      "reviewedAt": "2026-11-09T14:16:48.695Z",
+      "comments": "Unprofitable proposal terms. Rejected."
+    },
+    "error": "Rejected by Waseem Abbas: Unprofitable proposal terms. Rejected.",
+    "completedAt": "2026-11-09T14:16:48.695Z"
+  },
+  {
+    "executionId": "exec-1794233808686-96ad47",
+    "workflowId": "wf-quotation-approval-gate",
+    "workflowName": "C. Quotation Review & Client Dispatch Gate",
+    "triggerEvent": "quotation.created",
+    "idempotencyKey": "idem-quotation.created-1794233808686-211",
+    "eventPayload": {
+      "clientName": "Zubair Khan",
+      "companyName": "Grand Chiniot Woodcraft",
+      "quotationNumber": "QUO-2026-089",
+      "totalAgreedValuePKR": 580000
+    },
+    "status": "completed",
+    "currentStepIndex": 3,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "require_human_approval",
+        "title": "Executive Approval Gate: Commercial Terms Verification",
+        "status": "success",
+        "executedAt": "2026-11-09T14:16:48.687Z",
+        "latencyMs": 0,
+        "output": {
+          "approvedBy": "Waseem Abbas (Agency Principal)",
+          "approvedAt": "2026-11-09T14:16:48.690Z",
+          "comments": "Commercial prices and SLA verified."
+        }
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "send_email",
+        "title": "Dispatch Approved Quotation PDF via Resend",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "provider": "Resend",
+          "recipient": "client@watechsolutions.com",
+          "subject": "Your WATECH Solutions Official Proposal",
+          "status": "delivered"
+        },
+        "executedAt": "2026-11-09T14:16:48.690Z",
+        "latencyMs": 0
+      },
+      {
+        "stepId": "act-3",
+        "actionType": "send_whatsapp",
+        "title": "Send Instant WhatsApp Proposal Link",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 327 0831470",
+          "template": "proposal_ready_notice",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:16:48.690Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 2,
+    "createdAt": "2026-11-09T14:16:48.686Z",
+    "startedAt": "2026-11-09T14:16:48.690Z",
+    "approvalGate": {
+      "id": "gate-1794233808687-db51",
+      "executionId": "exec-1794233808686-96ad47",
+      "workflowId": "wf-quotation-approval-gate",
+      "actionTitle": "Executive Approval Gate: Commercial Terms Verification",
+      "description": "Review setup fees, monthly retainers, and deliverable inclusions before external dispatch.",
+      "payloadSummary": {
+        "client": "Zubair Khan",
+        "contractValue": 580000,
+        "details": {}
+      },
+      "status": "approved",
+      "requestedAt": "2026-11-09T14:16:48.687Z",
+      "reviewedBy": "Waseem Abbas (Agency Principal)",
+      "reviewedAt": "2026-11-09T14:16:48.690Z",
+      "comments": "Commercial prices and SLA verified."
+    },
+    "completedAt": "2026-11-09T14:16:48.690Z"
+  },
+  {
+    "executionId": "exec-1794233808682-3870ca",
+    "workflowId": "wf-new-offer-submission",
+    "workflowName": "B. Offer Builder Submission & Admin Triage",
+    "triggerEvent": "offer.submitted",
+    "idempotencyKey": "idem-offer.submitted-1794233808682-988",
+    "eventPayload": {
+      "clientName": "Tariq Mehmood",
+      "companyName": "Al-Miraj Builders",
+      "offerId": "OFFER-2026-9901",
+      "totalPKR": 450000
+    },
+    "status": "completed",
+    "currentStepIndex": 2,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "create_task",
+        "title": "Create Strategic Scope Review Task",
+        "status": "success",
+        "output": {
+          "taskCreated": true,
+          "title": "Create Strategic Scope Review Task",
+          "assignedRole": "Principal Strategist",
+          "priority": "high"
+        },
+        "executedAt": "2026-11-09T14:16:48.682Z",
+        "latencyMs": 0
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "send_whatsapp",
+        "title": "Send Client Offer Confirmation Receipt",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 327 0831470",
+          "template": "offer_received_acknowledgment",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:16:48.682Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 3,
+    "createdAt": "2026-11-09T14:16:48.682Z",
+    "startedAt": "2026-11-09T14:16:48.682Z",
+    "completedAt": "2026-11-09T14:16:48.682Z"
+  },
+  {
+    "executionId": "exec-1794233808663-4bf7e3",
+    "workflowId": "wf-new-lead-pipeline",
+    "workflowName": "A. New Lead Capture & Automated Routing",
+    "triggerEvent": "lead.received",
+    "idempotencyKey": "idem-lead.received-1794233808663-880",
+    "eventPayload": {
+      "contactName": "Dr. Ayesha Siddiqui",
+      "companyName": "DHA Medical Complex",
+      "email": "ayesha@dhamedical.pk",
+      "phone": "+92 300 9876543",
+      "category": "performance_marketing",
+      "dealValuePKR": 350000
+    },
+    "status": "completed",
+    "currentStepIndex": 3,
+    "stepResults": [
+      {
+        "stepId": "act-1",
+        "actionType": "update_lead_status",
+        "title": "Deduplicate & Normalize Contact",
+        "status": "success",
+        "output": {
+          "updated": true,
+          "targetStatus": "new_lead"
+        },
+        "executedAt": "2026-11-09T14:16:48.664Z",
+        "latencyMs": 1
+      },
+      {
+        "stepId": "act-2",
+        "actionType": "create_crm_deal",
+        "title": "Create CRM Pipeline Deal",
+        "status": "success",
+        "output": {
+          "stage": "new_lead"
+        },
+        "executedAt": "2026-11-09T14:16:48.678Z",
+        "latencyMs": 14
+      },
+      {
+        "stepId": "act-3",
+        "actionType": "send_whatsapp",
+        "title": "Dispatch Welcome Greeting via WhatsApp Cloud API",
+        "status": "success",
+        "output": {
+          "dispatched": true,
+          "channel": "Meta WhatsApp Cloud API",
+          "recipientPhone": "+92 300 9876543",
+          "template": "watech_welcome_greeting",
+          "status": "queued_to_gateway"
+        },
+        "executedAt": "2026-11-09T14:16:48.678Z",
+        "latencyMs": 0
+      }
+    ],
+    "retryCount": 0,
+    "maxRetries": 3,
+    "createdAt": "2026-11-09T14:16:48.663Z",
+    "startedAt": "2026-11-09T14:16:48.663Z",
+    "completedAt": "2026-11-09T14:16:48.678Z"
+  }
+]

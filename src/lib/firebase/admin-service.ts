@@ -157,6 +157,7 @@ export interface SettingsConfig {
     instagram: string;
     youtube: string;
     tiktok: string;
+    twitter?: string;
     linkedin: string;
   };
   emailSettings: {

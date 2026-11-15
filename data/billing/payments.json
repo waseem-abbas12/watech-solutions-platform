@@ -1,0 +1,72 @@
+[
+  {
+    "paymentId": "pay-seed-01",
+    "invoiceId": "inv-seed-01",
+    "amountPKR": 200000,
+    "method": "hbl_bank_transfer",
+    "transactionReference": "HBL-FT-994821045",
+    "payerName": "Al-Miraj Wood Crafts Ltd",
+    "paymentDate": "2026-11-02T14:30:00Z",
+    "verifiedBy": "Waseem Abbas (Finance Director)",
+    "verifiedAt": "2026-11-02T15:00:00Z",
+    "notes": "Verified via HBL Corporate Internet Banking Statement"
+  },
+  {
+    "paymentId": "pay-seed-02",
+    "invoiceId": "inv-seed-02",
+    "amountPKR": 85000,
+    "method": "raast_instant",
+    "transactionReference": "RAAST-PK-20261106-9921",
+    "payerName": "Tariq Miraj",
+    "paymentDate": "2026-11-06T11:20:00Z",
+    "verifiedBy": "Waseem Abbas (Finance Director)",
+    "verifiedAt": "2026-11-06T11:45:00Z",
+    "notes": "Agency retainer portion settled. Awaiting Ad Spend deposit."
+  },
+  {
+    "paymentId": "pay-1794237764050-uwqm",
+    "invoiceId": "inv-1794237764044-hzm5",
+    "amountPKR": 200000,
+    "method": "hbl_bank_transfer",
+    "transactionReference": "HBL-FT-TEST-1794237764047",
+    "payerName": "Urban Living Pvt Ltd",
+    "paymentDate": "2026-11-09T15:22:44.050Z",
+    "verifiedBy": "Waseem Abbas (Finance Director)",
+    "verifiedAt": "2026-11-09T15:22:44.050Z",
+    "notes": "Initial 50% milestone advance"
+  },
+  {
+    "paymentId": "pay-1794237764057-cziw",
+    "invoiceId": "inv-1794237764044-hzm5",
+    "amountPKR": 225000,
+    "method": "raast_instant",
+    "transactionReference": "RAAST-TEST-1794237764055",
+    "payerName": "Urban Living Pvt Ltd",
+    "paymentDate": "2026-11-09T15:22:44.057Z",
+    "verifiedBy": "Waseem Abbas",
+    "verifiedAt": "2026-11-09T15:22:44.057Z"
+  },
+  {
+    "paymentId": "pay-1794238258787-hevo",
+    "invoiceId": "inv-1794238258782-2cxg",
+    "amountPKR": 200000,
+    "method": "hbl_bank_transfer",
+    "transactionReference": "HBL-FT-TEST-1794238258784",
+    "payerName": "Urban Living Pvt Ltd",
+    "paymentDate": "2026-11-09T15:30:58.787Z",
+    "verifiedBy": "Waseem Abbas (Finance Director)",
+    "verifiedAt": "2026-11-09T15:30:58.787Z",
+    "notes": "Initial 50% milestone advance"
+  },
+  {
+    "paymentId": "pay-1794238258794-3rv8",
+    "invoiceId": "inv-1794238258782-2cxg",
+    "amountPKR": 225000,
+    "method": "raast_instant",
+    "transactionReference": "RAAST-TEST-1794238258791",
+    "payerName": "Urban Living Pvt Ltd",
+    "paymentDate": "2026-11-09T15:30:58.794Z",
+    "verifiedBy": "Waseem Abbas",
+    "verifiedAt": "2026-11-09T15:30:58.794Z"
+  }
+]

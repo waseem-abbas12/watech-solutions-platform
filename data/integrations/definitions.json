@@ -1,0 +1,255 @@
+[
+  {
+    "id": "whatsapp_cloud_api",
+    "name": "Meta WhatsApp Business Cloud API",
+    "category": "whatsapp",
+    "description": "Official Meta Graph API v21.0 integration for 2-way client chat, inquiries routing, and automated notifications.",
+    "iconName": "MessageCircle",
+    "requiredScopes": [
+      "whatsapp_business_messaging",
+      "whatsapp_business_management"
+    ],
+    "supportsWebhooks": true,
+    "webhookPath": "/api/integrations/webhooks/whatsapp_cloud_api",
+    "status": "connected",
+    "isConfigured": true,
+    "lastSyncAt": "2026-11-09T14:12:48.888Z",
+    "lastSuccessAt": "2026-11-09T14:12:48.888Z",
+    "fields": [
+      {
+        "key": "phoneNumberId",
+        "label": "Phone Number ID",
+        "type": "text",
+        "required": true,
+        "placeholder": "1092837465019"
+      },
+      {
+        "key": "accessToken",
+        "label": "System User Permanent Token",
+        "type": "password",
+        "required": true,
+        "placeholder": "EAA..."
+      },
+      {
+        "key": "webhookVerifyToken",
+        "label": "Webhook Verify Token",
+        "type": "text",
+        "required": true,
+        "placeholder": "watech_secure_verify_token_2026"
+      },
+      {
+        "key": "appSecret",
+        "label": "Meta App Secret (HMAC Signing)",
+        "type": "password",
+        "required": false,
+        "placeholder": "a819b..."
+      }
+    ],
+    "metadata": {
+      "officialPartnerId": "923270831470",
+      "officialDesk": "+92 327 0831470"
+    }
+  },
+  {
+    "id": "resend_email",
+    "name": "Resend / SMTP Transactional Email",
+    "category": "email",
+    "description": "High-deliverability email service for quotation dispatches, contract receipts, and security alerts.",
+    "iconName": "Mail",
+    "requiredScopes": [
+      "email.send",
+      "domains.read"
+    ],
+    "supportsWebhooks": true,
+    "webhookPath": "/api/integrations/webhooks/resend_email",
+    "status": "connected",
+    "isConfigured": true,
+    "lastSyncAt": "2026-11-09T14:12:48.892Z",
+    "lastSuccessAt": "2026-11-09T14:12:48.892Z",
+    "fields": [
+      {
+        "key": "apiKey",
+        "label": "Resend API Key",
+        "type": "password",
+        "required": true,
+        "placeholder": "re_xxxxxxxxx"
+      },
+      {
+        "key": "fromAddress",
+        "label": "Sender Email Address",
+        "type": "text",
+        "required": true,
+        "placeholder": "team@watechsolutions.com"
+      }
+    ]
+  },
+  {
+    "id": "meta_marketing_capi",
+    "name": "Meta Conversions API (CAPI) & Lead Ads",
+    "category": "meta",
+    "description": "Server-to-server event tracking for high-intent property and furniture buyers without client ad-blocker loss.",
+    "iconName": "Share2",
+    "requiredScopes": [
+      "ads_management",
+      "leads_retrieval"
+    ],
+    "supportsWebhooks": true,
+    "webhookPath": "/api/integrations/webhooks/meta_marketing_capi",
+    "status": "connected",
+    "isConfigured": true,
+    "lastSyncAt": "2026-11-09T14:10:30.897Z",
+    "lastSuccessAt": "2026-11-09T14:10:30.897Z",
+    "fields": [
+      {
+        "key": "pixelId",
+        "label": "Meta Pixel / Dataset ID",
+        "type": "text",
+        "required": true,
+        "placeholder": "923270831470"
+      },
+      {
+        "key": "accessToken",
+        "label": "CAPI Permanent Access Token",
+        "type": "password",
+        "required": true,
+        "placeholder": "EAA..."
+      },
+      {
+        "key": "appSecret",
+        "label": "App Secret for Webhook Signing",
+        "type": "password",
+        "required": true,
+        "placeholder": "Secret"
+      }
+    ]
+  },
+  {
+    "id": "google_workspace_services",
+    "name": "Google Workspace & Search Console",
+    "category": "google",
+    "description": "Google Search indexing verification, Google Sheets quotation exports, and Google Drive vector asset storage.",
+    "iconName": "Globe",
+    "requiredScopes": [
+      "searchconsole.readonly",
+      "drive.file",
+      "sheets"
+    ],
+    "supportsWebhooks": false,
+    "status": "connected",
+    "isConfigured": true,
+    "lastSyncAt": "2026-11-09T14:10:30.897Z",
+    "lastSuccessAt": "2026-11-09T14:10:30.897Z",
+    "fields": [
+      {
+        "key": "clientEmail",
+        "label": "Service Account Client Email",
+        "type": "text",
+        "required": true,
+        "placeholder": "service@watech.iam.gserviceaccount.com"
+      },
+      {
+        "key": "privateKey",
+        "label": "Private Key (PEM)",
+        "type": "textarea",
+        "required": true,
+        "placeholder": "-----BEGIN PRIVATE KEY-----"
+      }
+    ]
+  },
+  {
+    "id": "payment_hbl_raast",
+    "name": "HBL Raast & Bank Settlement Gateway",
+    "category": "payment",
+    "description": "Automated instant Raast QR code payments, IBAN settlement tracking, and payment verification.",
+    "iconName": "CreditCard",
+    "requiredScopes": [
+      "payments.verify",
+      "settlements.read"
+    ],
+    "supportsWebhooks": true,
+    "webhookPath": "/api/integrations/webhooks/payment_hbl_raast",
+    "status": "connected",
+    "isConfigured": true,
+    "lastSyncAt": "2026-11-09T14:12:48.890Z",
+    "lastSuccessAt": "2026-11-09T14:12:48.890Z",
+    "fields": [
+      {
+        "key": "merchantId",
+        "label": "Merchant Account ID",
+        "type": "text",
+        "required": true,
+        "placeholder": "WAT-HBL-9901"
+      },
+      {
+        "key": "apiSecret",
+        "label": "Gateway HMAC Secret",
+        "type": "password",
+        "required": true,
+        "placeholder": "hbl_sec_..."
+      }
+    ]
+  },
+  {
+    "id": "n8n_automation_node",
+    "name": "Self-Hosted n8n Workflow Automation",
+    "category": "automation",
+    "description": "Internal n8n automation cluster syncing CRM events, WhatsApp auto-responders, and deal commission split vouchers.",
+    "iconName": "Workflow",
+    "requiredScopes": [
+      "workflow.execute",
+      "webhook.inbound"
+    ],
+    "supportsWebhooks": true,
+    "webhookPath": "/api/integrations/webhooks/n8n_automation_node",
+    "status": "connected",
+    "isConfigured": true,
+    "lastSyncAt": "2026-11-09T14:10:30.897Z",
+    "lastSuccessAt": "2026-11-09T14:10:30.897Z",
+    "fields": [
+      {
+        "key": "webhookUrl",
+        "label": "n8n Webhook URL",
+        "type": "text",
+        "required": true,
+        "placeholder": "https://n8n.watech.internal/webhook/..."
+      },
+      {
+        "key": "authToken",
+        "label": "Header Bearer Token",
+        "type": "password",
+        "required": false,
+        "placeholder": "n8n_sec_..."
+      }
+    ]
+  },
+  {
+    "id": "custom_outbound_webhook",
+    "name": "Universal Outbound Webhook Dispatcher",
+    "category": "webhook",
+    "description": "Secure HMAC-SHA256 signed event broadcaster to external client CRMs (HubSpot, Zoho, or custom ERPs).",
+    "iconName": "Radio",
+    "requiredScopes": [
+      "webhook.dispatch"
+    ],
+    "supportsWebhooks": false,
+    "status": "disconnected",
+    "isConfigured": false,
+    "fields": [
+      {
+        "key": "targetUrl",
+        "label": "Target HTTP Webhook URL",
+        "type": "text",
+        "required": true,
+        "placeholder": "https://api.clientcrm.com/v1/leads"
+      },
+      {
+        "key": "signingSecret",
+        "label": "HMAC SHA-256 Signing Secret",
+        "type": "password",
+        "required": true,
+        "placeholder": "whsec_..."
+      }
+    ],
+    "lastSyncAt": "2026-11-09T14:12:48.898Z"
+  }
+]
