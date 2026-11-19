@@ -19,7 +19,9 @@ import {
   Zap,
   TrendingUp,
   Award,
+  Star,
 } from "lucide-react";
+import { SectorMarquee } from "@/components/common/sector-marquee";
 import { SmartSalesFunnel } from "@/components/common/smart-sales-funnel";
 import { ProblemDiscoveryGateway } from "@/components/funnel/ProblemDiscoveryGateway";
 import { RealEstateRoiCalculator } from "@/components/common/real-estate-roi-calculator";
@@ -298,24 +300,71 @@ export default function HomePage() {
           className="absolute inset-0 -z-10"
         />
 
+        {/* Technical Grid Canvas (Linear/Vercel Engineering Aesthetic) */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 -z-10 opacity-[0.32]"
+          style={{
+            backgroundImage: `linear-gradient(to right, rgba(15, 23, 42, 0.08) 1px, transparent 1px), linear-gradient(to bottom, rgba(15, 23, 42, 0.08) 1px, transparent 1px)`,
+            backgroundSize: "36px 36px",
+            maskImage: "radial-gradient(ellipse 70% 60% at 50% 40%, black 25%, transparent 80%)",
+            WebkitMaskImage: "radial-gradient(ellipse 70% 60% at 50% 40%, black 25%, transparent 80%)",
+          }}
+        />
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(65rem,95vw)] h-96 rounded-full bg-blue-500/10 blur-[100px] -z-10"
+        />
+
         {/* Hero Content */}
         <div className="max-w-5xl mx-auto text-center flex flex-col items-center justify-center">
-          {/* Founder Identity Pill */}
-          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-slate-900/5 border border-slate-200 shadow-xs mb-6 backdrop-blur-xs">
-            <div className="relative w-7 h-7 rounded-full overflow-hidden border border-blue-500 shrink-0">
-              <Image
-                src="/images/founder-waseem-abbas.jpg"
-                alt="Waseem Abbas - Founder & Growth Architect"
-                width={28}
-                height={28}
-                className="w-full h-full object-cover object-top"
-                priority
-              />
+          {/* Top Badges Row */}
+          <div className="flex flex-wrap items-center justify-center gap-3 mb-6">
+            {/* Founder Identity Pill */}
+            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-slate-900/5 border border-slate-200 shadow-xs backdrop-blur-xs">
+              <div className="relative w-7 h-7 rounded-full overflow-hidden border border-blue-500 shrink-0">
+                <Image
+                  src="/images/founder-waseem-abbas.jpg"
+                  alt="Waseem Abbas - Founder & Growth Architect"
+                  width={28}
+                  height={28}
+                  className="w-full h-full object-cover object-top"
+                  priority
+                />
+              </div>
+              <span className="text-xs font-bold text-slate-800 tracking-tight">Waseem Abbas</span>
+              <span className="text-[10px] px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 font-semibold border border-blue-200">
+                Founder & Growth Architect
+              </span>
             </div>
-            <span className="text-xs font-bold text-slate-800 tracking-tight">Waseem Abbas</span>
-            <span className="text-[10px] px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 font-semibold border border-blue-200">
-              Founder & Growth Architect
-            </span>
+
+            {/* Social Proof Hero Trust Pill (Stack360-inspired Authority Signal) */}
+            <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-slate-200/90 bg-white/95 backdrop-blur-md shadow-xs">
+              <div className="flex items-center -space-x-1.5">
+                <span className="relative inline-flex h-6 w-6 items-center justify-center rounded-full border-2 border-white bg-gradient-to-br from-emerald-500 to-teal-700 text-[9px] font-bold text-white shadow-xs" title="Pakistan Verified Buyers">
+                  PK
+                </span>
+                <span className="relative inline-flex h-6 w-6 items-center justify-center rounded-full border-2 border-white bg-gradient-to-br from-blue-500 to-indigo-700 text-[9px] font-bold text-white shadow-xs" title="UK Overseas Clients">
+                  UK
+                </span>
+                <span className="relative inline-flex h-6 w-6 items-center justify-center rounded-full border-2 border-white bg-gradient-to-br from-amber-500 to-orange-700 text-[9px] font-bold text-white shadow-xs" title="Gulf & UAE Investors">
+                  AE
+                </span>
+                <span className="relative inline-flex h-6 w-6 items-center justify-center rounded-full border-2 border-white bg-slate-900 text-[8px] font-bold text-white shadow-xs">
+                  500+
+                </span>
+              </div>
+              <div className="flex items-center gap-0.5" role="img" aria-label="5.0 out of 5 stars">
+                {[...Array(5)].map((_, i) => (
+                  <Star key={i} className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
+                ))}
+                <span className="ml-1 text-xs font-bold text-slate-900">5.0</span>
+              </div>
+              <span className="hidden h-3 w-px bg-slate-200 sm:block" aria-hidden="true" />
+              <span className="font-mono text-[10px] font-bold tracking-widest text-slate-600 uppercase hidden sm:inline">
+                Verified Multi-Sector Proof
+              </span>
+            </div>
           </div>
 
           {/* Subheading Typewriter */}
@@ -426,6 +475,11 @@ export default function HomePage() {
           <span className="text-[10px] tracking-widest uppercase font-medium">Scroll Down</span>
         </motion.div>
       </section>
+
+      {/* =========================================
+          MULTI-SECTOR INFINITE MARQUEE (STACK360-INSPIRED)
+          ========================================= */}
+      <SectorMarquee />
 
       {/* =========================================
           VENTURE PORTFOLIO & ECOSYSTEM PROOF
