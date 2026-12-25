@@ -895,6 +895,626 @@ export const DIGITAL_SERVICES: DigitalServiceDetail[] = [
     ctaWhatsAppMessage:
       "Assalam-o-Alaikum Watech team, I want to automate our manual workflows and lead routing with AI. Please share details.",
   },
+  {
+    "slug": "graphic-design",
+    "title": "Graphic Design",
+    "badge": "Brand & Creative",
+    "tagline": "Design that stops the scroll and sells",
+    "heroDescription": "Carousels, ad creatives, brand identity and pitch decks in one consistent system \u2014 minimal, premium, built to convert, never generic.",
+    "stats": [
+      {
+        "label": "Approach",
+        "value": "Research-first"
+      },
+      {
+        "label": "System",
+        "value": "End to end"
+      },
+      {
+        "label": "Start",
+        "value": "Free diagnosis"
+      }
+    ],
+    "problem": {
+      "heading": "Why most graphic design fails to bring customers",
+      "description": "Random output without research, diagnosis or a sales system behind it. Views and pretty work do not pay bills.",
+      "points": [
+        "No competitor or customer research before production.",
+        "No clear offer or call to action.",
+        "No follow-up system after the click or view.",
+        "No numbers tracked, so nothing improves."
+      ]
+    },
+    "solution": {
+      "heading": "Our system: diagnosis first, then execution",
+      "description": "We study your business, competitors and customers, then build this service inside your whole growth system \u2014 traffic, capture, sale, follow-up, repeat.",
+      "points": [
+        "Personalized diagnosis in your own numbers.",
+        "Execution tied to one clear offer and CTA.",
+        "CRM and follow-up so no lead goes cold.",
+        "Monthly reporting: leads, calls, sales, repeat."
+      ]
+    },
+    "deliverables": [
+      {
+        "title": "Diagnosis & Strategy",
+        "description": "Market, competitor and customer analysis before any work starts."
+      },
+      {
+        "title": "Production & Execution",
+        "description": "The service delivered inside your growth system, not as a standalone task."
+      },
+      {
+        "title": "Distribution & Follow-Up",
+        "description": "Published where your buyers are, with capture and follow-up attached."
+      },
+      {
+        "title": "Reporting & Improvement",
+        "description": "Numbers every month and the next fix decided from data."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "One Team, Whole System",
+        "desc": "No running between freelancers. Research to repeat customer under one roof."
+      },
+      {
+        "title": "Payment After Approval",
+        "desc": "Free diagnosis first, zero advance on the door-opener, pay when you approve."
+      },
+      {
+        "title": "Built for Recurring Revenue",
+        "desc": "Every service feeds repeat customers, so growth compounds."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Free Diagnosis",
+        "desc": "We find the loopholes in your current system."
+      },
+      {
+        "step": "02",
+        "title": "Plan & Offer",
+        "desc": "Research-based plan with clear pricing."
+      },
+      {
+        "step": "03",
+        "title": "Execute",
+        "desc": "Production, publishing and follow-up system live."
+      },
+      {
+        "step": "04",
+        "title": "Report & Scale",
+        "desc": "Numbers reviewed, winners scaled."
+      }
+    ],
+    "targetAudience": [
+      {
+        "title": "Clinics & Local Services",
+        "desc": "Bookings and repeat patients/customers."
+      },
+      {
+        "title": "Real Estate & Home Services",
+        "desc": "Qualified leads and site-visit follow-up."
+      },
+      {
+        "title": "E-commerce & COD Brands",
+        "desc": "Sales with lower returns and repeat orders."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do we start?",
+        "answer": "With a free business diagnosis. We show the loopholes first, then you decide."
+      },
+      {
+        "question": "Do you guarantee results?",
+        "answer": "No fake guarantees. We guarantee a research-based system, tracked numbers and honest reporting."
+      },
+      {
+        "question": "Is this only one service?",
+        "answer": "No. We are a Business Development Agency \u2014 this service sits inside your end-to-end growth system."
+      }
+    ],
+    "ctaWhatsAppMessage": "Assalam-o-Alaikum, I want Graphic Design inside a full growth system. Please share details."
+  },
+  {
+    "slug": "video-editing",
+    "title": "Video Editing",
+    "badge": "Short & Long Video",
+    "tagline": "Reels and videos people actually finish",
+    "heroDescription": "Real footage, professional editing, captions, sound and packaging for TikTok, Reels, Shorts, YouTube and ads.",
+    "stats": [
+      {
+        "label": "Approach",
+        "value": "Research-first"
+      },
+      {
+        "label": "System",
+        "value": "End to end"
+      },
+      {
+        "label": "Start",
+        "value": "Free diagnosis"
+      }
+    ],
+    "problem": {
+      "heading": "Why most video editing fails to bring customers",
+      "description": "Random output without research, diagnosis or a sales system behind it. Views and pretty work do not pay bills.",
+      "points": [
+        "No competitor or customer research before production.",
+        "No clear offer or call to action.",
+        "No follow-up system after the click or view.",
+        "No numbers tracked, so nothing improves."
+      ]
+    },
+    "solution": {
+      "heading": "Our system: diagnosis first, then execution",
+      "description": "We study your business, competitors and customers, then build this service inside your whole growth system \u2014 traffic, capture, sale, follow-up, repeat.",
+      "points": [
+        "Personalized diagnosis in your own numbers.",
+        "Execution tied to one clear offer and CTA.",
+        "CRM and follow-up so no lead goes cold.",
+        "Monthly reporting: leads, calls, sales, repeat."
+      ]
+    },
+    "deliverables": [
+      {
+        "title": "Diagnosis & Strategy",
+        "description": "Market, competitor and customer analysis before any work starts."
+      },
+      {
+        "title": "Production & Execution",
+        "description": "The service delivered inside your growth system, not as a standalone task."
+      },
+      {
+        "title": "Distribution & Follow-Up",
+        "description": "Published where your buyers are, with capture and follow-up attached."
+      },
+      {
+        "title": "Reporting & Improvement",
+        "description": "Numbers every month and the next fix decided from data."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "One Team, Whole System",
+        "desc": "No running between freelancers. Research to repeat customer under one roof."
+      },
+      {
+        "title": "Payment After Approval",
+        "desc": "Free diagnosis first, zero advance on the door-opener, pay when you approve."
+      },
+      {
+        "title": "Built for Recurring Revenue",
+        "desc": "Every service feeds repeat customers, so growth compounds."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Free Diagnosis",
+        "desc": "We find the loopholes in your current system."
+      },
+      {
+        "step": "02",
+        "title": "Plan & Offer",
+        "desc": "Research-based plan with clear pricing."
+      },
+      {
+        "step": "03",
+        "title": "Execute",
+        "desc": "Production, publishing and follow-up system live."
+      },
+      {
+        "step": "04",
+        "title": "Report & Scale",
+        "desc": "Numbers reviewed, winners scaled."
+      }
+    ],
+    "targetAudience": [
+      {
+        "title": "Clinics & Local Services",
+        "desc": "Bookings and repeat patients/customers."
+      },
+      {
+        "title": "Real Estate & Home Services",
+        "desc": "Qualified leads and site-visit follow-up."
+      },
+      {
+        "title": "E-commerce & COD Brands",
+        "desc": "Sales with lower returns and repeat orders."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do we start?",
+        "answer": "With a free business diagnosis. We show the loopholes first, then you decide."
+      },
+      {
+        "question": "Do you guarantee results?",
+        "answer": "No fake guarantees. We guarantee a research-based system, tracked numbers and honest reporting."
+      },
+      {
+        "question": "Is this only one service?",
+        "answer": "No. We are a Business Development Agency \u2014 this service sits inside your end-to-end growth system."
+      }
+    ],
+    "ctaWhatsAppMessage": "Assalam-o-Alaikum, I want Video Editing inside a full growth system. Please share details."
+  },
+  {
+    "slug": "seo",
+    "title": "SEO Services",
+    "badge": "Search Growth",
+    "tagline": "Rank on Google with topical authority",
+    "heroDescription": "Technical SEO, content systems and local SEO that bring buyers who are already searching.",
+    "stats": [
+      {
+        "label": "Approach",
+        "value": "Research-first"
+      },
+      {
+        "label": "System",
+        "value": "End to end"
+      },
+      {
+        "label": "Start",
+        "value": "Free diagnosis"
+      }
+    ],
+    "problem": {
+      "heading": "Why most seo services fails to bring customers",
+      "description": "Random output without research, diagnosis or a sales system behind it. Views and pretty work do not pay bills.",
+      "points": [
+        "No competitor or customer research before production.",
+        "No clear offer or call to action.",
+        "No follow-up system after the click or view.",
+        "No numbers tracked, so nothing improves."
+      ]
+    },
+    "solution": {
+      "heading": "Our system: diagnosis first, then execution",
+      "description": "We study your business, competitors and customers, then build this service inside your whole growth system \u2014 traffic, capture, sale, follow-up, repeat.",
+      "points": [
+        "Personalized diagnosis in your own numbers.",
+        "Execution tied to one clear offer and CTA.",
+        "CRM and follow-up so no lead goes cold.",
+        "Monthly reporting: leads, calls, sales, repeat."
+      ]
+    },
+    "deliverables": [
+      {
+        "title": "Diagnosis & Strategy",
+        "description": "Market, competitor and customer analysis before any work starts."
+      },
+      {
+        "title": "Production & Execution",
+        "description": "The service delivered inside your growth system, not as a standalone task."
+      },
+      {
+        "title": "Distribution & Follow-Up",
+        "description": "Published where your buyers are, with capture and follow-up attached."
+      },
+      {
+        "title": "Reporting & Improvement",
+        "description": "Numbers every month and the next fix decided from data."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "One Team, Whole System",
+        "desc": "No running between freelancers. Research to repeat customer under one roof."
+      },
+      {
+        "title": "Payment After Approval",
+        "desc": "Free diagnosis first, zero advance on the door-opener, pay when you approve."
+      },
+      {
+        "title": "Built for Recurring Revenue",
+        "desc": "Every service feeds repeat customers, so growth compounds."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Free Diagnosis",
+        "desc": "We find the loopholes in your current system."
+      },
+      {
+        "step": "02",
+        "title": "Plan & Offer",
+        "desc": "Research-based plan with clear pricing."
+      },
+      {
+        "step": "03",
+        "title": "Execute",
+        "desc": "Production, publishing and follow-up system live."
+      },
+      {
+        "step": "04",
+        "title": "Report & Scale",
+        "desc": "Numbers reviewed, winners scaled."
+      }
+    ],
+    "targetAudience": [
+      {
+        "title": "Clinics & Local Services",
+        "desc": "Bookings and repeat patients/customers."
+      },
+      {
+        "title": "Real Estate & Home Services",
+        "desc": "Qualified leads and site-visit follow-up."
+      },
+      {
+        "title": "E-commerce & COD Brands",
+        "desc": "Sales with lower returns and repeat orders."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do we start?",
+        "answer": "With a free business diagnosis. We show the loopholes first, then you decide."
+      },
+      {
+        "question": "Do you guarantee results?",
+        "answer": "No fake guarantees. We guarantee a research-based system, tracked numbers and honest reporting."
+      },
+      {
+        "question": "Is this only one service?",
+        "answer": "No. We are a Business Development Agency \u2014 this service sits inside your end-to-end growth system."
+      }
+    ],
+    "ctaWhatsAppMessage": "Assalam-o-Alaikum, I want SEO Services inside a full growth system. Please share details."
+  },
+  {
+    "slug": "aeo",
+    "title": "AEO Services",
+    "badge": "Answer Engine Optimization",
+    "tagline": "Be the answer AI gives",
+    "heroDescription": "Structured answers, FAQ systems and entity signals so answer engines cite your business.",
+    "stats": [
+      {
+        "label": "Approach",
+        "value": "Research-first"
+      },
+      {
+        "label": "System",
+        "value": "End to end"
+      },
+      {
+        "label": "Start",
+        "value": "Free diagnosis"
+      }
+    ],
+    "problem": {
+      "heading": "Why most aeo services fails to bring customers",
+      "description": "Random output without research, diagnosis or a sales system behind it. Views and pretty work do not pay bills.",
+      "points": [
+        "No competitor or customer research before production.",
+        "No clear offer or call to action.",
+        "No follow-up system after the click or view.",
+        "No numbers tracked, so nothing improves."
+      ]
+    },
+    "solution": {
+      "heading": "Our system: diagnosis first, then execution",
+      "description": "We study your business, competitors and customers, then build this service inside your whole growth system \u2014 traffic, capture, sale, follow-up, repeat.",
+      "points": [
+        "Personalized diagnosis in your own numbers.",
+        "Execution tied to one clear offer and CTA.",
+        "CRM and follow-up so no lead goes cold.",
+        "Monthly reporting: leads, calls, sales, repeat."
+      ]
+    },
+    "deliverables": [
+      {
+        "title": "Diagnosis & Strategy",
+        "description": "Market, competitor and customer analysis before any work starts."
+      },
+      {
+        "title": "Production & Execution",
+        "description": "The service delivered inside your growth system, not as a standalone task."
+      },
+      {
+        "title": "Distribution & Follow-Up",
+        "description": "Published where your buyers are, with capture and follow-up attached."
+      },
+      {
+        "title": "Reporting & Improvement",
+        "description": "Numbers every month and the next fix decided from data."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "One Team, Whole System",
+        "desc": "No running between freelancers. Research to repeat customer under one roof."
+      },
+      {
+        "title": "Payment After Approval",
+        "desc": "Free diagnosis first, zero advance on the door-opener, pay when you approve."
+      },
+      {
+        "title": "Built for Recurring Revenue",
+        "desc": "Every service feeds repeat customers, so growth compounds."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Free Diagnosis",
+        "desc": "We find the loopholes in your current system."
+      },
+      {
+        "step": "02",
+        "title": "Plan & Offer",
+        "desc": "Research-based plan with clear pricing."
+      },
+      {
+        "step": "03",
+        "title": "Execute",
+        "desc": "Production, publishing and follow-up system live."
+      },
+      {
+        "step": "04",
+        "title": "Report & Scale",
+        "desc": "Numbers reviewed, winners scaled."
+      }
+    ],
+    "targetAudience": [
+      {
+        "title": "Clinics & Local Services",
+        "desc": "Bookings and repeat patients/customers."
+      },
+      {
+        "title": "Real Estate & Home Services",
+        "desc": "Qualified leads and site-visit follow-up."
+      },
+      {
+        "title": "E-commerce & COD Brands",
+        "desc": "Sales with lower returns and repeat orders."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do we start?",
+        "answer": "With a free business diagnosis. We show the loopholes first, then you decide."
+      },
+      {
+        "question": "Do you guarantee results?",
+        "answer": "No fake guarantees. We guarantee a research-based system, tracked numbers and honest reporting."
+      },
+      {
+        "question": "Is this only one service?",
+        "answer": "No. We are a Business Development Agency \u2014 this service sits inside your end-to-end growth system."
+      }
+    ],
+    "ctaWhatsAppMessage": "Assalam-o-Alaikum, I want AEO Services inside a full growth system. Please share details."
+  },
+  {
+    "slug": "geo",
+    "title": "GEO Services",
+    "badge": "Generative Engine Optimization",
+    "tagline": "Get cited inside ChatGPT, Gemini and AI search",
+    "heroDescription": "Content and brand signals engineered for AI-generated answers, with visibility tracking.",
+    "stats": [
+      {
+        "label": "Approach",
+        "value": "Research-first"
+      },
+      {
+        "label": "System",
+        "value": "End to end"
+      },
+      {
+        "label": "Start",
+        "value": "Free diagnosis"
+      }
+    ],
+    "problem": {
+      "heading": "Why most geo services fails to bring customers",
+      "description": "Random output without research, diagnosis or a sales system behind it. Views and pretty work do not pay bills.",
+      "points": [
+        "No competitor or customer research before production.",
+        "No clear offer or call to action.",
+        "No follow-up system after the click or view.",
+        "No numbers tracked, so nothing improves."
+      ]
+    },
+    "solution": {
+      "heading": "Our system: diagnosis first, then execution",
+      "description": "We study your business, competitors and customers, then build this service inside your whole growth system \u2014 traffic, capture, sale, follow-up, repeat.",
+      "points": [
+        "Personalized diagnosis in your own numbers.",
+        "Execution tied to one clear offer and CTA.",
+        "CRM and follow-up so no lead goes cold.",
+        "Monthly reporting: leads, calls, sales, repeat."
+      ]
+    },
+    "deliverables": [
+      {
+        "title": "Diagnosis & Strategy",
+        "description": "Market, competitor and customer analysis before any work starts."
+      },
+      {
+        "title": "Production & Execution",
+        "description": "The service delivered inside your growth system, not as a standalone task."
+      },
+      {
+        "title": "Distribution & Follow-Up",
+        "description": "Published where your buyers are, with capture and follow-up attached."
+      },
+      {
+        "title": "Reporting & Improvement",
+        "description": "Numbers every month and the next fix decided from data."
+      }
+    ],
+    "benefits": [
+      {
+        "title": "One Team, Whole System",
+        "desc": "No running between freelancers. Research to repeat customer under one roof."
+      },
+      {
+        "title": "Payment After Approval",
+        "desc": "Free diagnosis first, zero advance on the door-opener, pay when you approve."
+      },
+      {
+        "title": "Built for Recurring Revenue",
+        "desc": "Every service feeds repeat customers, so growth compounds."
+      }
+    ],
+    "process": [
+      {
+        "step": "01",
+        "title": "Free Diagnosis",
+        "desc": "We find the loopholes in your current system."
+      },
+      {
+        "step": "02",
+        "title": "Plan & Offer",
+        "desc": "Research-based plan with clear pricing."
+      },
+      {
+        "step": "03",
+        "title": "Execute",
+        "desc": "Production, publishing and follow-up system live."
+      },
+      {
+        "step": "04",
+        "title": "Report & Scale",
+        "desc": "Numbers reviewed, winners scaled."
+      }
+    ],
+    "targetAudience": [
+      {
+        "title": "Clinics & Local Services",
+        "desc": "Bookings and repeat patients/customers."
+      },
+      {
+        "title": "Real Estate & Home Services",
+        "desc": "Qualified leads and site-visit follow-up."
+      },
+      {
+        "title": "E-commerce & COD Brands",
+        "desc": "Sales with lower returns and repeat orders."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do we start?",
+        "answer": "With a free business diagnosis. We show the loopholes first, then you decide."
+      },
+      {
+        "question": "Do you guarantee results?",
+        "answer": "No fake guarantees. We guarantee a research-based system, tracked numbers and honest reporting."
+      },
+      {
+        "question": "Is this only one service?",
+        "answer": "No. We are a Business Development Agency \u2014 this service sits inside your end-to-end growth system."
+      }
+    ],
+    "ctaWhatsAppMessage": "Assalam-o-Alaikum, I want GEO Services inside a full growth system. Please share details."
+  },
 ];
 
 export function getDigitalServiceBySlug(slug: string): DigitalServiceDetail | null {
