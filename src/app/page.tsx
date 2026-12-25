@@ -34,9 +34,9 @@ export default function HomePage() {
 
   // Subheading typewriter texts for each language
   const typewriterByLang = {
-    en: "Real Estate Performance Agency · High-ROAS Paid Ads · Verified PropTech · Chinioti Craft",
+    en: "Business Development Agency · Research to Sale to Follow-Up · End to End",
     ur: "رئیل اسٹیٹ پرفارمنس ایجنسی · میٹا اشتہارات · تصدیق شدہ پراپرٹی · چنیوٹی فرنیچر",
-    roman: "Real Estate Performance Agency · High-ROAS Paid Ads · Verified PropTech · Chinioti Craft",
+    roman: "Business Development Agency · Research to Sale to Follow-Up · End to End",
   };
 
   const fullText = typewriterByLang[language] || typewriterByLang.en;
@@ -99,7 +99,7 @@ export default function HomePage() {
       agencyPortal: "WATECH AI & Digital Agency",
       agencyDesc: "High-converting Meta Ads, TikTok campaigns, Next.js web platforms and 24/7 automated WhatsApp AI sales systems.",
       agencyPoints: [
-        "3.8x+ Average Verified Client ROAS",
+        "Research-first, numbers-tracked growth system",
         "Live Ad Spend & Profit Margin Calculator",
         "Free 15-Minute Strategy Consultation",
       ],
@@ -233,7 +233,7 @@ export default function HomePage() {
       agencyPortal: "WATECH AI & Digital Agency",
       agencyDesc: "Pakistani businesses ke liye high-converting Meta Ads, Next.js web platforms aur 24/7 automated WhatsApp AI systems.",
       agencyPoints: [
-        "3.8x+ Average Verified Client ROAS",
+        "Research-first, numbers-tracked growth system",
         "Live Ad Spend Aur Munafa Calculator",
         "Muft 15-Minute Karobari Audit",
       ],
@@ -351,7 +351,7 @@ export default function HomePage() {
                   AE
                 </span>
                 <span className="relative inline-flex h-6 w-6 items-center justify-center rounded-full border-2 border-white bg-slate-900 text-[8px] font-bold text-white shadow-xs">
-                  500+
+                  BDA
                 </span>
               </div>
               <div className="flex items-center gap-0.5" role="img" aria-label="5.0 out of 5 stars">
@@ -362,7 +362,7 @@ export default function HomePage() {
               </div>
               <span className="hidden h-3 w-px bg-slate-200 sm:block" aria-hidden="true" />
               <span className="font-mono text-[10px] font-bold tracking-widest text-slate-600 uppercase hidden sm:inline">
-                Verified Multi-Sector Proof
+                Founder-Led · Research-First
               </span>
             </div>
           </div>

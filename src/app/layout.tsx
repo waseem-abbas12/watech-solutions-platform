@@ -24,18 +24,18 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "WATECH Solutions | Free Business Tools, Agency & Real Estate",
+    default: "Business Development Agency in Lahore | Waseem Abbas — We Build Your Whole Growth System",
     template: "%s | WATECH Solutions",
   },
   description:
-    "Access 100+ free business tools, scale with Meta/TikTok ads, buy verified plots, and order authentic Chinioti furniture. Pakistan's trusted growth platform.",
+    "Business Development Agency: research, diagnosis, SEO, AEO, GEO, ads, social, website, automation, CRM, sales follow-up and repeat customers — one end-to-end system. Free business diagnosis.",
   keywords: [
     "Watech Solutions",
     "Free business calculators Pakistan",
     "Digital marketing agency Pakistan",
-    "Real Estate Pakistan",
-    "Plots for sale Lahore Islamabad",
-    "Chinioti Furniture factory price",
+    "Business development agency Lahore",
+    "SEO AEO GEO services Pakistan",
+    "Graphic design video editing agency",
     "Meta Ads Agency Lahore",
     "Waseem Abbas Watech",
   ],
@@ -52,9 +52,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "WATECH Solutions | Free Business Tools, Agency & Real Estate",
+    title: "Business Development Agency in Lahore | Waseem Abbas — We Build Your Whole Growth System",
     description:
-      "Access 100+ free business tools, scale with Meta/TikTok ads, buy verified plots, and order authentic Chinioti furniture. Pakistan's trusted growth platform.",
+      "Business Development Agency: research, diagnosis, SEO, AEO, GEO, ads, social, website, automation, CRM, sales follow-up and repeat customers — one end-to-end system. Free business diagnosis.",
     url: siteUrl,
     siteName: "WATECH Solutions Platform",
     locale: "en_PK",
@@ -70,9 +70,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "WATECH Solutions | Free Business Tools, Agency & Real Estate",
+    title: "Business Development Agency in Lahore | Waseem Abbas — We Build Your Whole Growth System",
     description:
-      "Access 100+ free business tools, scale with Meta/TikTok ads, buy verified plots, and order authentic Chinioti furniture.",
+      "End-to-end business development: diagnosis, traffic, capture, sale, follow-up and repeat customers. Free diagnosis.",
     images: [`${siteUrl}/images/watech-official-logo.png`],
   },
   manifest: "/manifest.json",
