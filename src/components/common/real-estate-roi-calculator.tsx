@@ -75,7 +75,7 @@ export function RealEstateRoiCalculator() {
       visitsLabel: "Estimated Site Visits",
       salesLabel: "Projected Inventory Closed",
       sendBtn: "Send Custom Blueprint to WhatsApp Desk",
-      disclaimer: "Projections based on WATECH verified 3.8x+ ROAS historical ad campaign data in Lahore, Islamabad, and Faisalabad.",
+      disclaimer: "Projections based on your own numbers; results vary by market and offer.",
     },
     ur: {
       badge: "رئیل اسٹیٹ گروتھ اور منافع کا تخمینہ",
@@ -105,7 +105,7 @@ export function RealEstateRoiCalculator() {
       visitsLabel: "Schedule Shuda Site Visits",
       salesLabel: "Projected Property Closed Volume",
       sendBtn: "Yeh Growth Blueprint WhatsApp Par Bhejein",
-      disclaimer: "Yeh projections WATECH ke 3.8x+ verified historical ad campaigns ke mutabiq hain.",
+      disclaimer: "Yeh projections aap ke apne numbers par mabni hain; natija market aur offer par munhasir hai.",
     },
   }[language] || {
     badge: "PROPRIETARY REAL ESTATE GROWTH MODEL",
@@ -120,7 +120,7 @@ export function RealEstateRoiCalculator() {
     visitsLabel: "Estimated Site Visits",
     salesLabel: "Projected Inventory Closed",
     sendBtn: "Send Custom Blueprint to WhatsApp Desk",
-    disclaimer: "Projections based on WATECH verified 3.8x+ ROAS historical ad campaign data in Lahore, Islamabad, and Faisalabad.",
+    disclaimer: "Projections based on your own numbers; results vary by market and offer.",
   };
 
   return (
