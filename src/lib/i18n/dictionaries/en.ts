@@ -33,11 +33,11 @@ export const enDictionary: Dictionary = {
     experienceBadge: "17+ Years Real Estate Authority",
   },
   stats: {
-    realEstateExp: "PKR 15B+",
+    realEstateExp: "End-to-End",
     realEstateExpLabel: "Verified Property Pipeline",
     toolsCount: "100+",
     toolsCountLabel: "Free Online Business Tools",
-    propertiesCount: "500+",
+    propertiesCount: "BDA",
     propertiesCountLabel: "Verified Real Estate Deals",
     furnitureCount: "1,200+",
     furnitureCountLabel: "Masterpiece Furniture Pieces",

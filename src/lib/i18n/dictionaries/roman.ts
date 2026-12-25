@@ -33,11 +33,11 @@ export const romanDictionary: Dictionary = {
     experienceBadge: "17+ Saal Real Estate Authority",
   },
   stats: {
-    realEstateExp: "PKR 15B+",
+    realEstateExp: "End-to-End",
     realEstateExpLabel: "Verified Property Pipeline",
     toolsCount: "100+",
     toolsCountLabel: "Muft Online Business Tools",
-    propertiesCount: "500+",
+    propertiesCount: "BDA",
     propertiesCountLabel: "Verified Real Estate Deals",
     furnitureCount: "1,200+",
     furnitureCountLabel: "Shahkaar Chinioti Furniture Pieces",

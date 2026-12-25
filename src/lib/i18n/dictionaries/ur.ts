@@ -37,7 +37,7 @@ export const urDictionary: Dictionary = {
     realEstateExpLabel: "تصدیق شدہ پراپرٹی والیم",
     toolsCount: "100+",
     toolsCountLabel: "مفت آن لائن کاروباری ٹولز",
-    propertiesCount: "500+",
+    propertiesCount: "BDA",
     propertiesCountLabel: "تصدیق شدہ پراپرٹی ڈیلز",
     furnitureCount: "1,200+",
     furnitureCountLabel: "شاہکار چنیوٹی فرنیچر ماڈلز",
